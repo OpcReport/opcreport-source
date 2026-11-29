@@ -559,3 +559,13 @@
 - 构建：hexo generate 成功（2825 files，23s，无 ERROR），public/opc-report-2026-11-26-0925/index.html 已验证（89.6KB，标题正确）。
 - 部署：deploy.sh 首跑 GitHub 连接重置失败（gh-pages 与源码仓均未推）→ 代理 127.0.0.1:10090 重跑：gh-pages 成功 **e98d8edaa9**（aeb1ddd938..e98d8edaa9）；源码仓 main 手动补推成功 **50da246**（1c562bd..50da246）。
 - 备注：当天 1/4 篇已用；本日保底复刻型已满足，后续运行可产案例集型/机会清单/信号速览。
+
+## 2026-11-26 13:35 运行
+- 频控检查：当天(2026-11-26)已有 1 篇（09:25 复刻型），<4 允许生成（当天 2/4 篇）；保底复刻型已满足，本次产案例集型 2-B。
+- 生成 1 篇：opc-report-2026-11-26-1335.md，标题 "Copy These 4 Solo AI Apps: $0 Start to $5,212 a Month"（55字符，~1700词）。结构完整（Playbook×4 / How to Copy This 双路径+本周第一步 / Micro-Opportunities×5 / Signals×2 / Quick Data 表）。
+- 案例清单（均支付核验）：Underpriced AI（Frank Kratzer，美国独人，为妻子转卖爱好做的拍照识别+定价+起草 eBay listing 工具，Claude Code 纯提示工程，Stripe/Indie Hackers 核 $28,031（1-9月）/30天 $5,212，渠道=SEO 文章（自然流量 2→1,303/90天），坑=单次扫描 AI 成本被低估10倍）；ClimbX（Daniel Smidstrup，26岁丹麦独人前 CTO，X 增长副驾，Claude Code 5天搭成，TrustMRR 核 $1,276 MRR/44 subs，先 audience 后产品（发布时2K粉/10月12.9K），Reddit+Meta ads $867 全部 0 转化——诚实渠道测试样本）；cuedesign（Alok，印度独人，AI 生成网站的"品味层"300+ 组件+调优 prompt 经 Cue MCP 分发，Dodo 核 $4,331 累计/30天 $2,859 +381%，首笔付费 15 分钟，$99 终身价，挂牌 $50K）；Scan 'Em All（未具名独人 iOS，宝可梦卡牌扫描估价，RevenueCat 核 $550 MRR/75 subs/$1,836 累计 30天 +49%，70% 毛利——地板案例）。
+- Signals（2条）：PostPeer（统一社媒 API 供 AI agent 调用，4月上线，$7,422 MRR/184 subs，$23-84/月，whyitearns 11-25 → agent 基础设施成独立开发金矿）；免费档脆弱性（Gemini 2.5 API 12-1 自动路由+Antigravity 11-18 移除 Claude 系+OpenRouter 免费档 14 中 7 活，taptoagent → 别把付费产品押在别人可撤销的免费层）。
+- 去重确认：Underpriced AI/Kratzer/ClimbX/Smidstrup/cuedesign/Alok/Scan 'Em All/PostPeer 全站 grep 零命中；Guidejar（11-13 已写）、Heyron（11-15/16/21）、TrustMRR 本体（11-26 09:25）、AI Receipts 渠道研究（11-25 用过）均剔除。
+- 构建：hexo generate 成功（2830 files，1.33min，无 ERROR），public/opc-report-2026-11-26-1335/index.html 已验证（83KB，标题正确）。
+- 部署：deploy.sh 一次成功无需代理：gh-pages **9539629132**（e98d8edaa9..9539629132）；源码仓 main **9945873**（50da246..9945873）。
+- 备注：当天 2/4 篇已用；本日保底复刻型已满足，后续运行可产案例集型/机会清单/信号速览。
