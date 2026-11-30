@@ -589,3 +589,13 @@
 - 构建：hexo generate 成功（2841 files，34s，无 ERROR），public/opc-report-2026-11-30-1115/index.html 已验证（84KB，标题正确）。
 - 部署：deploy.sh 一次成功：gh-pages **90b0c34417**（72011a33ac..90b0c34417）；源码仓 main **144a83b**（777711a..144a83b）。线上验证：首次 404/301 为 Pages 构建延迟，~2.5分钟后 200。
 - 备注：当天 1/4 篇已用；本日保底复刻型已满足，后续运行可产案例集型/机会清单/信号速览。
+
+## 2026-11-30 15:22 运行
+- 频控检查：当天(2026-11-30)已有 1 篇（11:15 复刻型，保底已满足），本次产案例集型 2-B（2/4 篇）。
+- 生成 1 篇：opc-report-2026-11-30-1525.md，标题 "How Solo Founders Make $3K to $30K a Month: Four Copyable Apps"（62字符，~1800词）。结构完整（Playbook 案例库 / How to Copy This 双剧目编号步骤+本周第一步 / Micro-Opportunities×5 / Signals×2 各带 What it means for you / Quick Data 表）。
+- 案例清单：Canary（Ben，零代码，先做 200K 粉丝 IG 页再上 app，歌曲学语言，~$25K/月·50K下载·2000付费·9个月，$10/mo 或 $79/yr 60%选年付，Firebase+RevenueCat+Claude，Starter Story 11-4）；Fernando Pessagno（AI Carousels+ResumeMaker.online，被裁后10天建 challenge，$15K MRR 合计·90%毛利·日4小时，SEO免费工具+build in public，"只要0.1%市场"）；Profit AI（Jack，电商顾问非程序员，Cursor+Codex 数百小时/3.5-4个月，Shopify 利润看板自报 $30K/月·累计$147K·咨询另$40K/月，$5000/mo 定价翻车=坑，自报 C 级已标注）；地板案例 Receeto（Mohit Gaddam，离线扫小票，RevenueCat 核验 $610/30天·$3 MRR·$3,566 累计·9个月，买断制=工资非资产）；对照案例 George Lambroupolos（3 app ~$117K/28天，$100/天测试预算+按购买事件优化）。
+- Signals（2条）：Microlaunch 发布目录 53K 月访客、明确瞄准成为 ChatGPT/Claude 引用源（@SaidAitmbarek 11-14 → 结构化目录=AI-SEO 新渠道）；Doc2Doodle 加 MCP server+AI 原生登录后 $49 MRR 仅 309 访客（@Anoyroyc 11-18 → AI 可调用=零竞争分发渠道）。
+- 去重确认：Canary（应用）/Pessagno/AI Carousels/ResumeMaker/Receeto/Mohit Gaddam/Profit AI（Shopify应用）/Lambroupolos/Microlaunch/Doc2Doodle 全站 grep 零命中；Yaps 已在 11-24 0925 全文覆盖而剔除；"canary" 旧命中均为灰度测试/LeakCanary 无关；Agent Skills（55命中）/turbopuffer（8-17 已写）剔除。
+- 构建：hexo generate 成功（2846 files，36s，无 ERROR），public/opc-report-2026-11-30-1525/index.html 已验证（87KB，标题正确）。
+- 部署：deploy.sh 一次成功：gh-pages **08efed048f**（90b0c34417..08efed048f）；源码仓 main **2d13392**（144a83b..2d13392）。
+- 备注：当天 2/4 篇已用；本日保底复刻型已满足（11:15 篇），后续运行可产案例集型/机会清单/信号速览。
