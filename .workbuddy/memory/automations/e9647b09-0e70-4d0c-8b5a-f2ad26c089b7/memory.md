@@ -569,3 +569,13 @@
 - 构建：hexo generate 成功（2830 files，1.33min，无 ERROR），public/opc-report-2026-11-26-1335/index.html 已验证（83KB，标题正确）。
 - 部署：deploy.sh 一次成功无需代理：gh-pages **9539629132**（e98d8edaa9..9539629132）；源码仓 main **9945873**（50da246..9945873）。
 - 备注：当天 2/4 篇已用；本日保底复刻型已满足，后续运行可产案例集型/机会清单/信号速览。
+
+## 2026-11-29 11:25 运行
+- 频控检查：当天(2026-11-29)0 篇，无复刻型 → 本次产复刻型 2-A（1/4 篇）。注：11-27/11-28 无产出（前次运行未触发或跳过）。
+- 生成 1 篇：opc-report-2026-11-29-1125.md，标题 "How a Solo Mac App Made $16,658 in Four Days: Copy the Play"（59字符，~1750词）。结构完整（Blueprint 主案例+对比+地板案例 / Tool Stack 表 / 0 to 1 Steps 五问+30天冲刺+本周第一步 / Micro-Opportunities×5 / Signals×2 各带 What it means for you / Quick Data 表）。
+- 案例清单（均 Stripe/TrustMRR 核验）：slideshow.sh（Frederick James，独人 Mac app 重混 TikTok 幻灯片，一次性授权阶梯 $99→$249→$299 无订阅，11-23~26 四天 $16,658，Marc Lou $100K 黑客松 5,976 人榜首+Indie Hackers 两次报道，投入未公开但无广告无订阅后端）；webdesign.so（Jacky Chou，代理公司给本地商家建站，六天 $17,708 但日收入 $7,121→$2,281 衰减=付费流量曲线，首个参赛作品 11-20 被 DQ）；MOGOFF（Maxi Huang，德国独人 AI 自拍游戏，$123 MRR/$1,846 累计，TikTok+SEO 渠道，$55/月成本，正挂牌出售=微退出案例）；辅助数字案例 ChatSEO（$39,527 MRR/815 subs，每周 2-4 个免费 mini 工具引流）与 AbMaxx（Lovable 两个月搭建，$23,549 MRR RevenueCat 核验）。
+- Signals（2条）：Postiz $5M ARR + $30K/月网红投放（quote-post 侦察法可小预算复用）；IndieMakerList 2026 基线数据（独人中位 $9K/月、到 $10K MRR 中位 5 年、退出中位 2.2× 年收入、2023 后 38% 产品是 AI）。
+- 去重确认：slideshow.sh/Frederick James/Jacky Chou/webdesign.so/MOGOFF/Maxi Huang/ChatSEO/AbMaxx/Agentic Aquarium 全站 grep 零命中；$100K 黑客松仅 11-18 提过"开放报名"，本次为结果新角度；Post Bridge/Laper/Postiz 旧文已覆盖，仅作新数据信号。
+- 构建：hexo generate 成功（2837 files，1.43min，无 ERROR），public/opc-report-2026-11-29-1125/index.html 已验证（86KB，标题正确）。
+- 部署：deploy.sh 推送中途一次 HTTP 408 后自动重试成功：gh-pages **72011a33ac**（9539629132..72011a33ac）；源码仓 main **777711a**（9945873..777711a）。线上 opcreport.cn/opc-report-2026-11-29-1125/ 验证 200（首次 404 为 Pages 构建延迟）。
+- 备注：当天 1/4 篇已用；本日保底复刻型已满足，后续运行可产案例集型/机会清单/信号速览。
