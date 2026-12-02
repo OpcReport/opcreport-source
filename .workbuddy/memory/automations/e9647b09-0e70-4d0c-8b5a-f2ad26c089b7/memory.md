@@ -599,3 +599,13 @@
 - 构建：hexo generate 成功（2846 files，36s，无 ERROR），public/opc-report-2026-11-30-1525/index.html 已验证（87KB，标题正确）。
 - 部署：deploy.sh 一次成功：gh-pages **08efed048f**（90b0c34417..08efed048f）；源码仓 main **2d13392**（144a83b..2d13392）。
 - 备注：当天 2/4 篇已用；本日保底复刻型已满足（11:15 篇），后续运行可产案例集型/机会清单/信号速览。
+
+## 2026-11-30 19:35 运行
+- 频控检查：当天已有 2 篇（11:15 复刻型保底已满足、15:25 案例集型），本次产案例集型 2-B（3/4 篇）。
+- 生成 1 篇：opc-report-2026-11-30-1935.md，标题 "How Solo Founders Hit $3K-$14K MRR: Five Apps You Can Copy"（58字符，~1800词）。结构完整（Playbook 案例库 / How to Copy This 双剧目编号步骤+本周第一步 / Micro-Opportunities×5 / Signals×2 各带 What it means for you / Quick Data 表）。
+- 案例清单：Rakazo（Elie Steinbock @elie2222，开源定时 AI agent，$120→$5,020 MRR 四周，9.8K stars，$15/mo hosted，自报已标注非 Stripe 核验）；Debatium（情侣每日话题 app，$13,996 MRR·2,523 subs·$8.99/周·30日 $34,422 +11.9%，whyitearns/TrustMRR 支付数据）；Makelead（@SlakzieArt 21岁学生，B2B AI 获客 Setter AI，$3K MRR）；MyFeedIn（Axel Schapmann，LinkedIn 扩展，公开定价阶梯 €10 终身→€15×65户→€19/月）；Alarmy（2012 单人侧项目，$34M/年·约50%利润率·1亿下载，行为设计长牛对照案例）；BlitzReels 升级路径（€911→€1,865 7天）并入 How to Copy。
+- Signals（2条）：DeepSeek 全家桶 API 拆件定价（搜索 $0.75/千次、抓取 $0.75/千次、OCR $0.225/千页≈1.5分/PDF页，可 1:1 复刻官方 App）；Sand.ai MAGI-2 发布（图生视频全球第一，1080P ¥0.5/秒≈竞品 1/10，将开源权重）。
+- 去重确认：Rakazo/Debatium/MyFeedIn/Makelead/Alarmy/BlitzReels/Steinbock/Schapmann 全站 grep 零命中；Skillry（11-24 已全文覆盖，新数据仅 $6,085→$6,332 小增量）剔除；DeepSeek 拆件定价与 MAGI-2 上新价格未写过（MAGI-2 仅 11-07 提过融资与"即将发布"）；Gemini 4 Carbon 翻倍已在 11:15 篇用过剔除。
+- 构建：hexo generate 成功（2852 files，1.35min，无 ERROR），public/opc-report-2026-11-30-1935/index.html 已验证（84KB）。
+- 部署：deploy.sh 一次成功：gh-pages **a79b7133ef**（08efed048f..a79b7133ef）；源码仓 main **67ebf0c**（2d13392..67ebf0c）。线上 opcreport.cn/opc-report-2026-11-30-1935/ 等待 Pages 构建后验证 200。
+- 备注：当天 3/4 篇已用；本日保底复刻型已满足（11:15 篇），下次运行 1 篇余量，可产机会清单/信号速览型。
