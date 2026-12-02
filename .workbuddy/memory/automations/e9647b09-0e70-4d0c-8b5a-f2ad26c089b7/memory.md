@@ -609,3 +609,13 @@
 - 构建：hexo generate 成功（2852 files，1.35min，无 ERROR），public/opc-report-2026-11-30-1935/index.html 已验证（84KB）。
 - 部署：deploy.sh 一次成功：gh-pages **a79b7133ef**（08efed048f..a79b7133ef）；源码仓 main **67ebf0c**（2d13392..67ebf0c）。线上 opcreport.cn/opc-report-2026-11-30-1935/ 等待 Pages 构建后验证 200。
 - 备注：当天 3/4 篇已用；本日保底复刻型已满足（11:15 篇），下次运行 1 篇余量，可产机会清单/信号速览型。
+
+## 2026-12-02 16:06 运行
+- 频控检查：当天(2026-12-02)0 篇，无复刻型 → 本次产复刻型 2-A（1/4 篇）。注：12-01 无产出。
+- 生成 1 篇：opc-report-2026-12-02-1606.md，标题 "Under $400 to $50K a Month: The One-Week AI App Playbook"（56字符，~1850词）。结构完整（Blueprint 主案例+核验对照+地板+现实检验 / Tool Stack 分环节表 / 0 to 1 Steps 五问+30天冲刺+本周第一步 / Micro-Opportunities×5 / Signals×2 各带 What it means for you / Quick Data 表）。
+- 案例清单：Stacker/Stackr（Misha Manevich，大学生 gap year，Claude 一周建肽类追踪 app，~$50K/28天·真实 MRR ~$23K·日新增 4-5K·工具月费~$346，TikTok 幻灯片 2-3条/天→VA→Doublespeed AI 多账号→付费 UGC，RevenueCat 加速放款日投，年付 upfront 美化现金已诚实标注，自报已核验 C 级处理）；Feather.so（Bhanu Teja Pachipulusu，Notion→博客 SaaS，Stripe Live Verified $46K/mo·$552K ARR·$39-99/mo 阶梯，多年慢牛对照）；VibeLing（Vitaly Pavlenko，词汇 app 为自己而建，13K 安装·~$1,500/mo RevenueCat 截图·付费率 1%→5%·评分 3.7→4.45，地板案例）；Marc Lou 11月账目（X 11-30：$105K/16条收入线，ShipFast $548 "R.I.P."，TrustMRR $40K/mo，收入线轮换现实检验）。
+- Signals（2条）：StepFun Step 5 发布（12-1，智能指数 29→40、API 成本 -36%、输出 token -53%，多平台上线；Qoder $4.90 首月/Command Code MOAT 免费）；The Sandbox Studio 全面免费开放（12-1，自然语言→TS、内置联机/账号/Xsolla 全球收款、$1M 分润池）。
+- 去重确认：Stacker/Stackr/Manevich/VibeLing/Pavlenko/Feather/BhanuTeja/MailCheap/Ship or Die 全站 grep 零命中；Cameron Trew/Kleo（11-24 已写）、FormulaBot/Bressler（11-07 已写）剔除；Marc Lou/TrustMRR/DataFast 旧文仅有旧角度，本次 11-30 新账目为新数据新角度；Step 5 与 Sandbox Studio 均为 12-1 新发布未写过。
+- 构建：hexo generate 成功（2858 files，1.38min，无 ERROR），public/opc-report-2026-12-02-1606/index.html 已验证（85KB，标题正确）。
+- 部署：deploy.sh 一次成功：gh-pages **1856112d9c**（a79b7133ef..1856112d9c）；源码仓 main **ba79dfd**（67ebf0c..ba79dfd）。线上 opcreport.cn/opc-report-2026-12-02-1606/ 首查 404（Pages 构建延迟），2 分钟后 200。
+- 备注：当天 1/4 篇已用；本日保底复刻型已满足，后续运行可产案例集型/机会清单/信号速览。
