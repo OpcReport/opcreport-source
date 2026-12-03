@@ -619,3 +619,13 @@
 - 构建：hexo generate 成功（2858 files，1.38min，无 ERROR），public/opc-report-2026-12-02-1606/index.html 已验证（85KB，标题正确）。
 - 部署：deploy.sh 一次成功：gh-pages **1856112d9c**（a79b7133ef..1856112d9c）；源码仓 main **ba79dfd**（67ebf0c..ba79dfd）。线上 opcreport.cn/opc-report-2026-12-02-1606/ 首查 404（Pages 构建延迟），2 分钟后 200。
 - 备注：当天 1/4 篇已用；本日保底复刻型已满足，后续运行可产案例集型/机会清单/信号速览。
+
+## 2026-12-02 21:03 运行
+- 频控检查：当天已有 1 篇（16:06 复刻型保底已满足），本次产案例集型 2-B（2/4 篇）。
+- 生成 1 篇：opc-report-2026-12-02-2103.md，标题 "One-Time $19 Mac App, $14K a Month: Four Verified Solo Plays"（60字符，~1700词）。结构完整（Playbook 案例库×4 / How to Copy This 编号步骤+本周第一步 / Micro-Opportunities×5 / Signals×2 各带 What it means for you / Quick Data 表）。本期主题：一次性买断/端侧处理/零服务器成本结构的反订阅案例。
+- 案例清单：Toolbox（Nikhil Barik，SwiftUI Mac 100+工具一键买断 $19-39，上线6周 $14.1K Nov/累计$19,052·950+付费·DodoPayment核验，挂牌$250K≈1.5x年化）；Vsub（Ethan Nguyen 越南，AI面无脸视频生成，Lemon Squeezy 核验 $13.2K MRR·自称 $50K-80K 总额互相矛盾已标注·挂牌出售）；Stampa（T Timothy，照片邮票手账 app，端侧处理100%毛利，$388 MRR·103 subs·28K下载·RevenueCat核验，纯TikTok/IG自然流）；WalletGPT（Afaq Ahmed 巴基斯坦，语音记账，$47 MRR·22个月·$1,375 累计，诚实地板案例，与 Stampa 对照归因于定位与分发）。
+- Signals（2条）：Lemon Squeezy 关停（11-16 停新店注册、2027-03-31 停止支付，迁移窗口=机会）；DeepSeek V4.1 Flash 1017 降价今日生效（input $0.15→$0.02、output $0.6→$0.2、cache $0.001，llmprices.net 12-02）。
+- 去重确认：Toolbox/Barik/mactoolbox/Vsub/Stampa/WalletGPT/Afaq Ahmed 全站零命中；Store Stock Checker（11-25 全文已写）、Heyron（3篇已写）、Agent37、IndieMakerList 基线数据（11-24/11-29 两次）、Step 5 与 Sandbox Studio（当日 16:06 篇已用）全部剔除；Lemon Squeezy 关停与 V4.1 Flash 12-02 降价为新数据。
+- 构建：hexo generate 成功（2863 files，44s，无 ERROR），public/opc-report-2026-12-02-2103/index.html 已验证（84KB，标题正确）。
+- 部署：deploy.sh 一次成功：gh-pages **6a00842128**（1856112d9c..6a00842128）；源码仓 main **b2196f4**（ba79dfd..b2196f4）。
+- 备注：当天 2/4 篇已用；保底复刻型已满足，后续运行可产机会清单/信号速览。
