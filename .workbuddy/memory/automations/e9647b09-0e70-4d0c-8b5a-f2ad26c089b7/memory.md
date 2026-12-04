@@ -629,3 +629,13 @@
 - 构建：hexo generate 成功（2863 files，44s，无 ERROR），public/opc-report-2026-12-02-2103/index.html 已验证（84KB，标题正确）。
 - 部署：deploy.sh 一次成功：gh-pages **6a00842128**（1856112d9c..6a00842128）；源码仓 main **b2196f4**（ba79dfd..b2196f4）。
 - 备注：当天 2/4 篇已用；保底复刻型已满足，后续运行可产机会清单/信号速览。
+
+## 2026-12-04 08:26 运行
+- 频控检查：当天(2026-12-04)0 篇，无复刻型 → 本次产复刻型 2-A（1/4 篇）。注：12-03 已有 2 篇（1150 复刻型 + 1210 案例集型）。
+- 生成 1 篇：opc-report-2026-12-04-0826.md，标题 "Zero Ads to $37K MRR: The Solo Musician's AI Tool Play"（55字符，~1800词）。结构完整（Blueprint 主案例+公式案例+衰减案例 / Tool Stack 分环节表（声明 SoundBoost 内部栈未公开，按复制者视角组栈）/ 0 to 1 Steps 五问+30天冲刺+本周第一步 / Micro-Opportunities×5 / Signals×2 各带 What it means for you / Quick Data 表）。
+- 案例清单：SoundBoost.ai（Berkan Cesur，土耳其音乐人，AI 母带处理→音频工具包（分轨/人声分离/视觉/MV生成），TrustMRR Stripe+RevenueCat 双核验 $37,100 MRR·3,100 subs·末30天现金 $60,500·累计 $421K，纯口碑零广告，12个月内核验增长 6x，2023-11 起家）；Benjamin Chen（陳昱安，台湾21岁学生，45 app/年 + Snag 上线4个月 $30K MRR + 10x 公司年收 $5M，每 app NT$30K≈$950 广告测试预算+止损公式，Sensor Tower 竞品收入 DD，Starter Story 访谈）；衰减案例 ThreadMaster（Austin Armstrong，$9/mo AI 帖子生成器，TrustMRR 核验 2025-12 月收 $8,900 → 2026-12 MRR $4,000，12个月核验腰斩=单功能不迭代即衰减）。
+- Signals（2条）：Z.AI 12-2 开放 GLM-5.4 API（$1.40/$4.40 每百万token 同前代价）+ 48小时内 Mistral EU 报价 cached token 便宜 46%（$0.14 vs $0.26）→ 模型账单可跨渠道比价；B站 12-1 AI开源先锋计划（亿级流量池+AI工程师认证快通，万星开发者入驻，AI开发者+87%/日均播放1700万）→ 公开记录构建过程的免费分发逻辑可迁移到 YouTube/TikTok。
+- 去重确认：SoundBoost/Diktatorial/Berkan Cesur/ThreadMaster/Austin Armstrong/Benjamin Chen/Snag/GLM-5.4/B站先锋计划 全站 grep 零命中；AudioPen（08-20 已写）、State Shift/Johnny Miller（07月3篇）、CaptureFlow（11-21 排行榜提及）、SpaceWise（12-03 已写）剔除。
+- 构建：hexo generate 成功（2884 files，1.4min，无 ERROR），public/opc-report-2026-12-04-0826/index.html 已验证（87KB，标题正确）。
+- 部署：deploy.sh 一次成功（运行 9m19s）：gh-pages **9fa6655d89**（29a17f0bc2..9fa6655d89）；源码仓 main **8b393d0**（ea6ce8f..8b393d0）。线上 opcreport.cn/opc-report-2026-12-04-0826/ 首查 404（Pages 构建延迟），~2.5分钟后 200。
+- 备注：当天 1/4 篇已用；本日保底复刻型已满足，后续运行可产案例集型/机会清单/信号速览。
