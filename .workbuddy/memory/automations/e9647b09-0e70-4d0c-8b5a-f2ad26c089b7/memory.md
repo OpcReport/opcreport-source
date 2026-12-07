@@ -639,3 +639,13 @@
 - 构建：hexo generate 成功（2884 files，1.4min，无 ERROR），public/opc-report-2026-12-04-0826/index.html 已验证（87KB，标题正确）。
 - 部署：deploy.sh 一次成功（运行 9m19s）：gh-pages **9fa6655d89**（29a17f0bc2..9fa6655d89）；源码仓 main **8b393d0**（ea6ce8f..8b393d0）。线上 opcreport.cn/opc-report-2026-12-04-0826/ 首查 404（Pages 构建延迟），~2.5分钟后 200。
 - 备注：当天 1/4 篇已用；本日保底复刻型已满足，后续运行可产案例集型/机会清单/信号速览。
+
+## 2026-12-04 12:45 运行
+- 频控检查：当天已有 1 篇（08:26 复刻型保底已满足），本次产案例集型 2-B（2/4 篇）。
+- 生成 1 篇：opc-report-2026-12-04-1245.md，标题 "AI Side Hustle Math: 3 Verified Plays From $6.5K to $50K a Month"（64字符，~1700词）。结构完整（Playbook 案例库×3 / How to Copy This 编号步骤+本周第一步 / Micro-Opportunities×5 / Signals×2 各带 What it means for you / Quick Data 表）。本期主题：受众阶梯——三个核验 AI 教育案例从 0 粉丝到 51K 粉丝的收入对照。
+- 案例清单：PocketDPE（London Moren，FAA checkride 口试 AI 模拟 app，RevenueCat 核验 $6,576 MRR·266 subs·累计 $26,377·11月 $13K/30天，6月上线、9月改名+三考官persona后 10 月爆发 $9.9K，零广告纯 App Store，84% 利润率为自报且有"重度用户 AI 成本倒挂"诚实标注）；AI Money Group / AI Persona Method（Jeff J Hunter，AI persona 课程+Skool 社区+顾问认证，Stripe 核验 $8,900 MRR·100 subs·累计 $393K，$49 社区/$297 课程，5.5K X 粉丝+1.2M 浏览爆款帖，launch 型收入 9-10月 $2K → 11月 $20.1K，90% 自报利润率）；DataExpert.io（Zach Wilson，$119/mo 数据工程+AI 课程+bootcamp+$50 模拟面试，Stripe 核验 $50,300 MRR·780 subs·累计 $4.95M，51.3K X 粉丝，MRR 自 10 月 -9.9% 但现金 11 月 $124K=launch 模式，订阅基数流失为诚实警示）。
+- Signals（2条）：TrustMRR 市集退出通道（365 天 175 笔收购、平均 23 天成交、中位 2.2x 年收入、$29 挂牌费，IndieMakerList 12-03 数据）→ 产品即资产；WhyItEarns 12-04 月报（239 个核验产品，SEO 最常见渠道 56%，content creation 类 $1K-10K 段最挤 17 家中位 $3,527）→ 选窄 B2B/考试类目。
+- 去重确认：PocketDPE/London Moren/checkride/AI Money Group/Jeff J Hunter/AI Persona Method/DataExpert/Zach Wilson 全站 grep 零命中；Stencil AI/CallCloud/CreativeClaw/notis/Heyron/MausBot/GojiberryAI/1Lookup/Polifly/ParakeetAI/Stan/Private Enterprise 均已写过剔除。
+- 构建：hexo generate 成功（2889 files，1.8min，无 ERROR），public/opc-report-2026-12-04-1245/index.html 已验证（86KB，标题正确）。
+- 部署：deploy.sh 成功（12m33s）：gh-pages **acd9b27392**（9fa6655d89..acd9b27392）；源码仓 main **217b9f1**（8b393d0..217b9f1）。线上 opcreport.cn/opc-report-2026-12-04-1245/ 首查 404（Pages 构建延迟），~2.5分钟后 200。
+- 备注：当天 2/4 篇已用；保底复刻型已满足，后续运行可产机会清单/信号速览。
