@@ -649,3 +649,14 @@
 - 构建：hexo generate 成功（2889 files，1.8min，无 ERROR），public/opc-report-2026-12-04-1245/index.html 已验证（86KB，标题正确）。
 - 部署：deploy.sh 成功（12m33s）：gh-pages **acd9b27392**（9fa6655d89..acd9b27392）；源码仓 main **217b9f1**（8b393d0..217b9f1）。线上 opcreport.cn/opc-report-2026-12-04-1245/ 首查 404（Pages 构建延迟），~2.5分钟后 200。
 - 备注：当天 2/4 篇已用；保底复刻型已满足，后续运行可产机会清单/信号速览。
+
+## 2026-12-07 12:00 运行
+- 频控检查：当天 0 篇，无复刻型 → 本次产复刻型 2-A（1/4 篇）。
+- 生成 1 篇：opc-report-2026-12-07-1200.md，标题 "Solo Founder, 9 Years, $2.6M: The Anti-Hype App Playbook"（56字符，~1800词）。主题：反 hype 慢复利——对冲近期 Heyron/ThreadMaster 衰减案例。
+- 案例清单：Amazing Marvin（Christina Willner，苏黎世，2014 自用痛点起步、2017 上线，9 年 bootstrapped，TrustMRR Stripe 核验 $27,301 MRR/3,056 subs/$2.625M 累计/近30天 $31,574 +36%，$8-12/mo，SEO+newsletter+affiliate，50 strategies 定制化）；DropMyPage（Atul，HTML/PDF→短链+二维码，上线33天获首个陌生付费用户 $9.99/mo，日访客~20，免费7天过期/Pro永久）；LaunchShots（Sedat OKUTAN，土耳其，免费 App 截图工具+MCP server，支持者付款 $319 累计，DodoPayment 核验）。
+- Signals（2条）：IndieMakerList State of Indie Makers 2026（911 makers，36% solo，$10K MRR 中位耗时5年，收入报告者中位 $26K/mo）；发布目录免费通道关闭（BetaList 全付费、Toolify $99、TAAIFT $49，ShowMeYourSaaS 11月数据）→ 自有渠道为唯一免费复利分发。
+- 去重确认：Scira/Zaid Mukaddam、Heyron/Robbie Houston、StoryShort/Samuel Rondot 12-06 已写；Tsenta 为 YC 融资盘（$500K）不符小而美标准排除；Amazing Marvin/DropMyPage/LaunchShots/Tsenta 全站 grep 零命中（Tsenta 未用）。
+- 构建：hexo generate 成功（2895 files，1.9min，无 ERROR），public/opc-report-2026-12-07-1200/index.html 86KB 已验证。注意：node 版本已升级为 22.23.4-6（旧路径 22.22.2-6 不存在，`node` 直在 PATH）。
+- 部署：deploy.sh 首跑遇 .deploy_git 陈旧 index.lock（12-06 16:56 遗留，无 git 进程）→ 删除后重跑成功但 push 因网络 connection reset 失败；本地提交 c4d2640223 已建。用代理 127.0.0.1:10090 手工补推：gh-pages acd9b27392..c4d2640223 成功；源码仓 origin remote（走 GCM）挂起 19min 被杀，改用 token 内嵌 URL + 代理推送成功 217b9f1..70a4869。经验：源码仓推送必须用 x-access-token 内嵌 URL 方式，GCM 会挂起。
+- 线上验证：https://opcreport.cn/opc-report-2026-12-07-1200/ HTTP 200。
+- 备注：当日 1/4 篇已用；复刻型保底已满足，后续运行可产案例集型/机会清单/信号速览。
