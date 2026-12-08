@@ -660,3 +660,13 @@
 - 部署：deploy.sh 首跑遇 .deploy_git 陈旧 index.lock（12-06 16:56 遗留，无 git 进程）→ 删除后重跑成功但 push 因网络 connection reset 失败；本地提交 c4d2640223 已建。用代理 127.0.0.1:10090 手工补推：gh-pages acd9b27392..c4d2640223 成功；源码仓 origin remote（走 GCM）挂起 19min 被杀，改用 token 内嵌 URL + 代理推送成功 217b9f1..70a4869。经验：源码仓推送必须用 x-access-token 内嵌 URL 方式，GCM 会挂起。
 - 线上验证：https://opcreport.cn/opc-report-2026-12-07-1200/ HTTP 200。
 - 备注：当日 1/4 篇已用；复刻型保底已满足，后续运行可产案例集型/机会清单/信号速览。
+
+## 2026-12-08 10:35 运行
+- 频控检查：当天 0 篇，无复刻型 → 产复刻型 2-A（1/4 篇）。
+- 生成 1 篇：opc-report-2026-12-08-1035.md，标题 "From $5K to $15K a Month: The Non-Coder's AI Rebuild Playbook"（61 字符，~1850 词）。
+- 案例清单：State Shift（Jonny Miller，非程序员用 Claude Code ~$200/mo 两周重建焦虑 app，$5K→~$15K/mo；TrustMRR RevenueCat 核验 $6,478 MRR/930 subs/30天 $13,426/累计 $89,882/-14% 诚实标注；渠道=email list+TikTok 创作者 Izzy 合作）；Tinkerer Club（Kitze，终身制付费社区 <$400K/年，~1,390+ 会员 $299 一次性）；Recus（Jeet Vani，AI QA agent，$2K MRR，Reddit build-in-public 100K+ 浏览）；Podhoc（David Pelayo，€331→€1,080 MRR 文本转播客）。
+- Signals（2 条）：AI 工具账单上涨（Gemini API 12-01 翻倍 $4/$20、Cursor $30/$100/$200 改版、Copilot Fusion 折扣结束 +43% credits）→ AI stack 月账单 $60-120 需自付；Apple 2027-01-01 起 App Store 五类目（含 SaaS）加州征销售税（开发者分成不变）。
+- 去重确认：FormulaBot（11-07 已写）、cuedesign（11-26）、Kleo（11-24）、Bazzly/Bosley（11-24）、ParakeetAI（已剔除）均排除；State Shift/Tinkerer Club/Recus/Podhoc 全站 grep 零命中。
+- 构建：hexo generate 成功（2898 files，53s，无 ERROR），public/opc-report-2026-12-08-1035/index.html 85KB 已验证。
+- 部署：deploy.sh 一次成功。gh-pages c4d2640223..449a198d40；源码 main 70a4869..5fd8702。线上 https://opcreport.cn/opc-report-2026-12-08-1035/ HTTP 200。
+- 备注：当日 1/4 篇已用；复刻型保底已满足，后续运行可产案例集/机会清单/信号速览。
