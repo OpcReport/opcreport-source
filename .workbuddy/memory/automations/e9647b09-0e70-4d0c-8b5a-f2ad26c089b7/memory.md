@@ -670,3 +670,13 @@
 - 构建：hexo generate 成功（2898 files，53s，无 ERROR），public/opc-report-2026-12-08-1035/index.html 85KB 已验证。
 - 部署：deploy.sh 一次成功。gh-pages c4d2640223..449a198d40；源码 main 70a4869..5fd8702。线上 https://opcreport.cn/opc-report-2026-12-08-1035/ HTTP 200。
 - 备注：当日 1/4 篇已用；复刻型保底已满足，后续运行可产案例集/机会清单/信号速览。
+
+## 2026-12-08 12:03 运行
+- 频控检查：当天已有 1 篇（10:35 复刻型保底已满足），本次产案例集型 2-B（2/4 篇）。
+- 生成 1 篇：opc-report-2026-12-08-1203.md，标题 "Sell Tools to AI Agents: 3 Solo Plays From $789 to $28K MRR"（60字符，~1750词）。结构完整（Playbook 案例库×3 / How to Copy This 编号步骤+本周第一步 / Micro-Opportunities×5 / Signals×2 各带 What it means for you / Quick Data 表）。本期主题：把工具卖给 AI 代理——网关/装手/技能包三种切入角度。
+- 案例清单：Apiframe（Renaud 新加坡，2021-08 起 solo 5年，一条 API 聚合 70+ 生成式媒体模型（Seedance/Hailuo/Midjourney/Suno），TrustMRR Stripe 核验 $28,042 MRR·697 subs·$564,095 累计·30天 $41,800·~67% 毛利，官方伙伴 BytePlus/阿里云/MiniMax，9,800 用户，MCP server 已上，月度轨迹 2025-10 $10.4K→2026-09 $39.5K）；Orion Edits（Nishant 印度，2026-11-19 上线，$29 一次性给 Claude Code/Desktop 装 FFmpeg 本地视频剪辑工具，TrustMRR Dodo Payments+Razorpay 核验首 30 天 $16,018（11月 $9,328+12月初 $6,689），MRR 仅 $116/4 subs=launch rush 诚实标注，护城河薄已写明）；Lockie Skills（kjuu 法国 PENRA，2026-10 上线 14 个 AI SEO skills 包（28脚本/57模板/72笔记），€25 一次性至 12-25 后 €99，Polar 核验 $789 累计·100+ 买家，渠道 Reddit/X/LinkedIn，DR 0，12-01 改名迁移域名踩 53/53 页 canonical 坑（一个环境变量）且公开复盘）。
+- Signals（2条）：MCP Meter 12-08 v0.1.0 发布（付费 MCP 市场场+计量代理+Stripe Connect 打款，前 100 publisher 锁定 10% 抽成 12 个月）；AgentMarketIndex 12-07 快照（218,855 个 MCP/x402 服务，98,275 有实际调用，30 天 3.36M 次调用按牌价约 $96K，均值 $0.034/次，周支付 438K 笔）→ 按次收入微小，真实收入仍靠人类订阅/一次性购买。
+- 去重确认：Apiframe、Orion Edits、Nishant、WaLead、Lockie、founderdesk 全站 grep 零命中；Postiz 主体 11-19/11-29 已深度写过两次（本次 $503K 新数据仍跳过）；AutoClip（11-25）、Private Enterprise（已写）、Bosley/Bazzly（11-24）、ParakeetAI、StoryShort（12-06）剔除。
+- 构建：hexo generate 成功（2899 files，55s，无 ERROR），public/opc-report-2026-12-08-1203/index.html 85KB 已验证（标题正确）。
+- 部署：deploy.sh 一次成功：gh-pages 449a198d40..**72f25d0c24**；源码仓 main 5fd8702..**4847e2c**。线上 https://opcreport.cn/opc-report-2026-12-08-1203/ HTTP 200（Pages 构建延迟 ~2.5 分钟后验证）。
+- 备注：当日 2/4 篇已用；复刻型保底已满足，后续运行可产机会清单/信号速览/案例集型。
