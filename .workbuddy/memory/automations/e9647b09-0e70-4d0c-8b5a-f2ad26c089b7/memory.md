@@ -680,3 +680,13 @@
 - 构建：hexo generate 成功（2899 files，55s，无 ERROR），public/opc-report-2026-12-08-1203/index.html 85KB 已验证（标题正确）。
 - 部署：deploy.sh 一次成功：gh-pages 449a198d40..**72f25d0c24**；源码仓 main 5fd8702..**4847e2c**。线上 https://opcreport.cn/opc-report-2026-12-08-1203/ HTTP 200（Pages 构建延迟 ~2.5 分钟后验证）。
 - 备注：当日 2/4 篇已用；复刻型保底已满足，后续运行可产机会清单/信号速览/案例集型。
+
+## 2026-12-09 09:00 运行
+- 频控检查：当天 0 篇，无复刻型 → 产复刻型 2-A（1/4 篇）。
+- 生成 1 篇：opc-report-2026-12-09-0900.md，标题 "How Solo Founders Sell AI to Boring Businesses for $14K MRR"（59字符，~1800词）。主题：无聊生意的 B2B AI（核验案例为主）。
+- 案例清单：NotFair（Tong Chen 美国，2026-04 创立，AI 管 Google Ads 找浪费，TrustMRR 核验 $14,400 MRR/120 subs≈$120每客/累计 $65,400，5月首月 $5,300→8月峰值 $15,100，10-20 挂牌 $1.5M，2,700 ad accounts/95% 毛利为创始人自报已标注）；AutoPrintEmail（mitch/kelonye 阿联酋，2025-12，邮件自动打印桌面 app，核验 ~$615 MRR/31 subs/累计 $26,320，主力 $499 买断 license 致 30 天现金 $1.2K-10.4K 波动已标注，Shopify/微软商店分发，DR 27）；MakerMap（Martijn Verbove 荷兰，核验 $173 MRR/19 subs/$1,102 累计，vibe-coded 地板案例）；Decible（AI 配音 $1,900/30天自报）；Budget Bestie（信封记账 app ~$20K/月自报未核验已标注，无银行连接+3000万播放短视频）。
+- Signals（2条）：BigIdeasDB 11-05 核验分布（1,350 个 AI 产品中位 $190/月，过 $10K 仅 5.4%，前 1% 占 54.6% MRR）；卖成品 vs 卖菜单（TrustMRR 数据 12月分析：成品型中位 $350/客 vs wrapper $46，63 客 vs 470 客到 $22K/月）。
+- 去重：GETebook.ai（11-21 提及）、Mono/Kamber（11-30 已写）、QR Code AI（11-25 深度写过）全部剔除；NotFair/AutoPrintEmail/MakerMap/Verbove/Decible/Budget Bestie/VoiceCheap 全站 grep 零命中。
+- 构建：hexo generate 成功（2901 files，1.53min，无 ERROR），public/opc-report-2026-12-09-0900/index.html 87KB 标题已验证。
+- 部署：deploy.sh 本地提交成功但双仓 push 网络失败（connection reset）；代理 127.0.0.1:10090 手工补推：gh-pages 72f25d0c24..**3273db2dbe**；源码 main 4847e2c..**29191ae**（x-access-token 内嵌 URL）。线上 https://opcreport.cn/opc-report-2026-12-09-0900/ HTTP 200。
+- 备注：当日 1/4 篇已用；保底复刻型已满足。
