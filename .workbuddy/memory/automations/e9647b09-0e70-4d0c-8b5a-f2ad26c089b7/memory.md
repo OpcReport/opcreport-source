@@ -700,3 +700,13 @@
 - 构建：hexo generate 成功（2904 files，1.87min，无 ERROR），public/opc-report-2026-12-09-1200/index.html 84KB 标题已验证。
 - 部署：deploy.sh 一次成功（10m33s）：gh-pages 3273db2dbe..**220f45b6d0**；源码 main 29191ae..**d14edfb**。线上 https://opcreport.cn/opc-report-2026-12-09-1200/ 首查 404（Pages 延迟），~2.5分钟后 200。
 - 备注：当日 2/4 篇已用；保底复刻型已满足（09:00），后续运行可产机会清单/信号速览/案例集型。
+
+## 2026-12-10 08:15 运行
+- 频控检查：当天 0 篇，无复刻型 → 产复刻型 2-A（1/4 篇）。
+- 生成 1 篇：opc-report-2026-12-10-0815.md，标题 "Under $3K to $4,300 a Month: Sell AI Where You're Known"（56字符，~1900词）。主题：在你已有公信力的领域卖 AI（领域权威→产品）。
+- 案例清单：FootballGPT（Kevin Middleton 苏格兰 UEFA 教练，无开发团队，TrustMRR Stripe 核验 $4,296/mo，7 Dec 2026；声称 $8K/mo 未过验、9月自报 19K+ 注册、自报 <$3K 投入/7个app、$95/mo 工具费，校准点=复刻难度仅 5/10，核心是15年教练公信力）；ChatDash（美国，2024-04 创立，bootstrap 独营，白标 AI 语音代理仪表盘卖给代理商，TrustMRR 核验 $16,800 MRR/86 subs≈$200每客/$620K 累计，30天波动 $15.3K-$24K 已标注）；MediaFast（Arthur 21岁 巴库，Reddit 营销工具，6次封号教训，自报 ~$70K 累计/~$7K/mo 未核验已标注，v3 定价 $119 买断+$499 DFY+$1,999 引用服务，150+用户，自报 <$10 起步）；Affonso Revenue Pass（$49 用到联盟收入过 $1 万，作定价战术素材，无核验 MRR）。
+- Signals（2条）：AI Receipts 排行榜同档 MRR 客户数对比（$26/客需600 vs $200/客需86，全部支付核验）；Agent Money List 145 家核验 AI-agent 业务合计 $687,625/mo，头部全是无聊 B2B（SEOBOT $36.6K/SEO、Reddit agency $31.5K 等）。
+- 去重确认：FootballGPT/Middleton/ChatDash/MediaFast/Affonso/Arthur Yuzbashev 全站 grep 零命中；Amazing Marvin（12-07 已写全文）、Kleo（11-24 全文）、Personal Best（12-03）、Recus/Podhoc/Lockie（12-08）、Heyron/StoryShort/White Glove/Postiz 全部剔除。
+- 构建：node 版本已升级至 22.23.4-6（旧路径 22.22.2-6 失效，`node` 已在 PATH 直接可用）；hexo generate 成功（2906 files，54s，无 ERROR），public/opc-report-2026-12-10-0815/index.html 88KB 标题已验证。
+- 部署：deploy.sh 首次双仓 push 网络失败；第2次运行 gh-pages 推送成功 220f45b6d0..**ddf55c8daa**；源码仓仍失败（GCM 弹窗报错），代理手工补推：d14edfb..**e85a8bb**（x-access-token 内嵌 URL + http.proxy=127.0.0.1:10090）。线上 https://opcreport.cn/opc-report-2026-12-10-0815/ HTTP 200。
+- 备注：当日 1/4 篇已用；保底复刻型已满足，后续运行可产案例集/机会清单/信号速览。
