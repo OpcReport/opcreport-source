@@ -690,3 +690,13 @@
 - 构建：hexo generate 成功（2901 files，1.53min，无 ERROR），public/opc-report-2026-12-09-0900/index.html 87KB 标题已验证。
 - 部署：deploy.sh 本地提交成功但双仓 push 网络失败（connection reset）；代理 127.0.0.1:10090 手工补推：gh-pages 72f25d0c24..**3273db2dbe**；源码 main 4847e2c..**29191ae**（x-access-token 内嵌 URL）。线上 https://opcreport.cn/opc-report-2026-12-09-0900/ HTTP 200。
 - 备注：当日 1/4 篇已用；保底复刻型已满足。
+
+## 2026-12-09 12:00 运行
+- 频控检查：当天已有 1 篇（09:00 复刻型保底已满足），本次产案例集型 2-B（2/4 篇）。
+- 生成 1 篇：opc-report-2026-12-09-1200.md，标题 "No Paid Ads to $50K MRR: 3 Verified Solo Plays to Copy"（55字符，~1700词）。主题：零付费广告的核验 solo 案例（程序化 SEO / 产品化服务 / 流量地板）。
+- 案例清单：Frontrun（Jon Gall 美国，前 crypto VC Partner，2025-10 前从没写过代码，AI 辅助 6500+ GitHub commits，2026-02-12 创立 VC 项目挖掘工具（X 关注图谱信号+程序化公司页），TrustMRR Stripe 核验 $12,545 MRR/114 subs/$50,086 累计/80% 毛利，272 天到 $10K（公开纠错"非6周"），$99/$199 定价，4,269 索引 URL 零广告）；White Glove Content（Dylan N.，产品化无脸视频工作室订阅 $54/$124/$284 月付 $0 setup，核验 $49,900 MRR/420 subs≈$120每客，2026-04 创立首满月 $22.4K→9月峰值 $68.3K→12月滑至 $51.5K 已挂牌 $2.5M，服务无软件护城河衰减已标注）；INXANITY Labs（inxanity! 单人，2026-10 上线浏览器游戏目录 1200+款 + $19.99/mo AI 游戏模组启动器，Whop 核验 $567 MRR/28 subs/$2,235 累计 + 广告~$150/天，10月8-22 670K访客一半自然搜索=高流量弱变现地板案例，已挂牌出售）；匿名多智能体本地商家落地页代理（7个 Claude agent，自称 47客×$400≈$18.8K/月、API 月账单 $480，X 12-04 病毒帖，全部自报未核验 C 级已标注为 blueprint）。
+- Signals（2条）：Coffounder 12-02 数据（326 位创始人自报 MRR 中位 $2,000/月，35% 低于 $1K，91 位过 $10K，幸存者偏差已注明）；The AI Receipts 12-08 X 渠道分析（35 家有渠道来源的核验 AI 业务仅 7 家列 X、3 家主打且均有存量受众，零粉丝实测 $532/97天 → X=信任引擎非流量引擎）。
+- 去重确认：Frontrun/Jon Gall/INXANITY/White Glove 全站 grep 零命中；Kolbo.AI、Laper、PlugKit（11-07/11-23 已写）、StoryShort/useArtemis（12-06）、Heyron、Postiz（写过两次）、CaptureFlow（11-21 提及）、ParakeetAI、Stencil AI 均剔除；White Glove 今日 09:00 篇仅作卖成品数据点提及，本次为全文案例（时间线/衰减/挂牌为增量）；Coffounder 数据与 X 渠道分析未写过。
+- 构建：hexo generate 成功（2904 files，1.87min，无 ERROR），public/opc-report-2026-12-09-1200/index.html 84KB 标题已验证。
+- 部署：deploy.sh 一次成功（10m33s）：gh-pages 3273db2dbe..**220f45b6d0**；源码 main 29191ae..**d14edfb**。线上 https://opcreport.cn/opc-report-2026-12-09-1200/ 首查 404（Pages 延迟），~2.5分钟后 200。
+- 备注：当日 2/4 篇已用；保底复刻型已满足（09:00），后续运行可产机会清单/信号速览/案例集型。
