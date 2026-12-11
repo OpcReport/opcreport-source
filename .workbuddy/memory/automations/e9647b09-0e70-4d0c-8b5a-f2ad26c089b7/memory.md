@@ -720,3 +720,13 @@
 - 构建：hexo generate 成功（2908 files，2.35min，无 ERROR），public/opc-report-2026-12-10-1200/index.html 86KB 标题已验证。
 - 部署：deploy.sh 一次成功（11m42s）：gh-pages ddf55c8daa..**b2b7b329c2**；源码 main e85a8bb..**43a659d**。线上 https://opcreport.cn/opc-report-2026-12-10-1200/ 首查 404（Pages 延迟），45秒后复查 200。
 - 备注：本次修复了文章中误留的一段中文片段（切入方式→How to enter）。今日 2/4 篇已用。
+
+## 2026-12-11 09:00 运行
+- 频控检查：当天 0 篇，无复刻型 → 产复刻型 2-A（1/4 篇）。
+- 生成 1 篇：opc-report-2026-12-11-0900.md，标题 "How One Founder Made $9,100 in a Month With AI Santa Videos"（59字符，~1900词）。主题：具体付费时刻（节日/截止日）+ 按分租用 AI 流水线。
+- 案例清单：Nordpolgruß（Jette Lakeberg/JL Digital，德国下萨克森一人公司，AI 圣诞老人定制视频 €19.90 首个孩子+€6.99 兄弟妹+€4.90 照片+€4.99 电话，Stripe/TrustMRR 核验 $9,100/30天、$13,500 累计，11-17 首单→11-22 上 Meta 广告约52条→12-05 峰值单日 $1,100（St Nicholas 节前），流水线全具名 OpenAI+ElevenLabs+fal.ai+Vercel+Stripe+Brevo，Ship or Die 黑客松第8/7500，已如实标注同 Stripe 账户有 $4,400 旧产品收入、广告费未公开、季节性 12-24 截止）；RankInPublic（Antonio Escudero 24岁，越南岘港，退学+最后$4000+三次失败项目，Hetzner $5 VPS 免费周赛 1v1 擂台，参赛者自带投票者飞轮，2026春转向 140+ 目录代提交 DFY 服务 $4K→$13.5K→自报 $17-20K/月（MRR Story 未审计）+峰值日$2,800+8000用户+零广告，AIVizens 11-23 版本称累计$33K，两源口径矛盾已标注）；Figmentor（O OTHMANE，Figma→Elementor 转换插件，Paddle/TrustMRR 核验 $1,498 MRR/112 subs/$44,103 累计，自报 $1,969 MRR/158 subs/95% 毛利已标为上限，DR12 靠博客+SEO+Reddit，2025-08 创立，现挂牌出售，低于 $2,800 门槛如实标注为核验小数字案例）。
+- Signals（2条）：Anchor Terminal Show HN 大数据研究（153,892 帖，2026 十点率 7.8% vs 2023 18.5%，63% 零评论，发帖者 31,906 vs 9,068，dang 猜测 AI 助手指引用户发帖 → Show HN 作为渠道 2.4 倍变难，要做会复利的自有渠道）；Fluf（法国，10月创立，2周 186 用户 $1,063 Stripe 核验，$149 买断，仅靠半病毒推文，创始人自认所有增长渠道未动 → 第二个月靠未建的渠道）。
+- 去重确认：Nordpolgruß/Jette/JL Digital/RankInPublic/Escudero/Figmentor/OTHMANE/Anchor Terminal/LISTMINER 全站 grep 零命中；Voicy（11-12 已发核心数据 $12K MRR/1,495用户）、Scira/Mukaddam（12-06 全文）、Kitze/Tinkerer（12-08）、Jack Friks/Post Bridge（11-23）、Mohd Danish（7月旧文）、Heyron（12-09/10）全部剔除。
+- 构建：hexo generate 成功（2910 files，57s，无 ERROR），public/opc-report-2026-12-11-0900/index.html 90KB 标题已验证。
+- 部署：deploy.sh 一次成功（10m53s）：gh-pages b2b7b329c2..eb2b2323c1；源码 main 43a659d..dc6b934。线上 https://opcreport.cn/opc-report-2026-12-11-0900/ 部署后约1分钟 HTTP 200。
+- 备注：当日 1/4 篇已用；保底复刻型已满足，后续运行可产案例集/机会清单/信号速览。
