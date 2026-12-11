@@ -730,3 +730,13 @@
 - 构建：hexo generate 成功（2910 files，57s，无 ERROR），public/opc-report-2026-12-11-0900/index.html 90KB 标题已验证。
 - 部署：deploy.sh 一次成功（10m53s）：gh-pages b2b7b329c2..eb2b2323c1；源码 main 43a659d..dc6b934。线上 https://opcreport.cn/opc-report-2026-12-11-0900/ 部署后约1分钟 HTTP 200。
 - 备注：当日 1/4 篇已用；保底复刻型已满足，后续运行可产案例集/机会清单/信号速览。
+
+## 2026-12-11 12:00 运行
+- 频控检查：当天已有 1 篇（09:00 复刻型保底已满足）→ 本次产案例集型 2-B（2/4 篇）。
+- 生成 1 篇：opc-report-2026-12-11-1200.md，标题 "How Solo Founders Turn $32 Into Five Figures a Month"（52字符，~1750词）。主题：极低启动成本+诚实路线（六次副业才辞职 / $32 浏览器扩展 / $35 起家代理转撮合）。
+- 案例清单：Jonathan Geiger（SocialKit 社媒抓取 API + PostPeer 统一发布 API，6 个副业 3 年后本月辞职，自报 $6.4K/mo（SocialKit $2.8K MRR+110 subs 13个月 / PostPeer 2026-04 上线 $2.4K MRR+1000用户），前四个项目 LectureKit $7K 卖掉、CaptureKit $127 MRR 2.5个月 $15K 卖掉，选题铁律=2-3个 $20K-80K/mo 竞品，已如实标注自报未核验）；Adi Leviim & Mohammad El-Esawi（AI Toolbox 浏览器扩展：ChatGPT/Gemini/Claude/Grok 对话文件夹+全文搜索+导出，本地索引，$32 启动（$27 VM+$5 商店费）2周 v1 仅搜索，2024-09 上线，35K-40K 用户/150+国/4.5分/精选徽章，五位数 MRR，基础设施 $45/mo，零广告，渠道=Chrome 商店搜索+客服评分飞轮）；Stavya Nilawar（19岁 Babson 大二，~$35 起家创作者营销撮合，AI 客户 CodeRabbit/Wispr Flow，抽项目费 ~20%，2026-10 营收 $119,000（Business Insider 查账核验仅此一月，非 run rate 已标注），前一版亲力亲为拍剪月入仅 $750 的模型翻转对比）。
+- Signals（2条）：1Lookup 核验面板 MRR $245,343 vs 30天现金 $367,690（差 $122,347，用量计价 MRR≠现金）；2026 build-in-public 阶段分化（<$10K MRR 用公开数据获客，>$10K 关数据转私密）。
+- 去重确认：Geiger/SocialKit/Leviim/AI Toolbox/Nilawar/1Lookup 全站 grep 零命中；Lancer/Nedelkovski（11-02 深写）、Bazzly/Panoski（11-24 全文）、Faceless.video（多次提及）、Ramen Club（11-30）、AutoShorts（11-24）、Aronesty（08-01 提及）均剔除；PostPeer 11-26 仅作信号数据提及，本次为 Geiger 全文案例（副业阶梯+辞职决策为增量）。
+- 构建：hexo generate 成功（2913 files，51s，无 ERROR），public/opc-report-2026-12-11-1200/index.html 86KB 标题已验证。
+- 部署：deploy.sh 一次成功：gh-pages eb2b2323c1..**46882682f8**；源码 main dc6b934..**4de10b2**。线上 https://opcreport.cn/opc-report-2026-12-11-1200/ HTTP 200。
+- 备注：当日 2/4 篇已用；保底复刻型已满足（09:00），后续运行可产机会清单/信号速览/案例集型。
