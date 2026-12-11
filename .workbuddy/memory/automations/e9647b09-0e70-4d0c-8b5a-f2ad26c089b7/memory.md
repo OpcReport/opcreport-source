@@ -740,3 +740,13 @@
 - 构建：hexo generate 成功（2913 files，51s，无 ERROR），public/opc-report-2026-12-11-1200/index.html 86KB 标题已验证。
 - 部署：deploy.sh 一次成功：gh-pages eb2b2323c1..**46882682f8**；源码 main dc6b934..**4de10b2**。线上 https://opcreport.cn/opc-report-2026-12-11-1200/ HTTP 200。
 - 备注：当日 2/4 篇已用；保底复刻型已满足（09:00），后续运行可产机会清单/信号速览/案例集型。
+
+## 2026-12-11 16:00 运行
+- 频控检查：当天已有 2 篇（09:00 复刻型保底已满足，12:00 案例集型）→ 本次产案例集型 2-B（3/4 篇）。
+- 生成 1 篇：opc-report-2026-12-11-1600.md，标题 "How a Solo Founder Turned $100 Into $10K a Month, Zero Ads"（58字符，~1850词）。主题：核验业务的"真实曲线"——重启飞轮 / 季节性 / 平台风险 / 地板案例。
+- 案例清单：Facecam AI（Saketh Kotamraju 美国 solo，2024-09 创立但两年躺 $100/mo，2026-10 重启后 30 天 $10K 全零广告，Stripe 核验 $6,012 MRR/448 subs/30天 $8,063 +116%/累计 $17,038，自报 ~83% 毛利，1,000 SEO 工具页→12K Google 周访 + 4K AI 聊天bot 周访，Modal serverless GPU 零固定成本，挂牌 $150K，两年历史仅 $17K 已标注为两个月爆发）；Studizy（比利时一人 bootstrap，AI 学习 app，RevenueCat 核验 $11,000 MRR/2,084 subs≈$5.11每客/30天 $19,600/累计 $193K，季节曲线 Jan $12.8K→Aug $4.7K→Nov 峰值 $20.1K，年付致现金≈1.9×MRR，TikTok 渠道，挂牌 $500K→2天降到 $350K 有 2 报价）；GigRadar（Vadym Ovcharenko，2021-10 创立 2-5人，Upwork AI 提案 agent，Stripe 核验 $71,900 MRR/~300 subs≈$240每客/累计 $6.05M，Mar 峰值 $156K→10月 $69K 腰斩（公司未解释，AI Receipts 拒绝归因），Upwork 8-10 上线官方 MCP + 反自动化条款为背景，12-02 挂牌 $500K≈0.32×TTM）；Flowshorts（Sathish Kumar 印度 solo，2026-02 创立，无脸短视频流水线，Dodo 核验 $1,877 MRR/50 subs/累计 $28,461，16K 自然访客，挂牌 $20K≈0.9×累计，低于 $2,800 门槛的地板案例如实标注）。
+- Signals（2条）：Upwork 官方 MCP 上线+平台风险具象化（GigRadar 腰斩为案例号，What it means for you=走官方 agent 路线+留平台外可用功能+盯现金线）；AI Receipts 12-10 小团队叙事核查（22 家核验 1-5人 AI 业务中位 $13.5K/mo vs 自报天价 $80M+，What it means for you=以支付核验中位数为基准）。
+- 去重确认：GigRadar/Ovcharenko/Studizy/Facecam AI/Kotamraju/Flowshorts/Sathish Kumar 全站 grep 零命中；Vsub（12-02 全文）、Lemon Squeezy 迁移信号（12-02 已用）剔除；11-30 篇 "facecam" 命中为无关词（面部摄像头）。
+- 构建：hexo generate 成功（2917 files，55s，无 ERROR），public/opc-report-2026-12-11-1600/index.html 88KB 标题已验证。
+- 部署：deploy.sh 一次成功（10m42s）：gh-pages 46882682f8..**819528a3d8**；源码 main 4de10b2..**cf79fe2**。线上 https://opcreport.cn/opc-report-2026-12-11-1600/ 首查 404（Pages 延迟），45秒后复查 200。
+- 备注：当日 3/4 篇已用；保底复刻型已满足（09:00）。剩 1 篇额度给 17/21 点班次。
