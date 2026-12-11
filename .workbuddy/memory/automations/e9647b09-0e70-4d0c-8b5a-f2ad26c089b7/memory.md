@@ -710,3 +710,13 @@
 - 构建：node 版本已升级至 22.23.4-6（旧路径 22.22.2-6 失效，`node` 已在 PATH 直接可用）；hexo generate 成功（2906 files，54s，无 ERROR），public/opc-report-2026-12-10-0815/index.html 88KB 标题已验证。
 - 部署：deploy.sh 首次双仓 push 网络失败；第2次运行 gh-pages 推送成功 220f45b6d0..**ddf55c8daa**；源码仓仍失败（GCM 弹窗报错），代理手工补推：d14edfb..**e85a8bb**（x-access-token 内嵌 URL + http.proxy=127.0.0.1:10090）。线上 https://opcreport.cn/opc-report-2026-12-10-0815/ HTTP 200。
 - 备注：当日 1/4 篇已用；保底复刻型已满足，后续运行可产案例集/机会清单/信号速览。
+
+## 2026-12-10 12:00 运行
+- 频控检查：当天 1 篇（08:15 复刻型，保底已满足）→ 本次产案例集型 2-B（2/4 篇）。
+- 生成 1 篇：opc-report-2026-12-10-1200.md，标题 "3 Verified Solo Founder Plays: From $1K to $32K MRR"（52字符，~1750词）。
+- 案例清单：Brawler（George Lampropoulos 美国，Rork 建的 AI 拳击教练 app，Meta广告+网红投放，TrustMRR/RevenueCat 核验 $32,000 MRR/~2000 subs×$5，2026-05 创立→10月 $23K→12月 $32K，50% 利润率为自报，挂售 $200K≈0.5×ARR 已标注广告盘折价逻辑）；Local SEO Bot（Devyn 美国，前本地服务商转工具，Stripe 核验 $10,500 MRR/73 subs/$125K 累计，GSC 302K 曝光，9月峰值回落 24%、挂售 $300K 零报价均已如实标注）；ContextBolt（David Hamilton 英国，MCP 工具包，LemonSqueezy 核验 $1,007 MRR/62 subs，2026-04 创立，低于 $2,800 门槛已标注为早期真实数字案例）。
+- Signals（2条）：TrustMRR 挂售盘公开定价梯度（消费盘 0.5×ARR vs B2B 2.4×ARR，What it means for you）；Wanted/askwanted.com 想法看板上线（$19/7天推广位，$0 收入如实标注，作为免费需求验证渠道）。
+- 去重确认：Brawler/ContextBolt/Local SEO Bot/Sugikit/Wanted 全站 grep 零命中；notis.ai 与 GETebook.ai 因 11-21 篇已提及被剔除；traxy/MimikFlow/CreativeClaw/QR Code AI/Mono/White Glove 等已写过剔除。
+- 构建：hexo generate 成功（2908 files，2.35min，无 ERROR），public/opc-report-2026-12-10-1200/index.html 86KB 标题已验证。
+- 部署：deploy.sh 一次成功（11m42s）：gh-pages ddf55c8daa..**b2b7b329c2**；源码 main e85a8bb..**43a659d**。线上 https://opcreport.cn/opc-report-2026-12-10-1200/ 首查 404（Pages 延迟），45秒后复查 200。
+- 备注：本次修复了文章中误留的一段中文片段（切入方式→How to enter）。今日 2/4 篇已用。
