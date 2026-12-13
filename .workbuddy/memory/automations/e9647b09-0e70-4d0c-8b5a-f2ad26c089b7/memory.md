@@ -770,3 +770,13 @@
 - 构建：hexo generate 成功（2928 files，52s，无 ERROR），public/opc-report-2026-12-13-1200/index.html 89.9KB 标题已验证。
 - 部署：deploy_git 残留 index.lock 手动删除后 deploy.sh 一次成功：gh-pages bd91b2171e..**e85dd27cf6**；源码 main 7bb5dc8..**fb1c02c**（中途一次 GitHub 连接失败由脚本重试成功）。线上 https://opcreport.cn/opc-report-2026-12-13-1200/ 部署后约1分钟 HTTP 200。
 - 备注：当日 1/4 篇已用；保底复刻型已满足，后续运行可产案例集/机会清单/信号速览。
+
+## 2026-12-13 16:00 运行
+- 频控检查：当天已有 1 篇（12:00 复刻型保底已满足）→ 本次产案例集型 2-B（2/4 篇）。
+- 生成 1 篇：opc-report-2026-12-13-1600.md，标题 "485 Followers to $456K: Four No-Audience Solo Revenue Plays"（59字符，~1900词）。主题：无粉丝/无广告预算的四种分发资产（AI 目录货架 / SEO / 开源+播客 / 免费发布位）——四档核验收入对照（爆发、慢烧、长跑、地板）。
+- 案例清单（Krumzi/Capgo/iKnowMyMac 全站零命中；CreativeClaw 仅 11-15/11-21 两次表格提及，本次为全文首写）：CreativeClaw/Itay Dressler（以色列 solo，485 X 粉，MCP 创意工作室接 Claude/ChatGPT，credits 制 $10/1000 点，2026-04 创立 $30→9月 $92.9K→11月 collected $172K，TrustMRR/Polar 核验 $13.7K MRR 但 30 天现金 $118-198K，累计 $456K（12-10），拐点=9-29 上官方目录+新模型数日即接，风险=上游模型成本/平台依赖）；Krumzi/Andrei Terteci（solo，2023-05 创立 2.5 年慢烧，AI 印刷+社媒设计生成，.pub 遗留格式导入为护城河，Polar 核验 $2,162 MRR/77 subs/$12,371 累计，30 天 $2,831 +51%，SEO DR 37+自有 MCP）；Capgo/Martin Donadieu（solo，12K 粉，Capacitor OTA 更新，Stripe 核验 $35K MRR/$637K 累计/30 天 $33K，VibeCrowd 追踪 6-19 $21.4K→10-11 月 $38-44K 平台期已如实标注，47% 利润率，开源 144 仓 623 贡献者+solos.ventures 播客）；iKnowMyMac/Deepak Sharma（solo，2026-10 创立地板案例，Mac 行为回溯 SwiftUI 工具含 AI agent 残留进程，买断制 $9.99，Dodo 核验 $2,032 累计/30 天 $1,460 +273%，Product Hunt+德国 ifun.de+Homebrew+10 语言本地化）。
+- Signals（2条）：mcptop.com 12-10 目录普查（ChatGPT 22,016 个 +481/天、Claude 17,312 +398/天、Grok Build 仅 683、Meta Muse 295，四目录全上架仅 28 家 → 新货架=最便宜分发实验）；Ionic Appflow 关停 → Capgo 首页直接承接迁移用户，追踪面板 6 月 $21.4K→10-11 月 $38-44K（What it means for you=竞品死亡是免费获客窗口）。
+- 剔除项：Store Stock Checker（11-25 深写）、Levla/Edwin（12-12 深写）、Underpriced AI/Kratzer（11-26 深写）、Bazzly（11-24 深写 17 次）、TonePerfect（语言类与当日 12:00 Verbi 同质化）、picks-and-shovels/ChatDash 信号（全站 42/15 次提及）、TrustMRR 中位基准（12:00 已用）、Postiz/Nevo David、Rakazo、Peptide IQ（12-02 已深写同类 peptide tracker）。
+- 构建：hexo generate 成功（2933 files，2.3min，无 ERROR），public/opc-report-2026-12-13-1600/index.html 90.1KB 标题已验证。
+- 部署：deploy.sh 一次成功（耗时 11.5min）：gh-pages e85dd27cf6..8f5f167df4；源码 main fb1c02c..cc02c86。线上 https://opcreport.cn/opc-report-2026-12-13-1600/ 部署后约 1 分钟 HTTP 200。
+- 备注：当日 2/4 篇已用；保底复刻型已满足（12:00）。
