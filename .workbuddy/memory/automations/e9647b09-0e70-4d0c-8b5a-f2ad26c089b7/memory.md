@@ -760,3 +760,13 @@
 - 构建：hexo generate 成功（2918 files，59s，无 ERROR），public/opc-report-2026-12-11-2000/index.html 87.5KB。注意：自动化提示的 node 路径 22.22.2-6 已不存在，实际为 versions/22.23.4-6/node（PATH 中 node 直接可用）。
 - 部署：deploy.sh 本地提交成功但网络推送失败（Connection reset）；直连/代理 10090 curl 均通但 git push 走 GCM 挂起（疑似凭据弹窗）——改用 .github-token 内嵌 URL 手动推送成功：gh-pages 819528a3d8..bd91b2171e；源码 main cf79fe2..7bb5dc8。注意 deploy.sh 源码备份段只在新变更时推送，补推历史失败提交需手动。
 - 备注：当日 4/4 篇额度用满；保底复刻型已满足（09:00）。
+
+## 2026-12-13 12:00 运行
+- 频控检查：当天 0 篇，无复刻型 → 产复刻型 2-A（1/4 篇）。
+- 生成 1 篇：opc-report-2026-12-13-1200.md，标题 "Under 9 Months to $22K-$27K MRR: Three Verified Solo Plays"（58字符，~1900词）。主题：核验中带区间——三个 2026 年创立、12 月 7-12 日刚核验、$22.6K-$27.5K MRR 的企业（"中带"比怪物与地板案例更可瞄准）。
+- 案例清单：ControlResell（Lyes Benchoubane 法国 solo，437 X 粉，Vinted/Shopify 转卖杂务自动化 7 项≈52h/月每100件，TrustMRR Stripe 核验 $22,643 MRR/468 subs/$201,289 累计 12-07 读数，榜单 12-12 $22,688 已标注，~$48/客，渠道=法语 YouTube+转卖播客零广告，ProvenStartups 标注平台政策风险与自报毛利未核验）；AbMaxx（Lino Leighton 7.1K粉，2026-03 创立，AI 腹肌扫描 app，Lovable 建了约2个月后重建上线，RevenueCat 核验 $27,019 MRR/7,576 subs/$255,088 累计/30天 $53,916 +30%，12-12 更新，4.7分2907评，TikTok+IG+Meta 广告，~$3.6/客，无成本/利润数据已标注，趋势依赖）；Verbi（Pedro Machado 加拿大 2-5人 bootstrap，2026-04 创立，AI 口语陪练 9 语言 $9.99/mo，RevenueCat 核验 $27,541 MRR/5,466 subs/$285,870 累计，12-12 更新，30天现金仅 $13,421 与 MRR 差距已如实标注为年付现金时序可能）。
+- Signals（2条）：TrustMRR micro-SaaS 基准页（12-13 更新：492 家 $1K-50K 区间，中位 $2,802，60% 一人运营 → $2,800 门槛=核验人群中位）；Ship or Die 12月榜（Joshua 12-04 $45,202，前五全为 $39-99 一次性付费，Lopez VolumeReel 第二 $28,942，规则=收入减退款费用广告非利润，What it means for you）。
+- 去重确认：ControlResell/Benchoubane/Verbi/Machado/Kupkaike/coldcaller/Adle 全站零命中（Adle 7月命中为 Padlet/Strapi 无关词且其 Stripe key 已于 9-30 过期数据停更故弃用）；AbMaxx 仅 11-29 一行工具表提及本次为全文首写；Underpriced AI/Kratzer 因 11-26 已全文深写剔除；Stateshift=12-08 已写；Postiz/Nevo David 5 次提及弃用；Cosmo/Frontproxy 无创始人细节弃用。
+- 构建：hexo generate 成功（2928 files，52s，无 ERROR），public/opc-report-2026-12-13-1200/index.html 89.9KB 标题已验证。
+- 部署：deploy_git 残留 index.lock 手动删除后 deploy.sh 一次成功：gh-pages bd91b2171e..**e85dd27cf6**；源码 main 7bb5dc8..**fb1c02c**（中途一次 GitHub 连接失败由脚本重试成功）。线上 https://opcreport.cn/opc-report-2026-12-13-1200/ 部署后约1分钟 HTTP 200。
+- 备注：当日 1/4 篇已用；保底复刻型已满足，后续运行可产案例集/机会清单/信号速览。
