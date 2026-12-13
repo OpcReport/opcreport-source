@@ -750,3 +750,13 @@
 - 构建：hexo generate 成功（2917 files，55s，无 ERROR），public/opc-report-2026-12-11-1600/index.html 88KB 标题已验证。
 - 部署：deploy.sh 一次成功（10m42s）：gh-pages 46882682f8..**819528a3d8**；源码 main 4de10b2..**cf79fe2**。线上 https://opcreport.cn/opc-report-2026-12-11-1600/ 首查 404（Pages 延迟），45秒后复查 200。
 - 备注：当日 3/4 篇已用；保底复刻型已满足（09:00）。剩 1 篇额度给 17/21 点班次。
+
+## 2026-12-11 20:00 运行
+- 频控检查：当天已有 3 篇（09:00 复刻型保底已满足）→ 本次产案例集型 2-B（4/4 篇，当日额度用满）。
+- 生成 1 篇：opc-report-2026-12-11-2000.md，标题 "Vibe Coding Income Report: What AI-Built Apps Actually Earn"（59字符，~1900词）。主题：AI 编程产品核验收入排行榜的现实分布——37 个有支付凭证的 Claude Code 应用中仅 1 个月入 $100K+，10 个低于 $1K/mo，本期专注读者真正会起步的 $500-$3K 区间。
+- 案例清单（全部全站零命中）：ResuMax/Cupsa（solo，23天建成 AI 求职副驾，TrustMRR 核验 $806 MRR/38 subs/累计 $23,241，自报 12-06 以 $27K 卖出、累计流水~$32K，栈 Claude Code+Next.js+Vercel+Supabase+Resend+Stripe，build→verify→sell 退出型案例）；SpacePlanner/Jimmy Mass（手机遥控 Agent 工厂：3 build agents+1 破坏 agent+测试套件决定上线，6月以来 744 commits 几乎全 agent 写，核验 $787/30d/$2,072 all-time）；Tucket/Arpit Chandak（设计师 $10 买断刘海屏剪贴板，Dodo 核验 $476/30d/$2,098 all-time）；VectoSolve（前园艺工，Manus 生成 20 个候选留 1，PNG→SVG 供 Cricut/激光/CNC，$1,617 MRR/262 subs/$24,020 all-time）；Comnyang/Simon（韩国产品设计师，4-5天做像素猫 reacting to coding agents，6月上线首月 $4,551.99，~1700 买家）。
+- Signals（2条）：Slotbound 后续——马斯克 11-25 转发（2.1M views）放大至首周 $1.33M/20万份，Min Kim 13 个月开发、硬成本 AI 订阅+$100 Steam 上架费、第3天后台 $4M+ 却交不起房租（Steam 月结延迟），SteamData.AI 8651 款 AI 游戏 top10 占 65.9%（What it means for you=工具降本不等于降竞争，别按平台结算日排房租）；"Agent-built" 成为可审计品类（MissumAI 37 应用支付核验榜，What it means for you=早挂 TrustMRR 公开核验，$800 MRR 时就挂）。
+- 去重确认：ResuMax/Cupsa/SpacePlanner/Jimmy Mass/Tucket/Arpit Chandak/VectoSolve/Comnyang/Git City 全站 grep 零命中；Heyron（已 6 篇跟踪）、Slotbound（11-20 已深报，本次仅作信号增量）、GETebook/MimikFlow/ClimbX/Visualizee/Kolbo/Kleo/Parakeet/Sachin Sharma/Rakazo 均剔除；Postiz/Nomad List/Carrd 弃用。
+- 构建：hexo generate 成功（2918 files，59s，无 ERROR），public/opc-report-2026-12-11-2000/index.html 87.5KB。注意：自动化提示的 node 路径 22.22.2-6 已不存在，实际为 versions/22.23.4-6/node（PATH 中 node 直接可用）。
+- 部署：deploy.sh 本地提交成功但网络推送失败（Connection reset）；直连/代理 10090 curl 均通但 git push 走 GCM 挂起（疑似凭据弹窗）——改用 .github-token 内嵌 URL 手动推送成功：gh-pages 819528a3d8..bd91b2171e；源码 main cf79fe2..7bb5dc8。注意 deploy.sh 源码备份段只在新变更时推送，补推历史失败提交需手动。
+- 备注：当日 4/4 篇额度用满；保底复刻型已满足（09:00）。
