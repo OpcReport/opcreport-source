@@ -790,3 +790,13 @@
 - 构建：hexo generate 成功（2933 files，2.3min，无 ERROR），public/opc-report-2026-12-13-1600/index.html 90.1KB 标题已验证。
 - 部署：deploy.sh 一次成功（耗时 11.5min）：gh-pages e85dd27cf6..8f5f167df4；源码 main fb1c02c..cc02c86。线上 https://opcreport.cn/opc-report-2026-12-13-1600/ 部署后约 1 分钟 HTTP 200。
 - 备注：当日 2/4 篇已用；保底复刻型已满足（12:00）。
+
+## 2026-12-14 12:05 运行
+- 频控检查：当天已有 1 篇（00:08 复刻型，保底已满足）→ 本次产案例集型 2-B（2/4 篇）。
+- 生成 1 篇：opc-report-2026-12-14-1205.md，标题 "From $32 to $64K a Month: Slow-Burn Solo Founder Plays"（55 字符，~1750 词）。主题：慢热收入曲线（数月平坦后弯折）+ Joshua 圣诞电影站做季节性对照。
+- 案例清单（全站 grep 去重零命中）：Zenframe/Anders Storebø（挪威，家庭挂墙屏，4月$31.55→11月$64,497 Stripe核验，3-11月累计~$110K，12-08近30天$72.4K，15.6寸3,490NOK≈$354，SEO飞轮数月无效后滚起，已标注硬件投入未公开+11月占58%为峰值）；Tarsi/Bryl Kezter Lim（菲律宾，离线记账一次性买断，首月~$20K截图自报未核验，零广告，Apple 12-08/09推荐，二次App Zero借Tarsi社区登顶，stringers给菲律宾记账赛道C级已写明）；Harpagia/Ken Law（ex-Amazon/Meta，文字放置RPG，年收~$155K自报，上线6个月后才发Reddit，DAU 80→600，Cursor+ChatGPT，已标注创始人背景）；Joshua/Unser Weihnachtsfilm（德国，AI圣诞电影$43-65/单AOV~$70，12-08 $94K/1,335单，榜$114,177，86粉+610条Meta广告，Malinowski对照实验$1,215烧掉只回$16，已三重标注：身份未确认/广告花费未公开/比赛按收入排名按利润评奖）。
+- Signals(2条)：Marc Lou $100K Hackathon 12-16截止（按收入排名按利润评奖，AI成本不扣广告扣，"indie hacking is indie marketing"，What it means=排行榜=免费分发+读数先查广告扣没扣）；TrustMRR 微型SaaS普查12-13更新（492家$1K-50K MRR，中位数$2,800=本站门槛，60%一人运营，What it means=$2,800是实证中位数非幻想目标）。
+- 剔除：Frontrun（12-09已用）、Yadaphone（07/10月已用）、AbMaxx（11-29/12-13已用）、TonePerfect（12-13剔除过）、Comnyang（12-11已用）、Voicy（11-12已用）、Rakazo（12-11已剔除）。
+- 构建：hexo generate 成功（2956 files, 59s，无ERROR），public/opc-report-2026-12-14-1205/index.html 89.9KB 标题已验证。注意：node 版本目录已变为 22.23.4-6（旧 22.22.2-6 路径失效），用 PATH 中的 node 即可。
+- 部署波折：deploy_git 陈旧 index.lock（已删）；deploy.sh 因 GitHub 直连被墙推送失败（commit 324f040ce6 已落本地）→ 手动带代理 http://127.0.0.1:10090 补推 gh-pages 成功 d0ca661da4..**324f040ce6**；源码仓 `git push origin main` 带 -c http.proxy 仍挂起8分钟被杀（疑似 GCM 交互挂起）→ 改用 deploy.sh 同款显式 x-access-token URL + -c credential.helper= + 代理，成功 70abe6f..**b2523ac**。线上 https://opcreport.cn/opc-report-2026-12-14-1205/ 约1分钟 HTTP 200。
+- 备注：当天 2/4 篇已用；复刻型保底已满足（00:08）。剩 2 篇额度给 16:00/20:00 班次。
