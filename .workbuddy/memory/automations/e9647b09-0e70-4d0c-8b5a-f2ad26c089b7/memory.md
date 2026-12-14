@@ -800,3 +800,12 @@
 - 构建：hexo generate 成功（2956 files, 59s，无ERROR），public/opc-report-2026-12-14-1205/index.html 89.9KB 标题已验证。注意：node 版本目录已变为 22.23.4-6（旧 22.22.2-6 路径失效），用 PATH 中的 node 即可。
 - 部署波折：deploy_git 陈旧 index.lock（已删）；deploy.sh 因 GitHub 直连被墙推送失败（commit 324f040ce6 已落本地）→ 手动带代理 http://127.0.0.1:10090 补推 gh-pages 成功 d0ca661da4..**324f040ce6**；源码仓 `git push origin main` 带 -c http.proxy 仍挂起8分钟被杀（疑似 GCM 交互挂起）→ 改用 deploy.sh 同款显式 x-access-token URL + -c credential.helper= + 代理，成功 70abe6f..**b2523ac**。线上 https://opcreport.cn/opc-report-2026-12-14-1205/ 约1分钟 HTTP 200。
 - 备注：当天 2/4 篇已用；复刻型保底已满足（00:08）。剩 2 篇额度给 16:00/20:00 班次。
+
+## 2026-12-14 16:01 运行
+- 频控检查：当天已有 2 篇（00:08 复刻型保底已满足，12:05 案例集型）→ 本次产案例集型 2-B（3/4 篇）。
+- 生成 1 篇：opc-report-2026-12-14-1601.md，标题 "How Solo Founders Turn Ignored Niches Into $13K-$17K MRR"（56字符，~1800词）。主题：被大平台忽略的利基市场——遗产语言/工作流内嵌/配音/端侧隐私四档核验收入对照。
+- 案例清单（全站 grep 去重零命中）：SpeakSilq/Rahim Siddiq（美国 solo，2026-03 创立，达里/普什图等 60+ 遗产语言 AI 发音练习，$12.99/月·$99/年·$289 全语言，TrustMRR Stripe+RevenueCat 核验 $16,624 MRR/1,424 subs/$200,127 累计（11-15 读数），VibeCrowd 12-11 30天 $21,037，12-12 单日 $1,148，已标注 profitable.app 同域名 $78 MRR 数据矛盾+成本未公开）；fastwrite.io（创始人未具名，Word 内 AI 论文润色，€22/50条·€35/250条分层，TrustMRR 核验累计 $225,021/511 subs（12-13），此前 $13,484 MRR/618 客，教育平台合作引流，65% 毛利率+学期季节性为拆解文转述已标注）；VoiceCheap/Kevin Rousseau（法国，创作者视频翻译配音，12-13 X 公布账户级数据：2025 €25.5K→2026 €77.3K 总交易额 +203.4%、MRR €2,300.61→€3,329.50 +44.7%、26→111 subs，TrustMRR 关联已标注账户级非产品拆分）；LoroNote/u/Alternative_Tour1791（Reddit r/AppBusiness，iPhone 端侧 Whisper Large V3 Turbo+自研 Core ML 引擎零上传，MRR $1,295 founder-reported 10-12 未核验已标注，低于门槛作地板案例=隐私护城河模板）。
+- Signals（2条）：TrustMRR 自身 MRR $17,488 全来自广告位、Marc Lou 考虑关广告转做 startup 市集（IndieHackers）→ 利基目录赞助位=生意+核验市集=退出通道；DANG AI Graveyard 1,717 死/2026 新增 315 + Crawlora 8,505 款 AI app 中位 10 评分 → 三种护城河（受众/界面/隐私承诺）是存活分界。
+- 构建：hexo generate 成功（2965 files，1.88min，无 ERROR），public/opc-report-2026-12-14-1601/index.html 88.5KB 标题已验证。
+- 部署：deploy.sh 本地提交成功但双仓 push 网络失败（Connection reset）；手工补推（代理 127.0.0.1:10090 + x-access-token 内嵌 URL + credential.helper=）：gh-pages 324f040ce6..**cad34138a8**；源码 main b2523ac..**ab104b3**。线上 https://opcreport.cn/opc-report-2026-12-14-1601/ 约 90 秒后 HTTP 200。
+- 备注：当天 3/4 篇已用；复刻型保底已满足（00:08）。剩 1 篇额度给 20:00 班次。
