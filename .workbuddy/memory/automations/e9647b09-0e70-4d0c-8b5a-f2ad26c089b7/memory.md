@@ -809,3 +809,13 @@
 - 构建：hexo generate 成功（2965 files，1.88min，无 ERROR），public/opc-report-2026-12-14-1601/index.html 88.5KB 标题已验证。
 - 部署：deploy.sh 本地提交成功但双仓 push 网络失败（Connection reset）；手工补推（代理 127.0.0.1:10090 + x-access-token 内嵌 URL + credential.helper=）：gh-pages 324f040ce6..**cad34138a8**；源码 main b2523ac..**ab104b3**。线上 https://opcreport.cn/opc-report-2026-12-14-1601/ 约 90 秒后 HTTP 200。
 - 备注：当天 3/4 篇已用；复刻型保底已满足（00:08）。剩 1 篇额度给 20:00 班次。
+
+## 2026-12-14 20:05 运行
+- 频控检查：当天已有 3 篇（00:08 复刻型保底已满足，12:05/16:01 案例集型）→ 本次产案例集型 2-B（4/4 篇，当日额度用满）。
+- 生成 1 篇：opc-report-2026-12-14-2005.md，标题 "Selling Boring: How Solo Founders Bank $1,172 to $30K a Month"（61字符，~1800词）。主题：无聊的活儿才是钱——填表/提交/排队/发帖四种"非性感劳动"变现。
+- 案例清单（全站 grep 去重零命中）：Uneed/Nawras Kanan（一人运营发布平台，AI agents 做客服/审核/编程，Tiny Empires 访谈自报 ~$30K/月、12个月 ~$25万、+150% YoY，付费插队 $14.99-39.99 占收入 70%+，2019 学生项目起 6 年，已标注自报未核验）；ApplyBot/@edinsoncode（AI 求职申请 agent，Greenhouse/Lever/Ashby 抓取+确认后代填，首销 $1,000 MRR 自报已标注，handle 身份已标注）；ScrollShow/@birmeya（TikTok 幻灯片分发引擎，21天 42万浏览 $1,250 MRR 全自报已标注）；ListingSaaS（创始人未具名 r/SaaS，一年软件 $0 后转人工目录代提交服务 $99/$149 首月 $1,172，TrustMRR 12-11 核验 30天 $1,023，客户含 Whop 两单，DR 0→32 自报，低于门槛已标为地板/服务优先转型案例）。
+- Signals（2条）：Uneed 免费队列排到 2027-09（发布平台配给化，What it means=免费位提前排或预算 $15-40 插队）；AI Receipts 12-12 客单价分层（<$25/客中位 $11K，$100-499 中位 $15.7K，$500+ 仅 7 家中位 $135.9K，What it means=涨价阶梯优先于追订阅数）。
+- 剔除：Rakazo（12-11 已剔除）、Spaceplanner.co（与 12-11 SpacePlanner 同名疑似同品）、Amiora（创始人未具名+与 12-13 Verbi 同为口语陪练赛道）、Frank Kratzer/Underpriced AI（11-26 已深写）、Era AI（创始人未具名，降级为 Micro-Opportunities 引述）、声忆/hiCreator/OpenCLI（无收入数字）。
+- 构建：hexo generate 成功（2978 files，2.57min，无 ERROR），public/opc-report-2026-12-14-2005/index.html 87.3KB 标题已验证。
+- 部署：deploy.sh 一次成功（13m49s）：gh-pages cad34138a8..**ace02a20f7**；源码 main ab104b3..**52671b7**。线上 https://opcreport.cn/opc-report-2026-12-14-2005/ 首查两次 404（Pages 延迟较久），带 cache-buster 第三次复查 HTTP 200。
+- 备注：当天 4/4 篇额度用满；保底复刻型已满足（00:08）。下一班次（如 21 点）应输出"今日已满 4 篇，跳过"。
