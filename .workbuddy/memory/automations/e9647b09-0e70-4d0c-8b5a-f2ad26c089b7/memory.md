@@ -771,6 +771,16 @@
 - 部署：deploy_git 残留 index.lock 手动删除后 deploy.sh 一次成功：gh-pages bd91b2171e..**e85dd27cf6**；源码 main 7bb5dc8..**fb1c02c**（中途一次 GitHub 连接失败由脚本重试成功）。线上 https://opcreport.cn/opc-report-2026-12-13-1200/ 部署后约1分钟 HTTP 200。
 - 备注：当日 1/4 篇已用；保底复刻型已满足，后续运行可产案例集/机会清单/信号速览。
 
+## 2026-12-13 20:00 运行
+- 频控检查：当天已有 2 篇（12:00 复刻型保底已满足，16:00 案例集型）→ 本次产案例集型 2-B（3/4 篇）。
+- 生成 1 篇：opc-report-2026-12-13-2005.md，标题 "Zero Ads to $44K MRR: What Actually Converts for Solo Founders"（63字符，~1800词）。主题：渠道诚实清单——什么在转化（免费工具复利 / 服务优先定价 / demo 视频+自信定价）、什么在空转（发布日冲刺）。
+- 案例清单：Web3Forms/Surjith（印度 solo 前端开发者，联系表单 API，免费档 250 提交/月永久，TrustMRR Paddle 核验 14 个月累计 $377,409、现 ~$44K MRR，轨迹 $500@3年→$1,018@3.5年→$10,200@5年→8个月后 $44K，零广告零 Product Hunt 首条 Reddit 0 赞 1 浏览，$44K 系哥飞 12-08 文转引公共账本已标注）；Frontshelf/Rob Hallam+Medhansh（SuperX 共同创始人 10 月 $20K/11 月 $18.5K 自报但到手仅 $5K，12-01 转做 done-for-you AEO 服务，$1,000/月 4 小时内首单付 3 个月、1 天内提价 $2,000、首周 30 万浏览 400 线索 10 通 call，12-08 自曝定位死区（贵过 AI 工具便宜过人工服务）重写后好签，Charles Floate 公开质疑已引；全部自报已标注，且其自带 SuperX 大粉已如实写明）；Nimvo/Beto（Code with Beto 频道主，~20 个 app 产出 1 个留存，iPhone 控 Mac 工具，3 天 159 单 $1,250、累计 $10K+ 全部 founder-reported 已标注（ProvenStartups 凭证 #1515），"代码只占 20-30%"，低于 $2,800 门槛已标为地板/渠道示范案例）；反例双账：Fluid Art（Zig+raylib 流体模拟 app，PH #1326 未精选当日 2 装、Show HN 秒死、r/creativecoding 17 赞，发布周 37 装 1 单）与 StackWatch（30 天验证门槛到点 0 付费 ≤2 注册——支付按钮从未上线，provider 域名审核未过）。
+- Signals（2条）：Etsy 新 ToU 12-16 生效（AI 使用须披露+至少 1 张未修图+AI bot listing 移除+内容授权 AI 训练且删 opt-out 字样，Cognitive Surplus 13 年 67K 销量关店，Q3 5.8M 卖家，What it means for you=AI 批量 listing 被清+卖家出逃=自有店面承接窗口）；Codédex（TrustMRR 12-07 核验 $78,050 MRR/6,229 subs/$1.59M 累计，但 10 人 pre-seed 团队 2.5 年，What it means for you=通用编程教育是融资玩家战场，模式可搬垂直细分）。
+- 去重确认：Web3Forms/Surjith/Nimvo/Beto/StackWatch/Fluid Art/Frontshelf 全站 grep 零命中；SuperX 仅历史数据行引用（07-23/11-02/12-10）本次为 Hallam 转型全文首写；AutoClip（11-25 全文）、Postiz/Nevo David（多次）、Rakazo（12-11 已剔除）、CreativeClaw（16:00 刚全文）、Carrd（过气老案例）均剔除。
+- 构建：hexo generate 成功（2942 files，46s，无 ERROR），public/opc-report-2026-12-13-2005/index.html 88.2KB 标题已验证。
+- 部署：deploy.sh 一次成功：gh-pages 8f5f167df4..**d0ca661da4**；源码 main cc02c86..**70abe6f**。线上 https://opcreport.cn/opc-report-2026-12-13-2005/ 部署后约 1 分钟 HTTP 200。
+- 备注：当日 3/4 篇已用；保底复刻型已满足（12:00）。剩 1 篇额度给 21 点班次（若有）。
+
 ## 2026-12-13 16:00 运行
 - 频控检查：当天已有 1 篇（12:00 复刻型保底已满足）→ 本次产案例集型 2-B（2/4 篇）。
 - 生成 1 篇：opc-report-2026-12-13-1600.md，标题 "485 Followers to $456K: Four No-Audience Solo Revenue Plays"（59字符，~1900词）。主题：无粉丝/无广告预算的四种分发资产（AI 目录货架 / SEO / 开源+播客 / 免费发布位）——四档核验收入对照（爆发、慢烧、长跑、地板）。
