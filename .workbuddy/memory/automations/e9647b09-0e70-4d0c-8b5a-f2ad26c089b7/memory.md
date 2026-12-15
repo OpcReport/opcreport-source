@@ -819,3 +819,12 @@
 - 构建：hexo generate 成功（2978 files，2.57min，无 ERROR），public/opc-report-2026-12-14-2005/index.html 87.3KB 标题已验证。
 - 部署：deploy.sh 一次成功（13m49s）：gh-pages cad34138a8..**ace02a20f7**；源码 main ab104b3..**52671b7**。线上 https://opcreport.cn/opc-report-2026-12-14-2005/ 首查两次 404（Pages 延迟较久），带 cache-buster 第三次复查 HTTP 200。
 - 备注：当天 4/4 篇额度用满；保底复刻型已满足（00:08）。下一班次（如 21 点）应输出"今日已满 4 篇，跳过"。
+
+## 2026-12-15 00:10 运行
+- 频控检查：当天 0 篇 → 本次产复刻型 2-A（1/4 篇），保底 Copy-This 已完成。
+- 生成 1 篇：opc-report-2026-12-15-0010.md，标题 "No Monthly Plan: $30K in 30 Days From $99 Licenses (Copy This)"（62字符，~1800词）。主题：非月订阅定价形态——一次性买断/年费制/点数包三条核验账本。
+- 案例清单（全站 grep 去重零命中；Heyron 12-06、Vsub 12-02、Figmentor 12-11、Bazzly 11-24、Frontshelf 12-13 均已用故排除）：OrionEdits/Nishant（印度 solo，11-19 创立，$29 早鸟→$99 买断制 MCP 视频剪辑插件，TrustMRR Dodo+Razorpay 核验 12-13 累计 $30,116、800+ 客户、MRR 仅 $174/11 subs，已标注 launch rush + 平台依赖风险）；Carrd/AJ（solo 十年，年费制 $19-49/yr 无月付，Open Startups Stripe 实时核验 12-14 $120K/月 ≈$1.44M ARR，已标注 10 年复利非冲刺）；Talefy/Stanislav Mamaiev·AIceberg Labs（互动小说，订阅+点数包，TrustMRR Stripe 核验 12-13 MRR $15,525 稳定、累计 $990,244 本周破百万，渠道未公开已标注）。
+- Signals（2条）：Reddit 2027-03 关闭剩余公开 API（Nevo David 12-13 宣布，What it means=Reddit 分发工具平台风险、建自有渠道）；IndieMakerList 12-12 数据（solo 中位 $9.4K/月、到 $10K MRR 中位 5 年、build-in-public $20K vs $58K，What it means=期望管理+幸存者偏差）。
+- 构建：hexo generate 成功（2987 files, 53s，无 ERROR），public/opc-report-2026-12-15-0010/index.html 91.7KB 标题已验证。
+- 部署：deploy.sh 一次成功（10m39s）：gh-pages ace02a20f7..**748c69dea0**；源码 main 52671b7..**2c4b4b9**。线上 https://opcreport.cn/opc-report-2026-12-15-0010/ 第二次复查 HTTP 200（首次 Pages 延迟 404）。
+- 备注：当天 1/4 篇已用；保底复刻型已满足（00:10）。剩 3 篇额度给后续班次。
