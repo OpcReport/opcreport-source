@@ -1,5 +1,14 @@
 # Automation e9647b09 执行记录
 
+## 2026-12-15 14:10 运行
+- 频控检查：当天(2026-12-15)文件数 1（0010 篇，Copy-This 复刻型，保底已满足），<4，允许生成（当天第 2 篇，本次产案例集型 2-B）。距上次记录（11-03）有近 6 周空档，期间 11-04~12-15 的每日运行已正常产出（当日 12-10~12-15 各篇均已存在），本次以站内现有 12 月文章为去重基准。
+- 生成 1 篇：opc-report-2026-12-15-1410.md，标题 "Median Indie Product Fell 24%: Four Founders Who Grew Anyway"（60字符，~1800词，1大表格）。主题「中位数 indie 产品年内 -24.4% 的反幸存者偏差盘点」：IH 346 产品目录年同比数据（合计 +16.2% 但典型 -24.4%；$1K-9,999 档 128 个中 89 个缩小、18 个归零；371 个赚钱产品中位数 $1,032、Top10 占 62.6%）+ 四个逆势增长具名案例。
+- 素材（grep 去重确认）：Listadum（全站首次；Neha Rathore 2020 开 Etsy 店+工程师 Cyril Chandelier，两人无融资；Stripe 公开账本 2024-02 $20 → 2025-11 $6.7K → 2026-11 $24,508 +264%（同期同档典型 -31.9%）；最新 30 天 $25,776→$26.7K；2026 年 1-11 月 ~$163K≈4x 全 2025；33 个月度变化仅 8 次下跌、最大跌幅 $1,142；年付 upfront+节日 caveat 已诚实标注）、Mirr（全站首次——7 月 grep 命中为 "AI·Mirror World" 误匹配；Dylan Park/TrustMRR 记 Park，韩国大田，无脸 solopreneur；双支付通道 Stripe(IH)+Polar(TrustMRR "Mirra")；3-29 $12K MRR "doubling every month" → 4 月 ~$22.3K → 5-9 月五个月平台期 $13.8-23.1K（Stripe 升 Polar 降互相抵消）→ 10 月 +78% ~$41.1K → 11 月 ~$59.4K（Stripe $57,439 +48.3%）→ 30 天至 12-8 Stripe $72.4K 全目录 17/79000；3 月宣布搬 LA 打美国市场）、The Marketing Vault/Daniel Pope（全站首次；Knoxville TN，Be Known LLC 2018 起 120+ 客户/绑 ~$50M 客户销售；AI 一月 ~$750 建第一版；10 月 ~$12K/月毛销售；AppSumo lifetime deal 分发+~80% 销售落在促销最后几小时的 deadline 效应）、Underpriced AI/Frank Kratzer（11-26 篇仅一句带过，本次为 12 月 IH 深访增量并已文中披露：$4,500 MRR+包 ≈$5-5.5K/月、9,900 账户/350 付费、成本 ~$1,900/30d、~85% 毛利；教训=token 成本失控靠客诉发现/包价低于订阅单价毁订阅/8 月把免费扫描的 sold price 上墙转化 9.0%→2.6% 一周回滚/AI Overviews 7 月底一周 Signup -1/3 排名未动/iPhone 转化 8.5% vs web 3.3%/首月流失 ~43%；目标退休收入非退出）。
+- 已刻意避开：Zenframe（12-14 1205 已用）、Slotbound/Min Kim（12-11 已用）、Bazzly（11-24 已用）、Stacker/Misha（12-02 已用）、Lemon Squeezy 关停（12-02 已作信号）、Rakazo/Steinbock（11-30 主案例，12-11 $103K ARR 里程碑未展开）、Joshua/Malinowski hackathon 线（12-14 已用）、Heyron（11-15~12-07 多篇已用）、Postiz（6 篇已用，本次仅作 346 产品数据背景一句）。Post for Me（$175→$39.5K）因创始人未具名弃用。
+- 环境：node 版本已升 22.23.4-6（备忘录中 22.22.2-6 路径失效，`which node` 直取 current）。
+- 构建：hexo generate 成功（2998 files，52s，无 ERROR），public/opc-report-2026-12-15-1410/index.html 已验证（87KB，标题正确，无 error 字样）。
+- 部署：**成功**（deploy.sh 后台 6m56s，两仓一次推送成功，无需代理重试）。gh-pages commit **cf1f6b9643**（748c69dea0..cf1f6b9643，2993 files changed）；源码仓 main **06229ef**（2c4b4b9..06229ef）。
+
 ## 2026-11-03 21:28 运行
 - 频控检查：当天(2026-11-03)文件数 0（<4），允许生成（当天第 1 篇）。系统时钟注入 21:28 GMT+8。
 - 生成 1 篇：opc-report-2026-11-03-2128.md，标题 "T3Code Hits 10K Stars in 48h, Chainalysis Breached by Agent"（59字符，~1800词，1大表格）。主题「控制面成品类：agent 管理层 + harness 平台化 + 首例确认 agentic 入侵 + 资本流向数据/行为输入层」。
