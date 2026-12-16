@@ -6,7 +6,7 @@
 - 线上 opcreport.cn 真身：OpcReport/OpcReport.github.io 的 gh-pages 分支；域名+AdSense 验证文件不动
 - 废弃勿用：GeekQin 账号下的旧 opcreport 仓库、GeekQin.github.io /opcreport/ 路径
 - 构建命令（node 直调，勿 npx；需 dangerouslyDisableSandbox）：
-  `cd site && node_modules/hexo/bin/hexo generate`（node: C:\Users\77569\.workbuddy\binaries\node\versions\22.22.2-6\node.exe）
+  `cd site && node_modules/hexo/bin/hexo generate`（node: C:\Users\77569\.workbuddy\binaries\node\versions\22.23.4-6\node.exe，22.22.2-6 已卸载）
 - hexo clean 会卡死 → PowerShell 手动删 site/public + site/db.json
 
 ## 部署（2026-10-16 已闭环）
@@ -27,7 +27,9 @@
 - **每日保底一篇"复刻型"报告（tags 含 Copy-This）**：结构 = Blueprint / Tool Stack（按环节分组表+为什么选它+成本）/ 0 to 1 Steps（5问自诊+30天冲刺时间线+本周第一步）/ Micro-Opportunities / Signals / Quick Data。**格式范本 = site/source/_posts/opc-report-2026-06-28-2200.md（6-7月老报告风格，写前必读对齐）**。其余篇可为案例集型/机会清单/信号速览，个人案例配比对所有篇生效。
 - 标题优先"可复制动作+具体数字"，复刻型突出投入→产出数字对（Under $300 to $2,800 a Month 式），搜索意图词前置；融资额不做主标题
 - 部署 = hexo generate → public/ 推 gh-pages → GitHub Pages 自动发布；域名/AdSense/验证文件一律不动
-- GA4: G-92GE48C3Y0；不蒜子 BSZ_BASE {pv:5737, uv:5271}；捐赠卡 USDT TRC20 TSA1q55N3UZhztmFybchZXnNouqQSTcshp
+- GA4: G-92GE48C3Y0；捐赠卡 USDT TRC20 TSA1q55N3UZhztmFybchZXnNouqQSTcshp
+- **访问计数器架构（2026-12-16 重构）**：显示值 = 不蒜子实时值 + BSZ_BASE（迁移域名时冻结的 github.io 基数 5737/5271，主题配置 busuanzi.pv_base/uv_base）。浏览器端不蒜子常被拦截/502，旧兜底只显示冻结基数显得"写死"。现改为三层：①脚本本地化 site/themes/opc/source/js/busuanzi.pure.mini.js；②site/scripts/bsz-snapshot.js 每次构建查不蒜子 API（带 Referer opcreport.cn，重试1次）→ 路由 /bsz-snapshot.json（含缓存 site/var/bsz-snapshot.json，API 全挂时手动播种）；③footer 兜底 8s 后同源 fetch 该 json 显示快照（60s 后再试一次不蒜子）。注意：hexo 8 只 awaited 过滤器名是 before_generate（generateBefore 仅事件）；增量构建不重渲染旧页面，所以兜底值不能烤进 HTML，必须走独立 json 路由。
+- **SEO noindex 设计（2026-12-16 秦总问询后确认）**：tag 详情页 /tags/<slug>/ 有意 noindex,follow（薄内容保护抓取预算，head.ejs is_tag() 判断）；/tags/ 索引枢纽页是自定义 tags-index 生成器、is_tag()=false，**可收录且在 sitemap 里**。GSC"被noindex标记排除"桶里全是 tag 详情页 = 预期行为，不是故障；文章页/首页/归档均为 index,follow。
 
 ## SEO 现状与策略（2026-10-16）
 
