@@ -1,5 +1,14 @@
 # Automation e9647b09 执行记录
 
+## 2026-12-16 12:00 运行
+- 频控检查：当天(2026-12-16)文件数 1（1057 复刻型，Copy-This 保底已满足），<4，允许生成（当天第 2 篇）。本次产案例集型 2-B。
+- 生成 1 篇：opc-report-2026-12-16-1200.md，标题 "How to Sell a Micro-SaaS: 4 Verified Exits, $120K to $400K"（58字符，~1800词，1大表格）。主题「12 月微退出窗口」：四家全部当前挂在 TrustMRR 出售中的支付核验小生意，把"建→卖"写成可复制路径。
+- 素材（grep 确认全站首次使用）：CutUGC/Jayme（加拿大，pseudonymous @jaydccdjay，Artiaid Software Inc，solo bootstrapped；iPhone app 2026-09-22 上线，UGC 口播视频 AI 剪辑=只剪不生成+提词器+delivery rating+20 hook 变体；RevenueCat 核验=9月 $4,500→10月 $16,700 峰值→11月 $8,200(-51%)，MRR $8,041/336 订阅/累计 $33,678/~15,000 视频；渠道=ASO+Google top-of-page 零广告；12-14 挂 $370K(3.9x 年收)1 买家；创始人自述"对手 $600K/月、引擎难抄、没带宽再扩"）、SiteJourney/Ray F.（美国，2-5 人 bootstrapped，未具名；AI 网站生成器 2026-04-30 创立；Stripe 核验 4月 $2,733→8月峰值 $12,346→11月 $8,205 连跌三月，MRR $8,156/540 订阅/累计 $77,657；$29,916 UGC 投放(3-7月)=4.5x 增长+首五月亏损，"剔除即盈利"；DR 63；挂 $290K(3.0x)5 买家）、Landy AI/Yuval Bialik+Adi Leviim+Mohammad El-Isawi（特拉维夫 3 人 bootstrapped 2025-05-27；AI 落地页生成器四 agent；Stripe 核验 2025-12 $7,817→2026-02 峰值 $13,779→11月 $7,029(-35%)，MRR $7,614/~247 订阅/累计 $150,317；创始人自述 12 个月 $134.5K 收入/$58.7K 净利 44% 毛利/98% recurring/<5 founder-hours/周+兼职客服；渠道=SEO 271+ 博文/邮件/联盟/webinar DR 47；11-22 挂 $190K→降价 $120K(2x 利润)8 买家）、ColorCraft/John Kirby（solo，10 年 PM 不会写代码；一句话→KDP 填色书+内页 PDF+封面；Gemini 2.5 写 48 页需求文档+Cursor+Supabase+Vercel；X 漏斗=2,450 注册/1,373 生成/80 付费，1 次 0% vs 10-30 次 14.5% 付费；免费额度教训=10→5→1 砍到发现单图 $0.005"对着不存在的约束优化"，改卡办 7 天 24 页试用=$0.12 成本 vs ~$14/月订户；TrustMRR Stripe 11-21=$3,021 近30天/$2,694 MRR/143 订阅/累计 $8,436，11-8 自报 MRR 3 个月 +675%；也挂 TrustMRR 出售；MRR 略低于 $2,800 档已如实标注）。
+- Signals：Marc Lou 11 月 $105,143（TrustMRR 市场 $40,023=其最大收入线首超所有产品，ShipFast $548 标 "R.I.P."；Marc Lou 10-22/11-02 已用过，本次为 11 月增量并文中披露）+ The AI Receipts 12-15 数据集（78 个核验小团队中位 $16,300/月，11 个核验一人公司中位 $12,900-13,300 vs 宣称 $6M-80M/年）。
+- 已刻意避开：GigRadar（12-11 深度用过）、notis/CaptureFlow（11-21 用过）、Vsub（12-02 用过）、Mirr/Dylan Park（12-15 1410 主案例）、Audn.AI（VC-backed 2-5 人 sales-led 安全赛道，与"小而美/一人可做"定位不符，弃用）。
+- 构建：hexo generate 成功（3018 files，2.22min，无 ERROR），public/opc-report-2026-12-16-1200/index.html 已验证（88.6KB，标题 8 次，error=0）。
+- 部署：deploy.sh 后台 14m13s，本地提交 gh-pages 137dd277bc、源码 main a992a0e（3a3eca4..a992a0e 推送成功）；gh-pages 直连推送失败（curl 28 连接超时）→ **按经验 mihomo 代理 127.0.0.1:10090 手动重推一次成功**：f5645b1b9c..137dd277bc（3013 files changed）。
+
 ## 2026-12-16 10:57 运行
 - 频控检查：当天(2026-12-16)文件数 0（<4），允许生成（当天第 1 篇）。当天无 Copy-This，本次产复刻型 2-A。
 - 生成 1 篇：opc-report-2026-12-16-1057.md，标题 "One URL to $40K MRR: The Solo AI Outbound Play (Copy This)"（58字符，~1800词，2表格）。主题「AI 外呼/获客工具的复刻路径 + 小众职业 App 的一年真实曲线 + 一人 App 十二年耐力锚」。
