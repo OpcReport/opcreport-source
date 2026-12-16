@@ -1,5 +1,14 @@
 # Automation e9647b09 执行记录
 
+## 2026-12-15 16:01 运行
+- 频控检查：当天(2026-12-15)文件数 2（0010 Copy-This / 1410 案例集型），<4，允许生成（当天第 3 篇）。复刻型保底已由 0010 满足，本次产案例集型 2-B。
+- 生成 1 篇：opc-report-2026-12-15-1601.md，标题 "How Solo Founders Turned Price Raises Into $5K-$45K Months"（59字符，~1700词，1大表格）。主题「定价动作作为一人公司最快收入杠杆」。
+- 素材（grep 确认全站首次深度使用）：Liinks/Charlie Clark（主案例；前 Squarespace 工程师，2019 辞职做 print-on-demand 失败后 2020 两周搭出 link-in-bio 工具；Paddle 核验 $32K MRR/自报 ~$31.5K 月收 80-90% 毛利；删除免费版→付费反升；Instagram 广告 iOS14 失效后转 Google 搜索广告 $100/天×4 年≈$146K 总投入（已如实写出，超出 $300 区间但 ROI 优）；2026-06 底 $4→$5 涨价=+$5K MRR（~5000 付费用户基数）；2024-08 月收 $25K 时辞职；增速仅 11-15%/年，已如实标注"稳定非指数"）、SyncSignature/Neel Patel（印度 Surat ~5 人家庭团队，邮件签名管理；Paddle 核验 $2,833-2,854 MRR/137 订阅/累计 $44.2K/最佳月 2026-06 $5,997——正落在小而美 $2,800 档；时间线=2023-11 PH 日榜 #2 ~795 票→2024-11 AppSumo LTD $39(约150客户)→2025-08 二轮 $49-$1,259 808 份售罄→2026-10 公开阶梯价+18 个竞品对比页 SEO→2026-11-18 单日 $2,592=150席×$1.44×12（年付-only，已标注收入尖峰波动与护城河薄））、Bazzly/Filip Panoski（11-24 已用主案例，本次为 12 月新增量并已在文中披露：$10K MRR 时翻倍价 $99→$199（10 credits→17）→2 个月 $45K MRR；Stripe 2026-02 $992→09 $18.8K→10 $29.5K→11 $55.9K；$1K-$15K MRR 区间零新渠道"all growth came from existing channels + improving funnel"；渠道清单与事实有出入（联盟 30% 2025-08 已存在/博客早于 SEO 档）已如实标注）。
+- Signals：TrustMRR micro-SaaS 数据集（12-15 更新：486 个 $1K-$50K MRR 已核验站、中位 MRR $2,815、59% 一人运营）+ IndieMakerList State of Indie Makers 2026（12-12 数据：910 makers、solo 中位 $15K vs 双人 $84K、中位 5 年到 $10K MRR、2023+ 产品 38% AI）。
+- 已刻意避开：Frontshelf/Rob Hallam（12-13 深度用过，仅 2 天前）、Underpriced AI/Marketing Vault/Listadum/Mirr（当天 1410 已用）、Affonso/Revenue Pass（12-10 与 10-17 已用）、Web3Forms/Nimvo（12-13 已用）、White Glove Content（12-09/10 已用）、ControlResell（12-13 已用）、CallCloud（11-23 已用）、WaLead（12-10 已用）、SoldComps（创始人未具名，弃用）。
+- 构建：hexo generate 成功（3005 files，2.52min，无 ERROR），public/opc-report-2026-12-15-1601/index.html 已验证（87KB，标题正确，无 error）。
+- 部署：**成功**（deploy.sh 后台 13m11s，两仓一次推送成功，无需代理重试）。gh-pages commit **e10e526663**（cf1f6b9643..e10e526663）；源码仓 main **519e7a0**（06229ef..519e7a0）。
+
 ## 2026-12-15 14:10 运行
 - 频控检查：当天(2026-12-15)文件数 1（0010 篇，Copy-This 复刻型，保底已满足），<4，允许生成（当天第 2 篇，本次产案例集型 2-B）。距上次记录（11-03）有近 6 周空档，期间 11-04~12-15 的每日运行已正常产出（当日 12-10~12-15 各篇均已存在），本次以站内现有 12 月文章为去重基准。
 - 生成 1 篇：opc-report-2026-12-15-1410.md，标题 "Median Indie Product Fell 24%: Four Founders Who Grew Anyway"（60字符，~1800词，1大表格）。主题「中位数 indie 产品年内 -24.4% 的反幸存者偏差盘点」：IH 346 产品目录年同比数据（合计 +16.2% 但典型 -24.4%；$1K-9,999 档 128 个中 89 个缩小、18 个归零；371 个赚钱产品中位数 $1,032、Top10 占 62.6%）+ 四个逆势增长具名案例。
