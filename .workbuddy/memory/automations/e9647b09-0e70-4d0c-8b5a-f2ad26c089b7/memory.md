@@ -1,5 +1,15 @@
 # Automation e9647b09 执行记录
 
+## 2026-12-16 10:57 运行
+- 频控检查：当天(2026-12-16)文件数 0（<4），允许生成（当天第 1 篇）。当天无 Copy-This，本次产复刻型 2-A。
+- 生成 1 篇：opc-report-2026-12-16-1057.md，标题 "One URL to $40K MRR: The Solo AI Outbound Play (Copy This)"（58字符，~1800词，2表格）。主题「AI 外呼/获客工具的复刻路径 + 小众职业 App 的一年真实曲线 + 一人 App 十二年耐力锚」。
+- 素材（grep 确认全站首次深度使用）：Deeplead.io/Julian M. Wagner（主案例；法兰克福，solo bootstrapped，20年编程经历 16 岁起/2017 离开企业；产品=贴网址→找公司+Google Maps 商户→验证联系人→AI 按 prospect 网站和 LinkedIn 写邮件→自有 warm inbox 发送，IG DM/LinkedIn 加注，任一渠道回复即停后续；$37/月 2000 credits≈1000 封+3天试用+done-for-you 档；2023 起为 SMM Deal Finder（社媒机构找客户工具）、2026-09-03 改名 Deeplead；TrustMRR Stripe 12-16 读数=$39,978 MRR/1038 订阅/近30天 $49,368(+56%)/累计 $140,354；时间线=2026-02 首月 $7K→2-9月平台期 $4.8-8.1K→10月 $18.4K(3.2x)→11月 $40.7K；第三方 $60K/月宣称与 Stripe 核验 7 月 $7,050 冲突已如实标注+冷邮件/平台规则风险）、Stencil AI/Simon Turkovič（斯洛文尼亚 Ljubljana 一人，bootstrapped，2025-11-17 只剩一年积蓄 all-in；照片→纹身描图；$13.99/$29.99/$69.99 无免费档；TrustMRR RevenueCat+Polar 12-11 读数=$48,630 MRR/1757 订阅/累计 $532,332；2026-01-08 成立首月 $16,032→3-12 iOS→4月累计破 $100K→7月 $62,455 平台期→9月最佳 $63,721；X 仅 41-88 粉丝无受众；11-15 篇已用 $48.8K 快照，本次增量为全年曲线+平台期/利基天花板故事已文中披露）、Overcast/Marco Arment（全站首次；Tumblr CTO 出身/Instapaper 2013 卖 Betaworks；2014-07-16 上线前全职 15 个月；首年 318,996 下载/Apple 抽成后 $164,134/首月 $85,715；2015 Peace #1 两天自撤；2024-07-16 十周年全量重写；2026 仍一人运营，当前收入未披露已如实标注——作耐力锚非核验账本）。
+- Signals：Postiz/Nevo David 年末 $552,615 MRR（18x 于 $30K 目标；11月销售 $547,745.71 vs 去年全月 $14,880.60；创作者引用战役=20-30 人×$60-350、~$5K/战役日、周末自建排期工具；Postiz 站内已用 6 次，本次仅作新鲜里程碑+创作者战役定价机制信号并披露增量）；微退出市场=TrustMRR 新挂牌（9月上线的 iOS wellness app $948 MRR/累计 $5,205/50%+ trial-to-paid/盈利 Meta 广告 cohort，全交接含源码）+ IndieMakerList 退出研究中位 2.2x 年收（n=5 已注明）。
+- 已刻意避开：越南周付学习 App（创始人未具名，弃用）、OrionEdits/Carrd/Talefy（12-15 主案例）、StoryShort/Rondot（12月已用 4 次）、Heyron/CreativeClaw/Krumzi/GETebook/Studizy/PocketDPE/Figmentor/Sonder（均有站内记录）、ViewsMax（$397 MRR 太小，仅备选）。
+- 环境：node 路径已升 22.23.4-6（22.22.2-6 已不存在），hexo generate 用新版路径直调。
+- 构建：hexo generate 成功（3011 files，1.13min，无 ERROR），public/opc-report-2026-12-16-1057/index.html 已验证（92KB，标题 9 次，error=0）。
+- 部署：deploy.sh 本地提交成功（gh-pages f5645b1b9c、源码 main 3a3eca4）；gh-pages 直连推送失败（auth failed+curl 28 连接超时），源码仓一次推送成功；**按经验改 mihomo 代理 127.0.0.1:10090 手动重推 gh-pages 一次成功**：e10e526663..f5645b1b9c。deploy.sh 总耗时 13m34s。
+
 ## 2026-12-15 16:01 运行
 - 频控检查：当天(2026-12-15)文件数 2（0010 Copy-This / 1410 案例集型），<4，允许生成（当天第 3 篇）。复刻型保底已由 0010 满足，本次产案例集型 2-B。
 - 生成 1 篇：opc-report-2026-12-15-1601.md，标题 "How Solo Founders Turned Price Raises Into $5K-$45K Months"（59字符，~1700词，1大表格）。主题「定价动作作为一人公司最快收入杠杆」。
