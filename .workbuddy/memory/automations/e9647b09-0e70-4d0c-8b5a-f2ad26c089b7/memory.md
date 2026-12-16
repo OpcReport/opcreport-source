@@ -1,5 +1,14 @@
 # Automation e9647b09 执行记录
 
+## 2026-12-16 16:03 运行
+- 频控检查：当天(2026-12-16)文件数 2（1057 复刻型 / 1200 案例集型），<4，允许生成（当天第 3 篇）。复刻型保底已满足，本次产案例集型 2-B。
+- 生成 1 篇：opc-report-2026-12-16-1603.md，标题 "Sell Where Money Already Moves: 4 Solo Plays at $12K-$84K"（57字符，~1700词，2表格）。主题「站在已有的钱流旁边」：四个从既有需求出发的 solo 案例（$300 收款验证 / 平台开放周上线 / 公开 ARR 目标提前三周达成 / 近零成本 AI 建 App）。
+- 素材：BulkMockup/Vikash Kumar Prajapati（全站首次；印度非技术创始人，2015 IBM 9个月辞职，Upwork PS 接单；客户要 1,800 张样机 3-4 天 $100 → 自学 JS 一夜写的脚本 30 分钟做完 → 收 $300 即验证；2017 起卖 $47 买断（不会做 license 校验）~$1.5K/月→雇 Upwork 开发者重建→UXP 插件+web+Shopify app，Gumroad ~$15/月订阅；$12-13K/月一年稳定（Starter Story Gumroad 后台出镜，自报未审计；IH 写 ~$150K/yr）；渠道=痛点收割内容飞轮：社区抱怨/onboarding 邮件/support 录视频（3 年 1,500 条）→ 低播放 YouTube 教程（370 播放=3 客户、12K 播放=$213/6mo），标题/描述/前30秒埋关键词 22% 流量来自 Google，零广告；收入 Q4 季节性峰值 9-11 月；副业 Make & Sell newsletter 7K 订阅+TubeAlfred）、DocsBot AI/Aaron Edwards（全站首次；solo，2023-02 ChatGPT API 开放同一周上线文档客服机器人，~2年9个月后 2025-11 $1M ARR；此前 11 个失败项目公开清单（一个总营收 $200））、Rakazo/Elie Steinbock（11-30 篇 $5K MRR 后的 12 月增量，文中披露：11-25 公开 $100K ARR 目标→12-11 dashboard ~$103K ARR pace/$8.6K MRR 提前三周；12 月上 Azure+AWS marketplace；背景补充=Tel Aviv/Hebrew University CS/Draft Fantasy/Skilled/Inbox Zero 25K+ 注册 >$10K MRR/TinySeed 2025）、Vaultaire/Rasty Turek（11-09 一句带过后的 12 月增量，文中披露：ex-Gmail/Pex 2025 卖出；3 周 AI 建 iOS 相册加密 app 无账号；2026-03 上线首月 $66→7月 $26K→8月 $41K→9月 $67K→10月 $83,530（首个 $4K/天）Apple 抽成后 ~$65K；lifetime ≈79% 收入（7月）；成本 ~$700 ASA/$5 Cloudflare/$400 AI 工具/无后端；12 月送钱营销实验=12 月全部分成送 X 粉丝（保底 $50K，12-07 时 495K 浏览/579 转发，12-31 截止，1 个 $20K+4 个 $5K+ $1K 到用完；已标注为活体案例非验证战术））。
+- Signals：The Contract Shop（法律文书模板店，$500K+/yr、月访客 1 万，2022-11 低七位数出售=月收 43x/年收 ~3.6x，两份有力报价隔一天）+ AI 宏观交易 SaaS（92% 利润率 $15,082/月营收 $13,909 净利，仅 1.2x ARR $230K 售出，因 28% 月流失——对比 Contract Shop 3.6x，留存决定退出倍数）；均 small-start.com 11 月收录、全站首次。
+- 已刻意避开：Visualizee/Obidowski（11-26 主案例）、Sanskar Tiwari（12-03 主案例）、StoryShort/Samuel Rondot（12 月 4 次已用）、Stacker/Misha（12-02）、Heyron（多次）、GojiberryAI（$424K MRR 但团队>5 且非小而美区间）、Postiz（6 次已用仅背景）。
+- 构建：hexo generate 成功（3023 files，1.23min，无 ERROR；node 直调 22.23.4-6），public/opc-report-2026-12-16-1603/index.html 已验证（85KB，标题 8 次，error=0）。
+- 部署：**成功**（deploy.sh 后台 6m00s，两仓一次推送成功，无需代理重试）。gh-pages commit **d02a30859f**（137dd277bc..d02a30859f，3018 files changed）；源码仓 main **d8dc5bb**（a992a0e..d8dc5bb）。
+
 ## 2026-12-16 12:00 运行
 - 频控检查：当天(2026-12-16)文件数 1（1057 复刻型，Copy-This 保底已满足），<4，允许生成（当天第 2 篇）。本次产案例集型 2-B。
 - 生成 1 篇：opc-report-2026-12-16-1200.md，标题 "How to Sell a Micro-SaaS: 4 Verified Exits, $120K to $400K"（58字符，~1800词，1大表格）。主题「12 月微退出窗口」：四家全部当前挂在 TrustMRR 出售中的支付核验小生意，把"建→卖"写成可复制路径。

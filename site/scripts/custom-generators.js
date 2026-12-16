@@ -142,6 +142,10 @@ hexo.extend.generator.register('clean-sitemap', function(locals){
     if (page) urls.push({ loc: base + '/' + p.replace(/index\.html$/, '') });
   });
   urls.push({ loc: base + '/dates/' });
+  // /tags/ (the tag index hub) is indexable — is_tag() is false on it, so it
+  // belongs in the sitemap. Tag DETAIL pages (/tags/<slug>/) are noindexed
+  // by design (thin content) and never appear here; the GSC "noindex"
+  // exclusion bucket for those is expected, not an error.
   urls.push({ loc: base + '/tags/' });
 
   var xml = '<?xml version="1.0" encoding="UTF-8"?>\n' +
