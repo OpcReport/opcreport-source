@@ -874,3 +874,11 @@
 - 构建：hexo generate 成功（2987 files, 53s，无 ERROR），public/opc-report-2026-12-15-0010/index.html 91.7KB 标题已验证。
 - 部署：deploy.sh 一次成功（10m39s）：gh-pages ace02a20f7..**748c69dea0**；源码 main 52671b7..**2c4b4b9**。线上 https://opcreport.cn/opc-report-2026-12-15-0010/ 第二次复查 HTTP 200（首次 Pages 延迟 404）。
 - 备注：当天 1/4 篇已用；保底复刻型已满足（00:10）。剩 3 篇额度给后续班次。
+
+## 2026-12-16 20:01 运行
+- 频控：当天已有 3 篇（1057 复刻型 / 1200 / 1603），复刻型保底已满足，本次产第 4 篇案例集型 2-B。
+- 生成 1 篇：opc-report-2026-12-16-2015.md，标题 "$115K a Year From a Side Project: Plant Your SEO Seeds Early"（60字符，~1800词）。主题「种种子而非发火箭」：SEO 冷启动 / 小语种市场复刻 / 无聊行业打包。
+- 素材（全站首次）：Peptide IQ/Chris Chase（美国 fractional CTO 副业，vibe-coding 一周上 App Store，$30/月或$130/年硬付费墙，RevenueCat 后台 $115K+ 今年营收/$14K MRR/$22K·28天/1400订户，SEO 爬坡6-7个月+免费重构计算器转化）；TrackAI→Flowr/Oleksandr Yashchuk（Kraków N-iX Delivery Director 白天管90人，AI 卡路里扫描 App 2025-06上线12个月到$20K MRR/$286K累计/5000订户/Meta Ads，2026-10六位数出售，9天后重跑 playbook 出 Flowr 植物识别（PL/UA/EN小语种，12-14仅2123安卓安装，诚实标注未成爆款）；教训=按渠道/市场/平台分开算单位经济）；Deal Run/Adam Lambert（美国 solo，2026-04创立，批发商交易打包工具$29-99/月，Stripe验证$1,829 MRR/25订户/~300用户/$14K累计，1500个程序化SEO页~1000点击/月+ChatGPT/Claude内可用，TrustMRR 挂$50K出售=2.4x营收；低于$2800线按实数字收录）。
+- 信号：Publer 过$500K MRR/$6M ARR（2012起 bootstrap，affiliate+AppSumo+免费工具分发，20人）；SideQuest Show HN（AI agent 雇真人：电话/实地核查/第一人称视频，~1000 tasker 注册，escrow+凭证审批）。各带 What it means for you。
+- 构建：hexo generate 成功（3031 files，1.22min），新页 index.html 已生成。部署：gh-pages commit 07037d1794，源码仓 17e4696，一次通过。
+- 查重记录：Postiz/StoryShort/cuedesign/Stateshift/Stacker/Heyron/Bazzly/Underpriced/ControlResell/Joshua-Hackathon 均已写过，全部跳过；PeptideIQ/TrackAI/Flowr/DealRun/Publer/SideQuest 全站首次。
