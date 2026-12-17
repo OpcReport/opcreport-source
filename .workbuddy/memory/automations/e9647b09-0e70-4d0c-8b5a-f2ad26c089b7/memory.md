@@ -1,5 +1,14 @@
 # Automation e9647b09 执行记录
 
+## 2026-12-17 09:08 运行
+- 频控检查：当天(2026-12-17)文件数 0（<4），允许生成（当天第 1 篇）。当天无 Copy-This，本次产复刻型 2-A。
+- 生成 1 篇：opc-report-2026-12-17-0908.md，标题 "From $15 Claude Plan to $14K a Month: The Solo App Playbook"（60字符，~1800词，2表格）。主题「$15/月 Claude 订阅到 $14K/月的 solo app 打法」：最便宜工具栈 + 社区一帖冷启动 + 核验保底三案例。
+- 素材（grep 确认全站首次使用）：Maxed AI/Max Hirsch（主案例；22岁密歇根毕业、两段金融实习100申请无offer、自称worst intern；Dishrate 因开发费数万死掉；2025-12/2026-01 买 $15/月 Claude Code 会员，此后每天在终端；边全职 tech sales 边建；5个月零收入想过放弃；转折=Instagram 认识的 app 创始人建议三连：hard paywall + 单一 $24.99/年 upfront 无试用无月订 + 自己出镜广告；RevenueCat 镜头展示=28天 ~$14K/1000+订阅/20K+ iOS 下载/40K+ 累计客户/164 评分，自报未审计；曲线 6月 ~$3K→7月 $10-11K→8月预计 ~$15K；渠道=每天自拍 5-10 条短视频按 hold/skip 率筛→赢家上 Meta 广告 ~$250/天全部再投入，X build-in-public 占收入 ~1/3；栈=Claude Max 20x+Supabase $20/月+Vercel+Expo+RevenueCat≈固定 $220-240/月；2026-09 辞 sales 职加入 Liva AI 创始团队同时继续 Maxed，已如实标注）、Pep AI/Cedric Roberge（俄勒冈大学 22 岁学生；肽类/体重管理垂直追踪=周期剂量记录+AI 识餐；一条 Reddit 帖子带来前 100 用户（Maker 065：未做完就上架，上线 1 小时内首个付费用户）；确认 LTV>CAC 后押 $30K 垂直健康创作者合作；几个月后自报 ~$60K MRR（MRR Story，未审计、未扣 Apple 抽成/投放/模型成本，已如实标注风险））、Nose Job – Plastic Surgery AI（匿名 solo，自拍→1分钟预览隆鼻/双眼皮/下巴；TrustMRR RevenueCat 核验 12-15=$3,332 MRR/196 订阅；首版约 6 周（whyitearns 估算）；匿名疑似敏感品类刻意低调，已如实标注）。
+- Signals：WhyItEarns 12 月数据集（239 个 TrustMRR 核验产品、中位 MRR $9,303、披露渠道者 56% 用 SEO、$1K-10K 档内容创作类最多且中位仅 $3,527、54 个产品一人 ≤4 周出首版）+ ParakeetAI（VAQIRA 12-16 榜自报 $1M+/月排 indie 第一、未审计已标注；周末 3 天 MVP（Next.js+Stripe+Speechmatics+ChatGPT）首周首单、3 个月 $16K/月、€1,000 外包落地页、争议即分发的增长逻辑）。
+- 已刻意避开：FootballGPT（12-10 用过）、SoundBoost/Berkan Cesur（12-04 复刻型主案例）、Era AI（12-14 提过 ~$7K MRR）、Uneed/ApplyBot/ScrollShow/ListingSaaS（12-14 案例集全用过）、SpacePlanner（12-11 用过）、Khoa Nguyen/StoicSoft（11-24 用过）、Marc Lou/Postiz/Stencil/Deeplead/TrustMRR 微退出市场等近日常用信号（均避开或未展开）。
+- 构建：hexo generate 成功（3039 files，2.38min，无 ERROR；node 22.23.4-6 直调），public/opc-report-2026-12-17-0908/index.html 已验证（93.8KB，标题 9 次，error=0）。
+- 部署：**成功**（deploy.sh 后台 9m51s，两仓一次推送成功，无需代理重试）。gh-pages commit **5058a8f127**（eb66f55833..5058a8f127，3034 files changed）；源码仓 main **4d6e4bb**（525dd0e..4d6e4bb）。
+
 ## 2026-12-16 16:03 运行
 - 频控检查：当天(2026-12-16)文件数 2（1057 复刻型 / 1200 案例集型），<4，允许生成（当天第 3 篇）。复刻型保底已满足，本次产案例集型 2-B。
 - 生成 1 篇：opc-report-2026-12-16-1603.md，标题 "Sell Where Money Already Moves: 4 Solo Plays at $12K-$84K"（57字符，~1700词，2表格）。主题「站在已有的钱流旁边」：四个从既有需求出发的 solo 案例（$300 收款验证 / 平台开放周上线 / 公开 ARR 目标提前三周达成 / 近零成本 AI 建 App）。
