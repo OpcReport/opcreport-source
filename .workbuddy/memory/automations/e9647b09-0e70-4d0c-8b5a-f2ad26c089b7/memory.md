@@ -891,3 +891,12 @@
 - 信号：Publer 过$500K MRR/$6M ARR（2012起 bootstrap，affiliate+AppSumo+免费工具分发，20人）；SideQuest Show HN（AI agent 雇真人：电话/实地核查/第一人称视频，~1000 tasker 注册，escrow+凭证审批）。各带 What it means for you。
 - 构建：hexo generate 成功（3031 files，1.22min），新页 index.html 已生成。部署：gh-pages commit 07037d1794，源码仓 17e4696，一次通过。
 - 查重记录：Postiz/StoryShort/cuedesign/Stateshift/Stacker/Heyron/Bazzly/Underpriced/ControlResell/Joshua-Hackathon 均已写过，全部跳过；PeptideIQ/TrackAI/Flowr/DealRun/Publer/SideQuest 全站首次。
+
+## 2026-12-17 12:13 运行
+- 频控检查：当天已有 1 篇（0908 复刻型，Copy-This 保底已满足），本次产第 2 篇案例集型 2-B（2/4 篇）。
+- 生成 1 篇：opc-report-2026-12-17-1205.md，标题 "From $95 a Month to $6K MRR: Four Verified Solo Plays"（54 字符，~1800 词）。
+- 素材清单（全站首次，grep 排重通过）：FootballGPT/Kevin Middleton（苏格兰 UEFA 教练，Claude Code 无团队，Stripe 核验 12-07 $4,296 MRR/462 subs，2025-12 上线首月 $184，2026-04 $2K/mo，40+ SEO 页 3 万月 Google 访问，成本 <$3K/7 app + $95/月，已标注 9 月峰值 $6,076 后回落 + 自称 $8K 未过核验）；Skillry/Yihui（中国 solo，Agent Skills 库，Stripe 核验 $5,899-6,085 MRR/475 subs，2026-08 创立 8 月 $27→11 月 $6K，定价 $79/yr + $169 终身，免费目录引流，启动 <$500 标注）；Facecam AI/Saketh Kotamraju（Stripe 核验 12-10 $6,012 MRR/448 subs/$8,063 近 30 天，1000 个免费工具页 1.2 万周 Google 流量 + 4K AI 聊天引用，卡 $100/月两年后 10 月重启 +116%）；MailCheap/Marc Lou（Stripe 核验 12-07 $4,713 MRR，2026-10 上线，136 万曝光推文，40 万粉放大器已如实标注）。
+- Signals（2条）：TrustMRR micro-saas 榜 12-16（486 个 $1K-$50K，中位 $2,826，59% solo）；The AI Receipts 12-08 渠道统计（36 个核验案例仅 7 个提 X，3 个为主渠道——X 是放大器不是冷启动渠道）。
+- 构建：hexo generate 成功（3045 files, 1.23min，无 ERROR），新页 index.html 89.4KB 标题已验证。
+- 部署：deploy.sh 一次成功。gh-pages commit **f29a3cc6b7**；源码仓 main **753e235**。线上 https://opcreport.cn/opc-report-2026-12-17-1205/ 复查 HTTP 200。
+- 备注：今天 0908 那篇已用 Maxed AI/Pep AI/Nose Job AI 素材，本次四案例均未与之重复。今日剩 2 篇余量。
