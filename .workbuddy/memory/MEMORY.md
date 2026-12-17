@@ -46,6 +46,17 @@
 - 本地根目录即 git 仓；.gitignore 严排 .github-token，/source/ 锚定根目录防误伤 site/source/。
 - README.md 记录了重建来源与构建注意事项。
 
+## 变现进行时（2026-12-16 起，秦总线下操作为主）
+
+- **AdSense 申请（进行中）**：家人 Google 账号注册（秦总银行卡冻结，收款链=对方身份证拼音+借记卡+地址，整链一致），ca-pub **pub-7539030953824295** 已埋全站 head.ejs + ads.txt 已上线（2026-12-16 部署验证 ✓），privacy 页自带完整 AdSense/Cookie 条款无需改。**待秦总点 Verify → Request review（审核 3-14 天）**。税务 W-8BEN 在审核通过后 Payments → Tax info 填（国籍 China + 中美协定）。审核期间勿大改版、勿加新广告代码。
+- **联盟返佣（待秦总注册）**：无返佣计划勿动链接的是 Claude/OpenAI/Cursor/Supabase。有计划的：Beehiiv 30%×12mo、Notion（PartnerStack 首年50%）、ElevenLabs 25%、Framer/Webflow、DigitalOcean。聚合平台先注册 PartnerStack。拿到链接后我做：链接映射表（工具→联盟URL）+ 每篇文末披露行（FTC 合规）+ 自动生成文章查表替换。**上线时机 = AdSense 审核出结果后统一替换**。
+- 后续队列：①AdSense 通过 → 配自动广告格式 + EU Consent（Privacy & messaging）+ 银行收款；②Newsletter（Beehiiv）；③Gumroad 数字产品（《30 天冲刺工作簿》类）。
+
 ## 待办
 
-- 等 OpcReport 账号 GitHub token → 配置部署闭环（automation 部署环节）【已完成 2026-10-16】
+- 【秦总】AdSense 后台点 Verify → Request review（家人账号操作，审核 3-14 天）
+- 【秦总】注册 PartnerStack + Beehiiv 联盟计划，拿链接发我
+- 【我】拿到联盟链接后：建映射表 + 披露模板 + 自动替换，等 AdSense 结果出来统一上线
+- 【我】AdSense 通过后：自动广告格式、EU Consent、指导填 W-8BEN + 银行收款（对方借记卡）
+- 【中期】Newsletter（Beehiiv）→ Gumroad 数字产品
+- 等 OpcReport 账号 GitHub token → 配置部署闭环【已完成 2026-10-16】
