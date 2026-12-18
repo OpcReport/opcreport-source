@@ -900,3 +900,12 @@
 - 构建：hexo generate 成功（3045 files, 1.23min，无 ERROR），新页 index.html 89.4KB 标题已验证。
 - 部署：deploy.sh 一次成功。gh-pages commit **f29a3cc6b7**；源码仓 main **753e235**。线上 https://opcreport.cn/opc-report-2026-12-17-1205/ 复查 HTTP 200。
 - 备注：今天 0908 那篇已用 Maxed AI/Pep AI/Nose Job AI 素材，本次四案例均未与之重复。今日剩 2 篇余量。
+
+## 2026-12-17 16:04 运行
+- 频控：当天已有 2 篇（0908 复刻型 / 1205 案例集型），保底已满足，本次产第 3 篇案例集型 2-B（3/4 篇）。
+- 生成 1 篇：opc-report-2026-12-17-1604.md，标题 "From Voicemail to $3.6K MRR: Four Solo Niche Plays"（50 字符，~1800 词）。主题：无聊利基 + 非英语市场——垂直行业按席位收费 / 对比页 SEO 引擎 / 买断制定价 / 竞品关停窗口。
+- 素材清单（全站首次，grep 排重通过；Sleek/Pomelli、WaLead、Stencil、Baller/Lino、Krumzi 均已用过故排除）：VoxNow/Sacha Delcourt（比利时律所未接来电→转写摘要+Symplicy 表单短信，Stripe 核验 12-13 $3,633 MRR/30 subs/累计 $25.5K，2025-07 创立，€90/席/月含 300 通，1 月 $931→10 月峰值 $4,208→11 月 $3,909，团队 2-5 人已如实标注+集中度风险 3 单=10%）；DistilBook/Ajith（印度 solo，文档→白板/动效讲解视频，DodoPayment 核验 $3,591 MRR/101 subs/近 30 天 $6,650 +106%/累计 $17.1K(11-20)→$24.8K(12-14)，2026-04 创立 8 个月，$20-100/月积分制，SEO 工具页+替代品对比页引擎）；Murmur/Tarun Yadav（印度 solo，本地离线 TTS 买断 $69/台，Polar 核验累计 $10,273、零订阅，2026-01 创立 11 个月，Reddit+SEO 渠道+免费比价计算器+32 次迭代，如实标注无 MRR 复利）；Orato/Sumukha Hegde（班加罗尔 solo，原 SpeakUp，安卓优先 9 语言 5 万下载，RevenueCat 核验 $1,965 MRR/210 subs/累计 $17,491，月度 $375(2025-10)→$2,046(2026-11)，竞品 Poised 10-08 关停→数日内对比页+改名，低于 $2,800 线已按实数字收录并标注）。
+- Signals（2条）：1M.chat 5,602 个核验项目中位 MRR 仅 $150、Orato $1.4K 已超 79%（期望管理：30 客户即前 20%）；NeewP 12-17 GEO 榜 332 款产品 AI 引流占比多不足 1%（AI 引用窗口期仍便宜）。
+- 构建：hexo generate 成功（3053 files, 2.18min，无 ERROR），新页 index.html 90.8KB 标题已验证。
+- 部署：首次 gh-pages 推送网络被重置（Connection was reset×2 + auth failed），重试 1 次成功。gh-pages commit **31482fdf60**；源码仓 main 753e235..**02f3b84**。线上 https://opcreport.cn/opc-report-2026-12-17-1604/ 第三次复查 HTTP 200。
+- 备注：今日 3/4 篇已用，剩 1 篇额度给晚间班次。
