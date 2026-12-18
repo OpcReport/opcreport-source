@@ -2436,3 +2436,74 @@ body.wechat-share-lock {
   border-left: 3px solid var(--primary);
   border-radius: 0 6px 6px 0;
 }
+
+/* ============== HOME LIST COMPACTION (2026-12-18, display layer only, homepage scope) ============== */
+body.page-list #main .article {
+  padding: 18px 20px;
+  margin-bottom: 14px;
+}
+body.page-list #main .article-meta {
+  margin-bottom: 8px;
+}
+body.page-list #main .article .article-title {
+  font-size: 1.3em;
+  line-height: 1.3em;
+}
+body.page-list #main .article-excerpt {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+body.page-list #main .article-more-link {
+  margin-top: 10px;
+}
+body.page-list #main .article-more-link a {
+  padding: 6px 14px;
+  font-size: 0.8rem;
+}
+body.page-list #main .article-footer {
+  margin-top: 12px;
+}
+body.page-list #main .article-share-link {
+  display: none; /* share lives on the detail page; redundant on list cards */
+}
+
+/* ============== BACK TO TOP (all pages, display layer only) ============== */
+#back-to-top {
+  position: fixed;
+  right: 22px;
+  bottom: 26px;
+  z-index: 90;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--primary-hover);
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+  box-shadow: var(--shadow-sm);
+}
+#back-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+#back-to-top:hover {
+  color: var(--accent-hover);
+  border-color: var(--accent);
+}
+@media screen and (max-width: 479px) {
+  #back-to-top { right: 12px; bottom: 14px; width: 38px; height: 38px; }
+}

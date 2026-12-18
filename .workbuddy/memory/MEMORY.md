@@ -20,7 +20,8 @@
 
 - **md date 必须无时区格式 `YYYY-MM-DD HH:MM:SS`**（hexo-front-matter 对 ISO 偏移解析 -16h bug）
 - 文章命名 opc-report-YYYY-MM-DD-HHMM.md（HHMM 北京时间）， permalink :title/ 平铺
-- front matter：title / date / description（英文 ≤200 字符）/ categories / tags
+- front matter：title / date / description（英文 ≤200 字符）/ categories / tags / hook（可选，一句话 emoji 副钩子，英文 ≤20 词，渲染在 H1 下 article-hook 样式行；2026-12-18 起新文章建议带上，存量 800 篇不补）
+- **Unicorner 对标（2026-12-18）**：竞对 unicorner.news = beehiiv 生态三支柱（Read/Connect/Invest），验证 Newsletter 路线。已落地：①footer 信任栏（"As tracked on Tracxn" 纯文字，无第三方 logo，AdSense 审核安全）；②文章副钩子（post.ejs post.hook 可选字段）。待办：秦总注册企业邮箱后认领 Tracxn 词条（需企业邮箱，秦总线下操作）；Newsletter 产品化命名 "The OPC Weekly"（Beehiiv 计划复用周四 10:33 周报流程）。审核期边界：只动展示层一行文字，不碰广告代码/ads.txt/SEO 字段/大改版。
 - **办刊初衷（2026-11-23 秦总定调，最高优先级）**：本站服务"想入局一人公司的个人与小团队"，卖的是"我也能这么干"的复刻路径，不是行业陈述。个人/小投入案例（具名、有收入数字、有渠道投入时间线）是主体，每篇至少 2-3 个；融资/大厂新闻最多 2 条且必须翻译成"对一人公司意味着什么"，纯资本动态陈述禁止。
 - 内容结构（2026-11-23 改版）：This Week's Playbook（案例库）/ How to Copy This（核心：复刻步骤清单+本周第一步）/ Micro-Opportunities（3-5个可切入需求点）/ Signals Worth Knowing（≤2条，各带 What it means for you）/ Quick Data Reference，英文 ~1500 词，具名来源+具体数字
 - **"小而美"标准（2026-11-23 秦总定调）**：最佳素材区间 = 总投入 ≤ $300（约¥2000）、月收益 ≥ $2,800（约¥20,000）、一人可做可持续；略超但投入产出比优的可收（须写实际数字）；天价融资/巨额估值一律不作为主体素材。

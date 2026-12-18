@@ -45,6 +45,29 @@
   </div>
 </footer>
 
+<button type="button" id="back-to-top" aria-label="Back to top"><span class="fa fa-arrow-up"></span></button>
+<script>
+(function() {
+  var btn = document.getElementById('back-to-top');
+  if (!btn) return;
+  var ticking = false;
+  function onScroll() {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(function() {
+        btn.classList.toggle('visible', window.scrollY > 600);
+        ticking = false;
+      });
+    }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  btn.addEventListener('click', function() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  onScroll();
+})();
+</script>
+
 <script>
 // Busuanzi base offset: busuanzi counts per-URL, so after moving to the
 // custom domain the counter restarts at zero. BSZ_BASE carries over the

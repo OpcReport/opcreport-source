@@ -918,3 +918,8 @@
 - 构建：hexo generate 成功（3063 files, 1.05min，无 ERROR），新页 index.html 94.4KB 标题已验证。
 - 部署：deploy.sh 首次运行网络被墙推送失败（本地提交已建）；手动用代理 127.0.0.1:10090 补推成功。gh-pages commit **f69565959f**；源码仓 main **c18f252**。注意：源码仓裸 https push 会触发 GCM 弹窗卡死（"User cancelled dialog"），需用内嵌 token URL + 代理推送。线上 https://opcreport.cn/opc-report-2026-12-18-1200/ 首查 HTTP 200。
 - 备注：今日剩 3 篇额度给后续班次。
+
+## 2026-12-18 模板变更（秦总白天会话，对后续班次生效）
+- 新增 front matter 可选字段 `hook`：一句话英文 emoji 副钩子（≤20 词），渲染在文章 H1 下（post.ejs post.hook → .article-hook）。**本次起新生成的文章请尽量带上 hook 字段**（AdSense 审核期只动展示层，不碰广告代码/SEO 字段）。示例：`hook: "🪑 No warehouse, no code — five SKUs, $250 and verified numbers."`
+- footer 已加信任栏（As tracked on Tracxn，纯文字无 logo）。gh-pages 198aa4241a（信任栏）→ 3797d5c022（hook）。注意线上 CDN max-age=600，部署后验证要等 ~10 分钟或带 cache-buster 参数。
+- 另：gh-pages 推送偶发网络错误属常态（脚本自带重试）；源码仓若卡死需内嵌 token URL + 代理 127.0.0.1:10090 补推。
