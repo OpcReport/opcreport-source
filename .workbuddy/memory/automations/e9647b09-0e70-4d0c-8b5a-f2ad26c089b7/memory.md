@@ -909,3 +909,12 @@
 - 构建：hexo generate 成功（3053 files, 2.18min，无 ERROR），新页 index.html 90.8KB 标题已验证。
 - 部署：首次 gh-pages 推送网络被重置（Connection was reset×2 + auth failed），重试 1 次成功。gh-pages commit **31482fdf60**；源码仓 main 753e235..**02f3b84**。线上 https://opcreport.cn/opc-report-2026-12-17-1604/ 第三次复查 HTTP 200。
 - 备注：今日 3/4 篇已用，剩 1 篇额度给晚间班次。
+
+## 2026-12-18 12:00 运行
+- 频控：当天 0 篇，无复刻型 → 本次产第 1 篇复刻型 2-A（1/4 篇，今日剩 3 篇额度）。
+- 生成 1 篇：opc-report-2026-12-18-1200.md，标题 "From $250 to $13K a Month: Three Solo Plays You Can Copy"（56 字符，~1800 词）。
+- 素材清单（全站首次，grep 排重通过；Heyron/Taja AI/House Goals/TrackAI 均已用过故排除）：Bemoa Home（巴黎匿名 indie，5 SKU 无库存家具 D2C，Shopify+供应商直发+Klarna 分期，TrustMRR Stripe 核验 12-14 $13,751/30d、29% 利润率，11 月上线 5 周 $1.12→$13.2K，Meta+Pinterest 渠道 DR2 无 SEO，已如实标注匿名/仅 5 周数据/VibeCrowd 标"在售中"）；Dictation Daddy/George Lampro（自述非程序员，Rork 原型 + $250 外包 Stripe/auth，AI 听写 $144/yr，TrustMRR 12-13 挂牌 ~$72K，月收入 9→11 月下滑至 ~$1,426 已如实标注，收录理由=SEO 对比页引擎+legacy 受害者人设）；Archifruits/Fatih Ekşi（Blick3d Inc，建筑渲染 AI 换材，TrustMRR Stripe 11-29 $4,659 MRR/105 subs/累计 $76,908，专业 ARPU $45.14=3.8x C 端）。
+- Signals（2条）：微并购核验化（TrustMRR 追踪 $2B、ExitBid 集成核验、Acquire.com CEO"预收入不再有吸引力"、一单广告支出掩盖 50% 自然流量下滑、Flippa 内容站交易 -39%）；同图 246x 价差（NeoDrop 12-02 六款核验空间改图拆解，$0.065 vs $16/张，专业 ARPU 4x C 端）。
+- 构建：hexo generate 成功（3063 files, 1.05min，无 ERROR），新页 index.html 94.4KB 标题已验证。
+- 部署：deploy.sh 首次运行网络被墙推送失败（本地提交已建）；手动用代理 127.0.0.1:10090 补推成功。gh-pages commit **f69565959f**；源码仓 main **c18f252**。注意：源码仓裸 https push 会触发 GCM 弹窗卡死（"User cancelled dialog"），需用内嵌 token URL + 代理推送。线上 https://opcreport.cn/opc-report-2026-12-18-1200/ 首查 HTTP 200。
+- 备注：今日剩 3 篇额度给后续班次。

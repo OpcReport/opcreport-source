@@ -36,6 +36,9 @@ function crypto_hash(s){
 
       </header>
     <% } %>
+    <% if (post.hook) { %>
+      <p class="article-hook"><%= post.hook %></p>
+    <% } %>
     <div class="e-content article-entry" itemprop="articleBody">
       <%- post.content %>
 
