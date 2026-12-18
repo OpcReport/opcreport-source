@@ -932,3 +932,12 @@
 - 构建：hexo generate 成功（3070 files, 2.37min，无 ERROR），新页 index.html 89KB 标题已验证。
 - 部署：deploy.sh 本地提交成功（gh-pages b13c1afe84 / 源码 main d94f12c）但推送被墙（Connection was reset ×2 + connect timeout）；用代理 127.0.0.1:10090 手动补推成功：gh-pages 9a227594aa..**b13c1afe84**，源码 main 99331c1..**d94f12c**。注意 deploy.sh 全程跑了 ~17 分钟（重试耗时），后续班次可等它失败后手动代理补推，省时间。线上 https://opcreport.cn/opc-report-2026-12-18-1605/ 带缓存参数复查 HTTP 200。
 - 备注：今日剩 2 篇额度给后续班次。
+
+## 2026-12-18 20:00 运行
+- 频控：当天已有 2 篇（1200 复刻型 + 1605 案例集型，保底已满足），本次产第 3 篇案例集型 2-B（3/4 篇，剩 1 篇额度）。
+- 生成 1 篇：opc-report-2026-12-18-2000.md，标题 "How Solo Founders Earn $3K-$13K MRR From Tiny Audiences"（56 字符，~1900 词，带 hook）。主题：小受众变现——你已属于的社群/搜索词/技能就是资产。
+- 素材清单（全站首次，grep 排重通过；FootballGPT/Rakazo/Skillry/Visualizee/BulkMockup/Stencil/Sleek/MausBot 均已用过，Frontproxy 无具名创始人、Avium 数据过期，均排除）：3AK Sprinting/Christian Rac+Braylin Byrd（德州大学生短跑选手，RevenueCat 核验 9-27 $13,347 MRR/3,756 subs/累计 $144,149/~5 万用户/7.5% 转化，Meta $50-100/日占 MRR 11-22%，80% 毛利自述；10-12 复读 $162,777 后 TrustMRR 页下线、6 月挂牌 $35 万、续作 3AK Football 仅 13 评分均如实标注）；Harmar AI/Aram（埃里温，Stripe 核验 12-07 $3,033 MRR/232 subs/累计 $27,724，6 月创立首月 $789，亚美尼亚语 code-switching 字幕单一失败模式+自有受众零外呼，约 260 用户）；Lily/@bokuwalily（日本前 CMO，自述 B 级标注：2026-06 月营收 ¥120 万≈$8K 零广告，9 款 app 累计仅 ¥50 万、真实主力=note 付费文章+¥980/2980/9800 会员阶梯，CMO 三指标换成可控三指标 ASO 排名/转化率/收入集中度）。
+- Signals（2条）：①AI app 目录（Postiz 创始人 IH 12-03 访谈谈 ChatGPT/Perplexity 目录提交流程，"目录角度"站内首次，Postiz 公司 8 次旧账未重讲）；②Beckon Mac 工具（IH 12-14，X 自发帖 4 周 13 下载 0 销售 vs 一个 DailyTekk YouTube 视频 506 下载/累计 780，48/107 购买发生在 app 内）。
+- 构建：hexo generate 成功（3080 files, 2.35min，无 ERROR），新页 index.html 92KB 标题已验证。
+- 部署：deploy.sh 全程一次成功无重试（~14.5 分钟）。gh-pages commit **2ab84dea45**（b13c1afe84..2ab84dea45）；源码仓 main d94f12c..**088ab36**。线上 https://opcreport.cn/opc-report-2026-12-18-2000/ 首查 404（GH Pages 构建中）→ 90 秒后 HTTP 200。
+- 备注：今日剩 1 篇额度给晚间后续班次。
