@@ -923,3 +923,12 @@
 - 新增 front matter 可选字段 `hook`：一句话英文 emoji 副钩子（≤20 词），渲染在文章 H1 下（post.ejs post.hook → .article-hook）。**本次起新生成的文章请尽量带上 hook 字段**（AdSense 审核期只动展示层，不碰广告代码/SEO 字段）。示例：`hook: "🪑 No warehouse, no code — five SKUs, $250 and verified numbers."`
 - footer 已加信任栏（As tracked on Tracxn，纯文字无 logo）。gh-pages 198aa4241a（信任栏）→ 3797d5c022（hook）。注意线上 CDN max-age=600，部署后验证要等 ~10 分钟或带 cache-buster 参数。
 - 另：gh-pages 推送偶发网络错误属常态（脚本自带重试）；源码仓若卡死需内嵌 token URL + 代理 127.0.0.1:10090 补推。
+
+## 2026-12-18 16:05 运行
+- 频控：当天已有 1 篇（1200 复刻型，保底已满足），本次产第 2 篇案例集型 2-B（2/4 篇，剩 2 篇额度）。
+- 生成 1 篇：opc-report-2026-12-18-1605.md，标题 "How Solo Founders Hit $8K-$21K MRR: Verified December Plays"（59 字符，~1800 词）。主题：抄得 1% 更好 / 非程序员 AI 重构 / 利基扫描的诚实地板。
+- 素材清单（全站首次，grep 排重通过；Bazzly/ColorCraft/Underpriced AI/Vaultaire/Maxed AI 等均已用过故排除）：StoryShort/Samuel Rondot（法国验光师零代码，15 小时 YouTube 课程边学边建，"只抄已验证赚钱的产品并做好 1%"，TrustMRR Stripe 12-11 $21,200 MRR/380 subs/累计 $628K，2024-08-06 两周建成，最佳月 2026-01 $44,459 后腰斩、2025-12-18 挂牌 $1.2M 收 21-22 个报价，均如实标注）；Stateshift/Jonny Miller（呼吸法教练非程序员，Claude Code+Codex 重构焦虑 app，RevenueCat 核验 12-15 $8,600 MRR/1,200 subs/近 30 天 $15,800/累计 $135K，7 月 $1,300→8 月重构+一个 TikTok 创作者→$10,400，已标注 cash vs recurring 区分与成本未披露）；Kupkaike/Michael Tremblay（扫描 Etsy/Gumroad/Shopify/KDP 开放利基并 10 分钟生成成品，Claude Code，Stripe 核验 3-9 月累计仅 $1,468、近 30 天 $45——低于门槛按实数字收录，教"方法有效、全自动商品化无效"）。
+- Signals（2条）：$100K Hackathon Joshua（86 粉起步 3 周 $186K 销售超 2-10 名总和、55% 利润、约 610 条 Meta 广告、Marc Lou"赢之前没人需要粉丝"）；SuperLaunch/Charu Dubey（Reddit 免费点评 AI 工具首小时 17 份投稿 vs Google Ads 只有流量没有客户）。
+- 构建：hexo generate 成功（3070 files, 2.37min，无 ERROR），新页 index.html 89KB 标题已验证。
+- 部署：deploy.sh 本地提交成功（gh-pages b13c1afe84 / 源码 main d94f12c）但推送被墙（Connection was reset ×2 + connect timeout）；用代理 127.0.0.1:10090 手动补推成功：gh-pages 9a227594aa..**b13c1afe84**，源码 main 99331c1..**d94f12c**。注意 deploy.sh 全程跑了 ~17 分钟（重试耗时），后续班次可等它失败后手动代理补推，省时间。线上 https://opcreport.cn/opc-report-2026-12-18-1605/ 带缓存参数复查 HTTP 200。
+- 备注：今日剩 2 篇额度给后续班次。
