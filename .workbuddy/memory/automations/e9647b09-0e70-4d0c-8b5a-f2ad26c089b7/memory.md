@@ -959,3 +959,12 @@
 - 构建：hexo generate 成功（3084 files, 1.4min，无 ERROR），新页 index.html 89KB 标题已验证。
 - 部署：deploy.sh 本地提交成功（gh-pages 0b417dcbe8 / 源码 main 665800c）但推送被墙（Connection reset）；代理 127.0.0.1:10090 手动补推 gh-pages 成功（25ab412d81..0b417dcbe8）；源码仓 https push 先卡死 10 分钟（GCM 弹窗，TaskStop 后改内嵌 token URL+代理）→ 推送成功（b5198f7..665800c）。线上 https://opcreport.cn/opc-report-2026-12-19-1000/ 带 cache-buster 复查 HTTP 200 + 标题验证 ✓。
 - 备注：今日剩 2 篇额度给后续班次。源码仓裸 push 会卡 GCM，直接用内嵌 token URL + 代理。
+
+## 2026-12-19 12:05 运行
+- 频控：当天已有 2 篇（0005 复刻型、1000 案例集型，保底已满足），本次产第 3 篇案例集型 2-B（3/4 篇，剩 1 篇额度给晚间班次）。
+- 生成 1 篇：opc-report-2026-12-19-1205.md，标题 "Verified This Week: Solo AI Apps From $22 a Day to $316K a Month"（63 字符，~1700 词，带 hook）。主题：成本转移（用户付 token/广告主付位/截止日付需求）。
+- 素材清单（全站首查排重通过；Kratzer 12-15、Rakazo 12-16、DistilBook/Murmur 12-17、Beckon 12-18、CallCloud 12-15、Bazzly 11-24、Pram 12-02、FootballGPT 12-10 均排除）：①Morphy（solo，10 月上线编码 agent 画布，ODDIG Stripe 核验 12-12：$1,948 首 30 天/实时 30 天 $2,370/MRR $1,176·123 订·$9.56 ARPU/+137.2%/累计 $3,050，用户自付模型费近零 COGS，获客渠道未公开已如实标注）；②Productsfarm/@rohangotwal（上线平台，X 自报 B 级 40 天 $912≈$22.8/天，AI 爬虫可见 SSR 页，$4.99 买断+周 $10 赞助）；③TAXX/Sven Clement（卢森堡报税，IH 目录 12-8→14：30 天 $316,010/周涨 $47,889，免费到提交才付款，去年 12 月 $620,710 vs 1 月 $22,605≈27x 季节性；团队规模未披露已标注非确认 solo，仅作模式展示）。
+- 机会点：AirPosture/Relja（AirPods 姿态 app，无收入仅作产品形态）、RedacStep（打码 SOP 插件 $19 买断）、Monid 免费 People API。Signals（2条）：Monid 开源 People API（招聘/获客微工具数据层降为 $0）；IH 周榜 367 产品中头部 7 个 +$134K vs 其余 360 个合计 -$124,493（中位数周变动为零）。
+- 构建：hexo generate 成功（3085 files, 1.05min，无 ERROR），新页 index.html 标题已验证。
+- 部署：deploy.sh 一次成功无重试。gh-pages 0b417dcbe8..**5454b593db**；源码 main 665800c..**2d36c3d**。线上 https://opcreport.cn/opc-report-2026-12-19-1205/ 带 cache-buster 复查 HTTP 200 + 标题验证 ✓（本次未遇墙，无需代理）。
+- 备注：今日剩 1 篇额度给晚间班次。
