@@ -950,3 +950,12 @@
 - 构建：hexo generate 成功（3082 files, 1.08min，无 ERROR），新页 index.html 88.5KB 标题已验证。注意 node 22.22.2-6 已卸载，实际用 22.23.4-6。
 - 部署：deploy.sh 全程一次成功无重试（~7 分钟）。gh-pages 2ab84dea45..**25ab412d81**；源码 main 088ab36..**b5198f7**。线上 https://opcreport.cn/opc-report-2026-12-19-0005/ 带缓存参数复查 HTTP 200 + 标题验证 ✓。
 - 备注：今日剩 3 篇额度给后续班次。
+
+## 2026-12-19 10:00 运行
+- 频控：当天已有 1 篇（0005 复刻型，保底已满足），本次产第 2 篇案例集型 2-B（2/4 篇，剩 2 篇额度）。
+- 生成 1 篇：opc-report-2026-12-19-1000.md，标题 "From $59 to $107K MRR: Three Solo AI Plays, Verified"（52 字符，~1800 词，带 hook）。
+- 素材清单（全站首查排重通过；BRAWLER 12-10 已覆盖、Weihnachtsfilm 12-14 已覆盖、Vsub 12-02、PlugKit 11-23、AbMaxx 11-29/12-13、FlowShorts 12-11 均排除）：①Cappy Crew/Sanji Nai-Chien（2 小时 AI 建 Roblox 游戏，$59 工具成本→7 天净赚 $1,008.46，TikTok 故事视频漏斗 1.2M 播放/148,600 访问）；②Livity（一人 Apple Watch 就绪度 app，TrustMRR 挂牌报 ~$107K MRR/2 万+订阅/$1.6M 累计，挂牌 ~$200K，已标注第三方转述未经审计）；③TaleTok（地板案例：$2,523 MRR/60 订阅，12-18 挂牌 $112K≈2.6x 年化，vs BRAWLER 0.5x——转售倍数主题）。
+- Signals（2条）：TrustMRR 12-17 统计（490 家 $1K-50K MRR、中位数 $2,835、59% 一人）；App Store 圣诞审核放缓窗口（12/20-26 惯例、2026 尚无公告）。
+- 构建：hexo generate 成功（3084 files, 1.4min，无 ERROR），新页 index.html 89KB 标题已验证。
+- 部署：deploy.sh 本地提交成功（gh-pages 0b417dcbe8 / 源码 main 665800c）但推送被墙（Connection reset）；代理 127.0.0.1:10090 手动补推 gh-pages 成功（25ab412d81..0b417dcbe8）；源码仓 https push 先卡死 10 分钟（GCM 弹窗，TaskStop 后改内嵌 token URL+代理）→ 推送成功（b5198f7..665800c）。线上 https://opcreport.cn/opc-report-2026-12-19-1000/ 带 cache-buster 复查 HTTP 200 + 标题验证 ✓。
+- 备注：今日剩 2 篇额度给后续班次。源码仓裸 push 会卡 GCM，直接用内嵌 token URL + 代理。
