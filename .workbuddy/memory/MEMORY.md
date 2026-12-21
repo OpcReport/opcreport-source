@@ -60,4 +60,5 @@
 - 【我】拿到联盟链接后：建映射表 + 披露模板 + 自动替换，等 AdSense 结果出来统一上线
 - 【我】AdSense 通过后：自动广告格式、EU Consent、指导填 W-8BEN + 银行收款（对方借记卡）
 - 【中期】Newsletter（Beehiiv）→ Gumroad 数字产品
+- 【飞书推送恢复（2026-12-21 启动）】旧 webhook 随坏盘/旧平台丢失，备份（ai-agent-backup agents/opcreport交接.md、wechat/发布记录.md）中未留档，需重建。待秦总在目标群添加"自定义机器人"拿 webhook URL（建议加签名密钥）→ 存根目录 .feishu-webhook（gitignore 排除，同 .github-token 管理）→ 接入每 4 小时自动化（部署后推 标题+链接+摘要）与周四 10:33 周报。市场无飞书/Lark connector（2026-12-21 已查），走群机器人 webhook 最简。
 - 等 OpcReport 账号 GitHub token → 配置部署闭环【已完成 2026-10-16】

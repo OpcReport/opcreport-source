@@ -960,6 +960,15 @@
 - 部署：deploy.sh 本地提交成功（gh-pages 0b417dcbe8 / 源码 main 665800c）但推送被墙（Connection reset）；代理 127.0.0.1:10090 手动补推 gh-pages 成功（25ab412d81..0b417dcbe8）；源码仓 https push 先卡死 10 分钟（GCM 弹窗，TaskStop 后改内嵌 token URL+代理）→ 推送成功（b5198f7..665800c）。线上 https://opcreport.cn/opc-report-2026-12-19-1000/ 带 cache-buster 复查 HTTP 200 + 标题验证 ✓。
 - 备注：今日剩 2 篇额度给后续班次。源码仓裸 push 会卡 GCM，直接用内嵌 token URL + 代理。
 
+## 2026-12-19 16:00 运行
+- 频控：当天已有 3 篇（0005 复刻型、1000/1205 案例集型，保底已满足），本次产第 4 篇案例集型 2-B（4/4 篇，今日额度用满）。
+- 生成 1 篇：opc-report-2026-12-19-1600.md，标题 "From $589 MRR to $105K Sales: Three Cash-First Solo Plays"（57 字符，~1800 词，带 hook）。主题：卖给钱已经在流动的地方——垂直行业 OS / 先收款后投入的服务 / 巨头盲区插件。
+- 素材清单（全站首查排重通过；traxy 11-12 已用且 11-22 撤出 TrustMRR、Kolbo.AI 11-07 已用、Underpriced/Kratzer 12-15 已用、Rakazo 12-16 已用、AiSDR 12-09 已用、Replit/免费层话题历史有涉及）：①Car Dealer Tracker/Aydan（UAE solo，经销商 OS，RevenueCat 核验 12-17 $1,653 MRR/93 subs/30 天 $3,425 +136%/累计 $10,619，13 个月连涨 $11→$1,657，$0 广告纯 ASO，85% 毛利自述（$30/mo 基建+15% 商店费），52% trial-to-paid，0.29% 退款率，3,831 账户，PPP 定价 175 国，挂牌出售已标注）；②The Threader/Lucas（奥斯汀 24 岁，定制服饰服务，创始人自述未审计：首 9 个月 ~$105K 销售/单月 700 顶帽子/现场活动 $10-15K，先收款后买布料零营运资金，内部报价软件是未验证产品机会已标注）；③ChatGPT Pro Tools/Nikita Suiazov（乌克兰 solo，ChatGPT 历史清理插件，Paddle 核验 12-18 $589 MRR/110 subs/30 天 $1,455 +23%/累计 $4,931，免费装+$4.99/mo+$99.99 买断，平台风险已标注）。
+- Signals（2条）：①AiSDR 撤牌新进展（$12M→$8M 11-19 撤下无成交，MRR -9.3% 但现金 +21.2% $208K——变现倍数压缩，AI Bacon 12-18 读账）；②免费层收缩（Free Tier Finder 12 月 tracker 至 12-18：52 处变更 10 处移除，Replit 关免费 Starter/Google Jules 12-31 停运/ClickUp 去 AI credits）。
+- 构建：hexo generate 成功（3086 files, 2.27min，无 ERROR），新页 index.html 87.5KB 标题已验证。
+- 部署：deploy.sh 全程 ~12.7 分钟，gh-pages 一次推成（5454b593db..**6ef167f7d1**）；源码仓首次连接被墙失败，脚本重试成功（2d36c3d..**2404c22**）。线上 https://opcreport.cn/opc-report-2026-12-19-1600/ 带 cache-buster HTTP 200 + 标题验证 ✓。
+- 备注：今日 4/4 额度用满，下次运行（晚间/次日）将从 0 篇重新计频。
+
 ## 2026-12-19 12:05 运行
 - 频控：当天已有 2 篇（0005 复刻型、1000 案例集型，保底已满足），本次产第 3 篇案例集型 2-B（3/4 篇，剩 1 篇额度给晚间班次）。
 - 生成 1 篇：opc-report-2026-12-19-1205.md，标题 "Verified This Week: Solo AI Apps From $22 a Day to $316K a Month"（63 字符，~1700 词，带 hook）。主题：成本转移（用户付 token/广告主付位/截止日付需求）。
@@ -968,3 +977,6 @@
 - 构建：hexo generate 成功（3085 files, 1.05min，无 ERROR），新页 index.html 标题已验证。
 - 部署：deploy.sh 一次成功无重试。gh-pages 0b417dcbe8..**5454b593db**；源码 main 665800c..**2d36c3d**。线上 https://opcreport.cn/opc-report-2026-12-19-1205/ 带 cache-buster 复查 HTTP 200 + 标题验证 ✓（本次未遇墙，无需代理）。
 - 备注：今日剩 1 篇额度给晚间班次。
+
+## 2026-12-19 20:00 触发
+今日(2026-12-19)已有 4 篇（0005/1000/1205/1600），按频率控制规则跳过，未做任何写入/构建/部署。

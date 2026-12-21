@@ -10,6 +10,7 @@ site/server.log
 
 # 凭证（严禁入库）
 .github-token
+.feishu-app.json
 
 # 旧的反提取副本（已并入 site/source/_posts，且 date 格式是修复前的）
 /source/
