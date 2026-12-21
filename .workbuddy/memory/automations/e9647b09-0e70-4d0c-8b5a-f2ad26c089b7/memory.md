@@ -980,3 +980,12 @@
 
 ## 2026-12-19 20:00 触发
 今日(2026-12-19)已有 4 篇（0005/1000/1205/1600），按频率控制规则跳过，未做任何写入/构建/部署。
+
+## 2026-12-21 16:00 run
+- 频控：当天已有 1 篇（1200 Copy-This，保底已满足），本次产 1 篇案例集型 2-B（1/4，余量留给晚间班次）。
+- 生成 1 篇：opc-report-2026-12-21-1600.md，标题 "$5 App, $4,923 in 30 Days: 3 Solo Builds You Can Copy"（53 字符，~1800 词，带 hook）。
+- 案例清单（查重通过：dustyPad/YieldDesk/Super/Kebab Profitable 全新收录；Mono/Notis/Kolbo/Kratzer/Bazzly 已用过排除）：1) dustyPad 匿名 solo dev，投入约 $0，30 天 $4,923 Stripe 核验（all-time $5,441），$5 一次性 Pro，11-06 创立→11-19 首笔收入；2) YieldDesk/Manish Hemrajani（ex-Wall Street，2 人），6 个月构建，$10K-$20K/mo，10% 免费转付费，EDGAR 免费数据 + Meta/Reddit 广告；3) Super/Ievgen Zinchenko（solo，西班牙），TikTok 创作者账号矩阵获客，$1,306 MRR RevenueCat 核验，192 订阅；4) 现实检验小案例 Kebab Profitable（@flexbox_，€78，warm outreach+真实稀缺帽）。
+- 信号（2 条）：ShipFast 衰落 $133K/月→$548（AI-agent-first 设计的 supastarter $3184 反超）；IndieMakerList 1001-maker 数据（36% solo、31% BIP、2023 后 40% AI 产品、到 $10K MRR 中位 5 年）。
+- 构建：hexo generate 成功（3090 files，2.37min，无 ERROR），新文章 index.html 89KB 标题验证通过。
+- 部署：site/.deploy_git 遇 stale index.lock，删除后重跑 deploy.sh；gh-pages 6ef167f7d1..16be008fc4（一次推成），源码仓 2404c22..1095c14。线上 https://opcreport.cn/opc-report-2026-12-21-1600/ 首查 404（Pages 传播延迟），90 秒后复查 200 + 标题验证 OK。
+- 备注：今日额度 1/4 已用，晚间班次最多还可加 3 篇。
