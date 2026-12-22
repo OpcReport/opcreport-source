@@ -1016,3 +1016,13 @@
 - 构建：hexo generate 成功（3099 files, 1.18min, 无 ERROR），新页 index.html 88.5KB 标题验证 ✓。
 - 部署：deploy.sh 一次成功无重试（7.5 分钟）。gh-pages eeb70c16ff..**54e6001c3a**；源码 main 8fde6bf..**714bd99**。线上 https://opcreport.cn/opc-report-2026-12-22-1200/ 约 40 秒后复查 HTTP 200 + 标题 ✓，未遇墙无需代理。
 - 备注：今日 2/4 额度已用，后续班次剩 2 篇。
+
+## 2026-12-22 16:10 运行
+- 频控：当天已有 2 篇（10:45 Copy-This 复刻型 + 12:00 案例集型），复刻型保底已满足 → 本次产案例集型 2-B（3/4 篇，剩 1 篇额度给晚间班次）。
+- 生成 1 篇：opc-report-2026-12-22-1610.md，标题 "Prepaid Credits Beat Subscriptions: $17.6K in 30 Days, No Ads"（61 字符，~1800 词，带 hook）。主题：收入质量——预付点数 vs 订阅衰退（收费架构对比）。
+- 案例清单（grep 全站排重通过；PlugKit 11-23/SoundBoost 12-04/aiCarousels 11-30/Root News 12-21 已排除；hackathon 冠军 Joshua 疑似与 Nordpolgruß 同赛道同模式，主动规避）：①TabStory/chinatian（AI 漫画分镜，纯预付点数 $9.99/1000 点≈1¢/点，MRR $0 by design，TrustMRR Stripe 核验 12-20 近 30 天 $17,594 +51.5%/累计 $56,601，日免费 1 条 5 秒视频，Next.js+Stripe+fal.ai，~106K 月访问最大市场印度，PayPal/IAP 未计入+利润未披露+点数有效期矛盾已标注）；②Hairly AI（创始人未具名，iOS 发型试戴硬付费墙无免费预览，RevenueCat 核验：累计 $62,814、10 月 $23,066→11 月 $6,462→现 $2,881 MRR/135 订/$21.34 ARPU，-79.9%，警示案例）；③Replyless/Sree（非开发者，Superpage 卖给 AppX（YC）教训"买家不看代码只问用户"，TrustMRR 核验累计 ~$4,701，首笔 $400 11 月，10 月 50+ 用户 $0 广告来自 Google 搜索+ChatGPT 推荐（含 $299 单），Fable+Sonnet/Codex+Opus review 三端 solo）；④地板：ClippingPilot/Umar Khan（Nuxt+Cloudflare，22 天首付费用户 $9 MRR）。
+- 机会点：试戴类免费预览组件（修复 Hairly 缺陷）/ 逐格选模型机制迁移（儿童绘本/广告分镜）/ PPain Finder 投诉挖掘方法论（87,783 帖→146 痛点，数独立作者）卖 $29-49 报告 / 垂直 AI 邮件代理 / 收入核验化配置服务 $199。
+- Signals（2条）：①TrustMRR 的 $17,488 MRR 100% 来自广告位且 Marc Lou 考虑关广告转做 startup marketplace（Contextli $15K@$305 MRR、PuckBrain $10K@$386 MRR——微应用 4-15x 年化可卖）；②Pieter Levels 生产环境常驻 Claude Code 跳过多数权限确认、验收=刷新页面手测（瓶颈从写代码转到评审纪律）。
+- 构建：hexo generate 成功（3101 files, 1.05min，无 ERROR），新页 index.html 87.7KB 标题验证 ✓。
+- 部署：deploy.sh 一次成功无重试。gh-pages 54e6001c3a..**ffa86af32e**；源码 main 714bd99..**856d892**。线上 https://opcreport.cn/opc-report-2026-12-22-1610/ 首查 404（Pages 传播延迟），+120 秒复查 200 + 标题 ✓。
+- 备注：今日 3/4 额度已用，晚间班次剩 1 篇额度。
