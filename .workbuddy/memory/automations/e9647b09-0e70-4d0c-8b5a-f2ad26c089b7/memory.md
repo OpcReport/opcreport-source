@@ -998,3 +998,12 @@
 - 构建：hexo generate 成功（3092 files, 2.4min, 无 ERROR），新页 index.html 86.3KB 标题验证 ✓。
 - 部署：deploy.sh 本地提交成功（gh-pages 73741c147d / 源码 main 95c6286）但推送被墙；代理 127.0.0.1:10090 补推 gh-pages 成功（16be008fc4..73741c147d）；源码仓 GCM 弹窗被拦 → 内嵌 token URL+代理推送成功（1095c14..95c6286）。线上 https://opcreport.cn/opc-report-2026-12-21-2040/ 首查 404（Pages 传播延迟），2 分钟后复查 200 + 标题验证 ✓。
 - 备注：今日 3/4 额度已用，晚间后续班次剩 1 篇额度。
+
+## 2026-12-22 10:45 运行
+- 频控：当天 0 篇、无复刻型 → 本次产 Copy-This 复刻型 2-A（1/4 篇，剩 3 篇额度）。
+- 生成 1 篇：opc-report-2026-12-22-1045.md，标题 "One Person, $19.90 a Video, $16.9K in 30 Days: The AI Gift Play"（63 字符，~1900 词，带 hook）。主题：一次性付费的"瞬间生意"+ 社区信任分发（无订阅）。
+- 素材清单（grep 全站排重通过，全部全新）：①Nordpolgruß（德国一人公司 AI 圣诞老人视频，TrustMRR Stripe 核验 12-20 近 30 天 $16,939，第三方收款页追踪读 $12,708 已标注区间；收款页 11-17 上线；€19.90 视频+€6.99 弟妹+€19.90 歌+€4.90 照片书+€14.90 实体信阶梯，无订阅；创始人未具名已标注；渠道 Meta 广告+Instagram）；②Alpha Shutter/Kevin Adam（苏格兰摄影师，Sony 蓝牙遥控 App $9.99 买断，300+ 小时，9,600 人 Sony A7RV Facebook 群 2 个月养 72 名 TestFlight 测试者→上线 11-13 三天登 NZ 摄影付费榜 #1/UK #14/CA #27/US #43，预估月入 <$1K（2-3x 误差带已标注）——抄冷启动打法不抄产品）；③PANDORA Studio/Suaviiiii（巴西，faceless 视频工具 ~R$1,000 用 Claude 搭建→开源核心+Discord Whop Pro R$80/mo，README 即销售信，许可证"转发须发 YouTube@频道"把每次分享变引流，141 star，13 订回本）；④地板案例：8 天 14 个 Web App 收入 $0（Disquiet/HN/GeekNews/Reddit 账号年龄闸门+无注册无回流；引用 HN 研究 48,331 条 Show HN 中 62% 停在 1-2 分、仅 1.6% 过 100 分）。
+- Signals（2条）：①AI 视频生成单价崩至 <$1/条（Kling 4.5 Preview 5s 测试 $0.33/1080p $1.23/最低 $0.01-0.04/s，WaveSpeed/APIMODELS 12-21 报价）→ €19.90 礼物产品 COGS 5-10%；②分发平台账号年龄闸门+Show HN 62%/1.6% 数据 → 本周先注册养号。
+- 构建：hexo generate 成功（3096 files, 57s, 无 ERROR），新页 index.html 94KB 标题已验证。
+- 部署：deploy.sh 全程一次成功无重试。gh-pages 73741c147d..**eeb70c16ff**；源码 main 95c6286..**8fde6bf**。线上 https://opcreport.cn/opc-report-2026-12-22-1045/ 100 秒后复查 HTTP 200 + 标题验证 ✓，未遇墙无需代理。
+- 备注：今日 1/4 额度已用，后续班次剩 3 篇。
