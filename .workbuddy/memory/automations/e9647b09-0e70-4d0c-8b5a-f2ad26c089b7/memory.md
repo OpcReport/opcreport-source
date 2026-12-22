@@ -1007,3 +1007,12 @@
 - 构建：hexo generate 成功（3096 files, 57s, 无 ERROR），新页 index.html 94KB 标题已验证。
 - 部署：deploy.sh 全程一次成功无重试。gh-pages 73741c147d..**eeb70c16ff**；源码 main 95c6286..**8fde6bf**。线上 https://opcreport.cn/opc-report-2026-12-22-1045/ 100 秒后复查 HTTP 200 + 标题验证 ✓，未遇墙无需代理。
 - 备注：今日 1/4 额度已用，后续班次剩 3 篇。
+
+## 2026-12-22 12:00 运行
+- 频控：当天已有 1 篇（10:45 Copy-This 复刻型）→ 本次产案例集型 2-B（2/4 篇，剩 2 篇额度），无需再补复刻型。
+- 生成 1 篇：opc-report-2026-12-22-1200.md，标题 "How Solo Founders Launch Without Ads: $95K in 45 Days"（54 字符，~1700 词，带 hook）。主题：零广告冷启动——waitlist + 一帖试水 + 单位经济。
+- 案例清单（grep 全站排重通过；cuedesign 11-26 已覆盖、DR Mono/Kamber 11-30 已覆盖、Bazzly 已排除）：①UI Arc/Elia Kuratli（21 岁瑞士 solo，600 waitlist→$95K/45 天自报，80-90% 选 $250 lifetime，半开源 1.3K star+免费 MCP，X 录屏 2-3 条/天稳定 $500-1.5K/日，1M 浏览帖不出单）；②FirstIndex/Josh Pigford（一帖周五晚 X 帖 40 报名→自报 $1.01M ARR/66 天，50+ 客户 $2K/mo，客户站必须在 GitHub，自报未核验已标注）；③地板：GainFrame/u/Kritnc（$944 MRR/4 个月，$5,674 广告→CPA $114 vs LTV $18 关停，trial 转化 21%→44%）。
+- Signals（2条）：①Lemon Squeezy 2027-03-31 停止支付处理（Vsub 卖站教训）→ 备第二条收款通道；②免费档收缩（Replit 关 Starter/Google Jules 12-31 停/Free Tier Finder 12 月 52 项变更）→ 别把工作流建在免费档上。
+- 构建：hexo generate 成功（3099 files, 1.18min, 无 ERROR），新页 index.html 88.5KB 标题验证 ✓。
+- 部署：deploy.sh 一次成功无重试（7.5 分钟）。gh-pages eeb70c16ff..**54e6001c3a**；源码 main 8fde6bf..**714bd99**。线上 https://opcreport.cn/opc-report-2026-12-22-1200/ 约 40 秒后复查 HTTP 200 + 标题 ✓，未遇墙无需代理。
+- 备注：今日 2/4 额度已用，后续班次剩 2 篇。
