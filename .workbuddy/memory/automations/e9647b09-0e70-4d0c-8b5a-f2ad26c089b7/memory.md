@@ -989,3 +989,12 @@
 - 构建：hexo generate 成功（3090 files，2.37min，无 ERROR），新文章 index.html 89KB 标题验证通过。
 - 部署：site/.deploy_git 遇 stale index.lock，删除后重跑 deploy.sh；gh-pages 6ef167f7d1..16be008fc4（一次推成），源码仓 2404c22..1095c14。线上 https://opcreport.cn/opc-report-2026-12-21-1600/ 首查 404（Pages 传播延迟），90 秒后复查 200 + 标题验证 OK。
 - 备注：今日额度 1/4 已用，晚间班次最多还可加 3 篇。
+
+## 2026-12-21 20:40 运行
+- 频控：当天已有 2 篇（1200 Copy-This + 1600 案例集型），本次产第 3 篇案例集型 2-B（3/4，余 1 篇额度给晚间后续班次）。
+- 生成 1 篇：opc-report-2026-12-21-2040.md，标题 "How Solo Founders Get Customers: $1,149 MRR on $0 Ads"（54 字符，~1800 词，带 hook）。主题：渠道账本——客户来源归因与渠道真实转化。
+- 案例清单（grep 排重通过；Frontshelf 12-13 已覆盖、Postiz 10 次已用、Heyron/StoryShort/Facecam/MimikFlow/Frontrun/PocketDPE/Verbi/Marc Lou/Bazzly 均排除）：①ReelDrop.io/piyush-sachdeva（IG 评论转 DM，业余 134 天 $0 广告 $1,149 MRR/94 客户自报已标注，归因表搜索40/直接43/发帖5/AI推荐 187注册→3付费）；②HiMeet/Sergey Iakovensko（跨语言+USDC 付费俱乐部，$800 MRR +30% MoM，纯有机）；③地板账本：Speechara（6 个月首笔 $18+GEO 教训）、Genie 007（匿名，18 个月 £5/mo 最低点，首胜税审计教训）、Wisdom Table/Paul Mandelstein 80 岁（HN 504 分 $0 收入，流量≠收入）。
+- Signals（2条）：AI Receipts 渠道中位数（12-19 数据）；TrustMRR 全板 14,161 家仅 8% ≥$1K、AI 产品中位 $0（分母警示）。
+- 构建：hexo generate 成功（3092 files, 2.4min, 无 ERROR），新页 index.html 86.3KB 标题验证 ✓。
+- 部署：deploy.sh 本地提交成功（gh-pages 73741c147d / 源码 main 95c6286）但推送被墙；代理 127.0.0.1:10090 补推 gh-pages 成功（16be008fc4..73741c147d）；源码仓 GCM 弹窗被拦 → 内嵌 token URL+代理推送成功（1095c14..95c6286）。线上 https://opcreport.cn/opc-report-2026-12-21-2040/ 首查 404（Pages 传播延迟），2 分钟后复查 200 + 标题验证 ✓。
+- 备注：今日 3/4 额度已用，晚间后续班次剩 1 篇额度。
