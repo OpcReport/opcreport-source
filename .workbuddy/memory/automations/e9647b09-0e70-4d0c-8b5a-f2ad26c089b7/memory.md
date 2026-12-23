@@ -1036,3 +1036,13 @@
 - 构建：hexo generate 成功（3103 files, 2.37min, 无 ERROR），新页 index.html 84.8KB 标题验证 ✓。
 - 部署：deploy.sh 全程一次成功无重试（~12.5 分钟）。gh-pages ffa86af32e..**7556063351**；源码 main 856d892..**07ae4b0**。线上 https://opcreport.cn/opc-report-2026-12-22-2002/ +100s 复查 HTTP 200 + 标题 ✓，未遇墙无需代理。
 - 备注：今日 4/4 额度用满，下次运行（夜间/次日）从 0 篇重新计频。
+
+## 2026-12-23 09:58 运行
+- 频控：当天 0 篇，复刻型保底未满足 → 产 1 篇 Copy-This 复刻型 2-A（1/4 额度，剩 3 篇给后续班次）。
+- 生成 1 篇：opc-report-2026-12-23-0958.md，标题 "Side Income From Boring Niches: $165 to $6.3K a Month"（52 字符，~1800 词，带 hook）。主题：无聊利基的 SEO 长尾+免费工具漏斗打法（排重 grep 全站通过：WPConvert/BookWitch/FeedGuardians/Poket/K3.2/Shopify Shell 均未写过；7 月 k3-256k 为无关旧文）。
+- 案例（4 个主体，均 Stripe 核验、创始人未公开的已标注）：①WPConvert.ai（blueprint：AI 建站迁移 WordPress，公开月账本 2025-11 $165 → 2026-06 峰值 $6,343/63 订，现 MRR $2,209/12-22，累计 $48,131；渠道=长尾 SEO 45.6%（"lovable to wordpress" 类）+20 篇教程+/convert/ 落地页+开源 CLI；下滑段已如实写）；②BookWitch（小说作者 AI 编辑器，10 月 $1,334 → 11 月 $2,804 → 30 天 $6,619 +245%，MRR $3,340，179.6K 访客/30 天，免费单任务工具→付费工作台漏斗）；③FeedGuardians（FB 广告评论区托管，$4,161 MRR/45 订 ≈$92 ARPU，12-21 核验）；④地板 Poket/poket.cam（123.6K 访客/30 天仅 $111——流量≠收入）。
+- Signals（2条）：①Kimi K3.2 Flash（12-22 发布，1M 上下文，API $0.30/$1.20，缓存输入 $0.006 -98%，权重将开源）→ 批处理类产品 COGS 崩塌；②Shopify Shell 全套餐内含（12-21）→ 改店页代理工作被商品化，卖 agent 周边或上移价值链。
+- 构建：hexo generate 成功（3105 files, 2.3min, 无 ERROR），新页 index.html 89.7KB 标题验证 ✓。
+- 部署：deploy.sh 首轮 gh-pages+源码推送均遇网络重置（Connection reset/无法连接，脚本内置 3 次重试全败）；用代理 127.0.0.1:10090 手动补推成功：gh-pages 7556063351..**8634b8c9a2**；源码 main 07ae4b0..**acaa938**。线上 https://opcreport.cn/opc-report-2026-12-23-0958/ +100s 复查 HTTP 200 + 标题 ✓。
+- 经验：deploy.sh 遇 Connection reset 时，直接在 site/.deploy_git 内 `git -c http.proxy=http://127.0.0.1:10090 push origin gh-pages`（用 origin 内嵌 token 的 remote，勿再加 extraHeader 会报 invalid credentials）；源码仓同理带 token URL 补推。
+- 备注：今日 1/4 额度已用，后续班次剩 3 篇。
