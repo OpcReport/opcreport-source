@@ -1026,3 +1026,13 @@
 - 构建：hexo generate 成功（3101 files, 1.05min，无 ERROR），新页 index.html 87.7KB 标题验证 ✓。
 - 部署：deploy.sh 一次成功无重试。gh-pages 54e6001c3a..**ffa86af32e**；源码 main 714bd99..**856d892**。线上 https://opcreport.cn/opc-report-2026-12-22-1610/ 首查 404（Pages 传播延迟），+120 秒复查 200 + 标题 ✓。
 - 备注：今日 3/4 额度已用，晚间班次剩 1 篇额度。
+
+## 2026-12-22 20:02 运行
+- 频控：当天已有 3 篇（1045 Copy-This + 1200/1610 案例集型），复刻型保底已满足 → 本次产第 4 篇案例集型 2-B（4/4 额度用满）。
+- 生成 1 篇：opc-report-2026-12-22-2002.md，标题 "Tiny App, $55K Exit: The Build-to-Sell Math for Solo Devs"（57 字符，~1700 词，带 hook）。主题：小应用退出市场——TrustMRR 挂牌的退出数学。
+- 素材清单（grep 全站排重通过；注意 Sleek/Pomelli 与 ClimbX 均已分别于 09-02/09-16、11-26 覆盖，主动排除）：①退出市场三挂牌：Podcasts To Text $1,511 MRR/98 subs Stripe 核验要价 $55K≈3.0x ARR（12-21）；VidGenn $1,032 MRR/42 subs Dodo 核验要价 $60K≈4.8x ARR（12-22）；Tiko Note $129 MRR/$575 30 天要价 $16K（12-21）——均已标注"要价非成交"；②地板案 MorningMail.ai/Marius Bongarts：14 个月完整产品（120 测试文件）仅 $135 全部收入/$10 MRR，以资产价出售，败点=分发；③MyRide Lahore/Mohsin：12-17 面对面 $400 出售 Flutter+Supabase 网约车三件套，教训=build in public 带来买家。
+- Micro-ops：免费插件占入口+付费手机端（DeepSeek Harness 式）；工作流打包成一次性 kit（LaunchDay Kit $9-29，$139 全部收入）；收购无分发孤儿产品；线下本地退出；垂直转写/笔记工具。
+- Signals：①Greg Isenberg 12-18 一人 iOS 公司长文（568K 浏览自报）：2020 前老 app 占订阅收入 69%、硬付费墙 day-35 转化 10.7% vs 免费增值 2.1%、Apple win-back offers；②美 Census 2026 申请 5,763,799（+17.5% vs 2024）但计划雇员占比 13.7%→6.8%，一人公司浪潮可量化；附带 aihustletracker 233 案例审计（52 个 solo、仅 3 个 A 级）作诚实校准。
+- 构建：hexo generate 成功（3103 files, 2.37min, 无 ERROR），新页 index.html 84.8KB 标题验证 ✓。
+- 部署：deploy.sh 全程一次成功无重试（~12.5 分钟）。gh-pages ffa86af32e..**7556063351**；源码 main 856d892..**07ae4b0**。线上 https://opcreport.cn/opc-report-2026-12-22-2002/ +100s 复查 HTTP 200 + 标题 ✓，未遇墙无需代理。
+- 备注：今日 4/4 额度用满，下次运行（夜间/次日）从 0 篇重新计频。
