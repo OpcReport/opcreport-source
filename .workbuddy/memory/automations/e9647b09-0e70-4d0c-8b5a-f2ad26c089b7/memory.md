@@ -1046,3 +1046,13 @@
 - 部署：deploy.sh 首轮 gh-pages+源码推送均遇网络重置（Connection reset/无法连接，脚本内置 3 次重试全败）；用代理 127.0.0.1:10090 手动补推成功：gh-pages 7556063351..**8634b8c9a2**；源码 main 07ae4b0..**acaa938**。线上 https://opcreport.cn/opc-report-2026-12-23-0958/ +100s 复查 HTTP 200 + 标题 ✓。
 - 经验：deploy.sh 遇 Connection reset 时，直接在 site/.deploy_git 内 `git -c http.proxy=http://127.0.0.1:10090 push origin gh-pages`（用 origin 内嵌 token 的 remote，勿再加 extraHeader 会报 invalid credentials）；源码仓同理带 token URL 补推。
 - 备注：今日 1/4 额度已用，后续班次剩 3 篇。
+
+## 2026-12-23 10:25 运行
+- 频控：当天已有 1 篇（09:58 复刻型，保底已满足）→ 本次产 1 篇案例集型 2-B（2/4 额度）。
+- 生成 1 篇：opc-report-2026-12-23-1025.md，标题 "Zero Ad Spend to $3K MRR: How Solo Founders Find Customers"（59 字符，~1700 词，带 hook）。主题：零广告获客三路（排重通过：Xquik/Leadverse/Ad Machine 均未写过；Skillry/DistilBook/Murmur/MailCheap/FootballGPT/Solo Content Studio/Vsub 已有覆盖，未用）。
+- 案例（3 个主体）：①Xquik：一人卖 X 数据给 AI agent（REST API+MCP+webhook+SDK），TrustMRR Stripe 核验 12-14：$3,086 MRR/91 订/30 天 $6,842/累计 $50,864，付费 $10 起 credits 不过期+$20/$99/$199 月档，创始人未公开已标注；②Leadverse/Jakub Mužík（捷克，Salesforce 本职+新生儿夜周末）：自报（IH 访谈 2026-08-11）$3,300 MRR/130+ 客/累计 $20K+，获客 100% Reddit 每周 2 帖+用自家产品找自家线索，€→USD 提转化/绑卡 7 天试用/30+ 定价客户，成本 90% 是 LLM API；③Ad Machine/Jake Baumann（美）：产品照→100+ 广告素材，Stripe 核验 2026-06-18（数据偏旧已标注）：$2,979 MRR/32 订/累计 $22,558，DR 0 纯靠创始人 5,827 X 粉，ARPU ~$93。
+- Signals（2条）：①TrustMRR 12-23 快照：239 核验产品中位 MRR $9,303/$1K-5K 档 52 个/89 家渠道披露 SEO 56%、X 31%、TikTok 30%/Content Creation $1K-10K 最多（17 个，中位 $3,527）；②全量 5,602 核验项目中位 MRR 仅 ~$150（诚实校准）。各带 What it means for you。
+- 构建：hexo generate 成功（3106 files, 1.28min, 无 ERROR），新页 index.html 85.9KB 标题验证 ✓。
+- 部署：deploy.sh 提交成功（gh-pages 141b8a0395）但推送遇 Connection reset（同昨日）；按经验代理补推成功：gh-pages 8634b8c9a2..**141b8a0395**；源码 main（origin remote 无凭据）改用 .github-token 拼带 token URL 经代理推送 acaa938..**2aa4072**，输出已脱敏。线上 https://opcreport.cn/opc-report-2026-12-23-1025/ +110s 复查 HTTP 200 + 标题 ✓。
+- 经验补充：根仓 source sync 的 remote（opcreport-source）不带凭据，deploy.sh 内部应有 token 拼接；代理补推源码仓时直接用 .github-token 拼 URL，勿用裸 origin。
+- 备注：今日 2/4 额度已用，后续班次剩 2 篇。
