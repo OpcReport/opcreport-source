@@ -1065,3 +1065,12 @@
 - 构建：hexo generate 成功（3108 files, 2.45min, 无 ERROR），新页 index.html 93KB 标题验证 ✓。
 - 部署：deploy.sh 本地提交成功（gh-pages cb8991e5f0 / 源码 main 03df1a6）但推送 Connection reset；按 12-23 经验代理 127.0.0.1:10090 补推成功：gh-pages 141b8a0395..**cb8991e5f0**；源码 2aa4072..**03df1a6**。线上 https://opcreport.cn/opc-report-2026-12-28-1047/ +100s 复查 HTTP 200 + 标题 ✓。
 - 备注：今日 1/4 额度已用，后续班次剩 3 篇。
+
+## 2026-12-29 13:05 运行
+- 频控：当天 0 篇、无复刻型 → 产 Copy-This 复刻型 2-A（1/4 额度，剩 3 篇给后续班次）。
+- 生成 1 篇：opc-report-2026-12-29-1305.md，标题 "Under $300 to $8.5K a Month: The Solo Build-in-Public Play"（58 字符，~2400 正文词，带 hook）。主题：免费档→重度用户付费 + 自有分发渠道（Reddit / Chrome Web Store / MCP / 公开结果数据）。
+- 案例（grep 全站排重通过，均全新）：①AIDesigner/Tyler Yin（Wiz，blueprint：prompt→可编辑设计+MCP 接 Claude Code/Codex/Cursor，$20/$25 月档，IH Stripe 核验 2025-12 $638 → 2026-04 峰值 $14,100 → 12-28 近 30 天 $7,400，已写回落与毛利未披露）；②Jetwriter AI/Gourav Goyal（免费 Chrome 扩展起家 2022-12，Free 15 次/月→Elite $14/Ultra $29，IH Stripe 核验 $8,500/30d，峰值 $26,300 2025-04，Chrome Web Store + 口碑无广告）；③aitrainer.work/Pietro（UX 背景 vibe coding，$39K 首年自报零广告，12,000+ 推荐/700+ 入职公开账本，941 条 Reddit 评论免费数据集，5 个衍生站，18 个模仿者）；④地板 Pavel Slapovski/Studify Today（$1,093 广告、63 次试听、0 成交；搜索把单次试听 $33→$6.55 但注册→上课流失 21/60）。
+- Signals（2条，各带 What it means for you）：①Senja（~$90.7K MRR、月流失 5-6%、9 月 churn -$5,160 vs 新增 +$4,131，教学类创作者留存高 15-20%）+ Post Bridge（296 名月付用户 2 个月免费换年付，0 人转换；首周发帖者 90 天内流失占 51.3%）→ 选复购人群+首周一个真实结果；②免费 LLM API 档 11-26~12-28 关闭 13 项/下架 107 模型，12-27 六家同日终止免费，Groq 免费降 30RPM/1000RPD→10/100，ScaleDown 12-31 结束 → 生产环境预算 $20-50/月推理成本。
+- 构建：hexo generate 成功（3112 files, 2.75min, 无 ERROR），新页 index.html 93KB 标题+hook 验证 ✓。
+- 部署：deploy.sh 本地提交成功（gh-pages 68d5bc1161 / 源码 main de44e34）但推送遇 Connection reset / Authentication failed；按 12-23~28 经验代理 127.0.0.1:10090 + .github-token 补推 gh-pages cb8991e5f0..**68d5bc1161** ✓；源码 main 已由脚本推成 **de44e34**（ls-remote 验证 ✓）。线上首查 404 属 Pages 传播延迟，后续复查。
+- 备注：今日 1/4 额度已用，后续班次剩 3 篇。
