@@ -1056,3 +1056,12 @@
 - 部署：deploy.sh 提交成功（gh-pages 141b8a0395）但推送遇 Connection reset（同昨日）；按经验代理补推成功：gh-pages 8634b8c9a2..**141b8a0395**；源码 main（origin remote 无凭据）改用 .github-token 拼带 token URL 经代理推送 acaa938..**2aa4072**，输出已脱敏。线上 https://opcreport.cn/opc-report-2026-12-23-1025/ +110s 复查 HTTP 200 + 标题 ✓。
 - 经验补充：根仓 source sync 的 remote（opcreport-source）不带凭据，deploy.sh 内部应有 token 拼接；代理补推源码仓时直接用 .github-token 拼 URL，勿用裸 origin。
 - 备注：今日 2/4 额度已用，后续班次剩 2 篇。
+
+## 2026-12-28 10:47 运行
+- 频控：当天 0 篇、无复刻型 → 产 Copy-This 复刻型 2-A（1/4 额度，剩 3 篇给后续班次）。
+- 生成 1 篇：opc-report-2026-12-28-1047.md，标题 "Under $300 to $4.5K a Month: The Boring Service Playbook"（56 字符，~1900 词，带 hook）。主题：无聊服务型生意——代填表服务+开源硬件 SaaS+模板一次性收入。
+- 案例（grep 全站排重通过；CreativeClaw/BlitzReels/ScaleReach/Higgsfield 已覆盖主动排除）：①SubmitSaaS/Marlon（blueprint：代提交 140+ 目录服务，Dodo 核验累计 $55,583（12-21 同步）/12 个月 $54,430/6 月峰值 $6,807/最新 30 天 $2,019 已回落如实写；$60/$100/$140 一次性定价，48h 交付+Google Sheet 报告即营销；Svelte+Dodo Payments 成本 <$300；挂牌 $45K 出售 9 个 offer——一次性收入不复合的教训已写）；②textbee/Israel Abebe Kokiso（Android 手机变 SMS 网关，Polar 核验 MRR $4,566/409 订/12 个月 $36,934/累计 $46.2K/90% 利润率，GitHub 3,387 star+PH/DevHunt/Uneed/LaunchIgniter 两年四波 launch+n8n/Zapier/MCP 集成分发，2024-04 起步）；③ByeCut/BENGA（罗马尼亚口播剪辑 App，RevenueCat 核验 30 天 $1,192，上线约 2 个月，标注未到 $2,800 线）；④Focusity/Simon（一次性 Notion Second Brain 模板，TrustMRR 12-09 30 天 $9,970+500+ 评论，已提示季节性勿年化）。地板：Oddig 12-14 目录池 16 个核验工具合计 $31.5K/30d、6/16 挂牌出售。
+- Signals（2条）：①TrustMRR 12-19 快照：14,187 项目/$2.036B，68.6% 累计<$1K；粉丝数与收入 r=0.24、涨粉 r=-0.01 噪声，存活时长 r=0.45/域名权重 r=0.42 才是真相关；②Reducto 12-26 核实 $150 免卡额度（r-1 mini $1/千页≈15 万页）→ 文档类产品构建成本归零。各带 What it means for you。
+- 构建：hexo generate 成功（3108 files, 2.45min, 无 ERROR），新页 index.html 93KB 标题验证 ✓。
+- 部署：deploy.sh 本地提交成功（gh-pages cb8991e5f0 / 源码 main 03df1a6）但推送 Connection reset；按 12-23 经验代理 127.0.0.1:10090 补推成功：gh-pages 141b8a0395..**cb8991e5f0**；源码 2aa4072..**03df1a6**。线上 https://opcreport.cn/opc-report-2026-12-28-1047/ +100s 复查 HTTP 200 + 标题 ✓。
+- 备注：今日 1/4 额度已用，后续班次剩 3 篇。
