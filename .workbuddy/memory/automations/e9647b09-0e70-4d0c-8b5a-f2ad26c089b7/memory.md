@@ -1074,3 +1074,12 @@
 - 构建：hexo generate 成功（3112 files, 2.75min, 无 ERROR），新页 index.html 93KB 标题+hook 验证 ✓。
 - 部署：deploy.sh 本地提交成功（gh-pages 68d5bc1161 / 源码 main de44e34）但推送遇 Connection reset / Authentication failed；按 12-23~28 经验代理 127.0.0.1:10090 + .github-token 补推 gh-pages cb8991e5f0..**68d5bc1161** ✓；源码 main 已由脚本推成 **de44e34**（ls-remote 验证 ✓）。线上首查 404 属 Pages 传播延迟，后续复查。
 - 备注：今日 1/4 额度已用，后续班次剩 3 篇。
+
+## 2026-12-29 15:10 运行
+- 频控：当天已有 1 篇（13:05 Copy-This，复刻型保底已满足）→ 产案例集型 2-B（2/4 额度，剩 2 篇给后续班次）。
+- 生成 1 篇：opc-report-2026-12-29-1510.md，标题 "Under $50 to $3,688 Net: The Solo Reddit App Play"（49 字符，~2200 正文词，带 hook）。主题：一次性买断实用 App 的净到手账本（扣苹果 15%/VAT/退款）+ Reddit 两帖冷启动（排重通过：Nimvo 12-13 已覆盖、Kratzer 3 篇已覆盖、Corey Chiu/Skillry/Heyron 已覆盖，均主动排除）。
+- 案例（4 个全新主体）：①Daniel Yakobian/Cloud Media Shrinker（blueprint：iCloud 视频压缩，$14.99 个人/$24.99 家庭买断，29 天 1,463 下载/499 付费解锁/$4,630 毛/$3,688 净，<$50 广告，前 6 天 11 下载 $0；r/macapps 免费码→$181 净+评论需求；r/ApplePhotos 半价码→9 天 $3,418 净，家庭档 58%、iPhone 73%；Promote $30.49/703 点击 0% 英美加、Polar 直卖 6 单 $48 均失败）；②Drake Wheeler/Thumbwise（Mac 排 iPhone 桌面，免费预览→$14.99 Apply，Lemon Squeezy+本地 MCP，首月 152 单 $1,929 毛/$1,762 净，零广告，约 38% 打开者付费）；③Angus Cheng/Bank Statement Converter（Hong Kong, China；<$100 一周 MVP，Google Ads $1K/月×6 月不赚钱，自报 $40K/月峰值→2026-08 收入 -24%/MRR -12%/新增订阅 191→45，已标注未审计）；④地板 Valerii Tem/still.boom（$2.99 Apple Music 磁带 App，17 天 12 单 $33，全部来自 PH 后 4 天，27 封媒体邮件 0 报道）。
+- Signals（2条，各带 What it means for you）：①TrustMRR 12-26 微 SaaS 基准 485 个 $1K-$50K MRR 产品、中位 $2,850、披露团队者 58% 一人；②Apple Small Business Program 15% 抽成（须手动申请、不追溯）+ <2M 首下载可免费用 Private Cloud Compute Apple Foundation Models。
+- 构建：hexo generate 成功（3114 files, 2.47min, 无 ERROR），新页 index.html 89KB 标题+hook 验证 ✓。
+- 部署：deploy.sh 本地提交 gh-pages 7c4b50f2b0 / 源码 main ef1a79b；源码推送一次成功（de44e34..ef1a79b），gh-pages 推送遇 Connection reset / Authentication failed；按 12-23~28 经验在 site/.deploy_git 用 `git -c http.proxy=http://127.0.0.1:10090 push origin gh-pages` 补推成功（68d5bc1161..7c4b50f2b0）。线上首查 404 属 Pages 传播延迟，复查 HTTP 200 + 标题验证 ✓（CNAME/ads.txt 完好）。
+- 备注：今日 2/4 额度已用，后续班次剩 2 篇。
