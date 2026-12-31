@@ -1083,3 +1083,12 @@
 - 构建：hexo generate 成功（3114 files, 2.47min, 无 ERROR），新页 index.html 89KB 标题+hook 验证 ✓。
 - 部署：deploy.sh 本地提交 gh-pages 7c4b50f2b0 / 源码 main ef1a79b；源码推送一次成功（de44e34..ef1a79b），gh-pages 推送遇 Connection reset / Authentication failed；按 12-23~28 经验在 site/.deploy_git 用 `git -c http.proxy=http://127.0.0.1:10090 push origin gh-pages` 补推成功（68d5bc1161..7c4b50f2b0）。线上首查 404 属 Pages 传播延迟，复查 HTTP 200 + 标题验证 ✓（CNAME/ads.txt 完好）。
 - 备注：今日 2/4 额度已用，后续班次剩 2 篇。
+
+## 2026-12-30 11:15 运行
+- 频控：当天 0 篇、无复刻型 → 产 Copy-This 复刻型 2-A（1/4 额度，剩 3 篇给后续班次）。
+- 生成 1 篇：opc-report-2026-12-30-1115.md，标题 "Under $300 to $33.6K a Month: The Solo Niche Matchmaker Play"（60 字符，~2815 正文词，带 hook）。主题：高失误成本决策的"免费诊断 + 人工判断"复刻路径（信任/审核而非抓数据），排重 grep 全站通过。
+- 案例（3 个全新主体，全 Stripe 经 TrustMRR 核验，~$250 基础设施估值为 Webhunter 第三方估算、创始人未披露，均已标注）：①Pasul.ro/Ariel Constantinof（blueprint：罗马尼亚语心理咨询匹配，2024-12-10 成立、2025-01 社交动态上线+冷电话招 30+ 心理师，免费 15 分钟初谈+免费重配，216 lei/次均、7,857 次已付、311 心理师、~2,900 用户；12-29 同步近 30 天 $33,617/累计 $410,305，MRR $0 按设计；DR 15、团队规模未披露已标注）；②Tree Nerd Academy/Herman Palmgren + Chris Comer（ISA  Arborist 考证，2025-12-04 成立、2026-01-31 LinkedIn 发布，免费 25/100 题测验+过考退款保证，$60/$199/$229 买断，12-29 近 30 天 $38,206（-13.5%）/累计 $324,344，~753 用户、DR 10，YouTube+Facebook 学习群）；③Data Bloo/Giannis Stratakis（2-5 人，2018 Google Data Studio 画廊免费模板→2023 自建 connector→2026 MCP，$8.33-$24.99/mo，12-29 近 30 天 $6,970（-4.2%）/MRR $6,151/226 订/累计 $675,289，42,000+ 报告、DR 39）。
+- Signals（2 条，各带 What it means for you）：①12-29 官方社媒 API 定价审计（X 取消常驻免费 $0.005/推文、$0.01/用户；Reddit 商用无自助入口、企业合同、历史参考 $0.24/千次）→ 勿建抓取型护城河，改让用户自带数据+人工判断；②Webhunter 12-29 77 个 <$5K/月项目 74 个单人、中位 $1.7K/月 → 诚实校准，按 $100-200 单次或 $25+/月设计单位经济，预期 12-24 个月复利。
+- 构建：hexo generate 成功（3116 files, 2.15min，无 ERROR；Node 22.23.4-6，22.22.2-6 已卸载），新页 index.html 98.9KB 标题+hook 验证 ✓。
+- 部署：deploy.sh 一次成功无重试（12.7min）。gh-pages 7c4b50f2b0..**01eae75894**；源码 main ef1a79b..**e6987fc**。线上首查 404（Pages 传播延迟），+90s 复查 HTTP 200 + 标题/hook ✓，CNAME/ads.txt 200。
+- 备注：今日 1/4 额度已用，后续班次剩 3 篇。
