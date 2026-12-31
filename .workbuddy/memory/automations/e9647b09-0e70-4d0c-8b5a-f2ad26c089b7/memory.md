@@ -1092,3 +1092,11 @@
 - 构建：hexo generate 成功（3116 files, 2.15min，无 ERROR；Node 22.23.4-6，22.22.2-6 已卸载），新页 index.html 98.9KB 标题+hook 验证 ✓。
 - 部署：deploy.sh 一次成功无重试（12.7min）。gh-pages 7c4b50f2b0..**01eae75894**；源码 main ef1a79b..**e6987fc**。线上首查 404（Pages 传播延迟），+90s 复查 HTTP 200 + 标题/hook ✓，CNAME/ads.txt 200。
 - 备注：今日 1/4 额度已用，后续班次剩 3 篇。
+
+## 2026-12-31 10:33 运行
+- 频控：当天 0 篇、无复刻型 → 产 Copy-This 复刻型 2-A（1/4 额度，剩 3 篇给后续班次）。
+- 生成 1 篇：opc-report-2026-12-31-1033.md，标题 "Under $200 to $11.2K in 30 Days: The Solo Gift-Film Play"（56 字符，~2484 正文词，带 hook）。主题：免费预览 + 一次性礼品定价（DR 0/885 粉也能卖 $11.2K/30d），排重 grep 全站通过。
+- 案例（3 个全新主体，全 Stripe 经 TrustMRR 核验 12-30 同步，启动资金均为 Webhunter 外部估算已标注）：①Memory Film/Richard Frantzén（blueprint，瑞典，~$100 估算，照片→AI 短片 $49.90-$69.90 一次+$9-$19 加购，免费海报/梗概/带水印全片预览，Claude+fal+Resend+SQLite+Docker，$11,205 近 30d/$11,270 累计/MRR $0/7250 访客/$1.31 RPV/DR 0/885 X 粉，11-21 成立、11-25 首单 $32.77、12-12 前多日 $0、12-22 峰值 $1,159，圣诞季节性已警示，TrustMRR 旧 $29 定价与官网不一致已标注）；②Screen Charm/Sergey Nazarov（德国，~$150 估算含 $99 Apple Developer，macOS 录屏 $29→$79 买断，$1,178 近 30d +37.7%/$59,745 累计/634 客/DR 57，6 月峰值 $6,407 后回落，12-05 挂牌 $30K 要价非成交，Medium 自述副业代价）；③SiteSeeker/Steven Spivak（美国，~$165 估算 2 年 .ai 域名，$29/$49/$99 月档+2%+$0.30，$1,534 近 30d -18.8%/$21,446 累计/$1,858 MRR/55 订/75% 利润率/DR 6，PH 2 upvotes 仍 3 个月 3000+ 注册自报）。
+- Signals（2 条，各带 What it means for you）：①Stringers 12-31 指数 13,209 核验产品（44.6% 有收入、中位 $156、10.7% 过 $1K、>$1K 中 40.6% 一次性/点数、Meta Ads 33.7% vs PH 8.5%/X 8.3%/HN 5.2%、5 月 >$1K 队列 11 月 70.7% 仍在）；②fal HappyWan 12-31 截止付费档赠 5-250 次生成+Higgsfield 至 1-3 折扣，对照 free-llm 12-27~28 六家关免费档+Groq 限额缩减 → 生产环境预留 $20-50/月推理成本。
+- 构建：hexo generate 成功（Node 22.23.4-6，无 ERROR），新页 index.html 95.5KB 标题+hook 验证 ✓。
+- 部署：deploy.sh 一次成功无重试（9m19s）。gh-pages 01eae75894..**531291e2c1**；源码 main **f916861**。线上首查 404（Pages 传播延迟），CNAME/ads.txt 均 200，gh-pages 提交树已含新页 blob。
