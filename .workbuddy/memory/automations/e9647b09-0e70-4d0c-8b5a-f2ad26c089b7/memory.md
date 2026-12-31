@@ -1109,3 +1109,12 @@
 - 构建：hexo generate 成功（Node 22.23.4-6，3122 files, 2.2min，无 ERROR），新页 index.html 92.8KB 标题+hook 验证 ✓。
 - 部署：deploy.sh 耗时 13m23s，gh-pages 与源码首推均 Connection reset，脚本内置重试推成：gh-pages 531291e2c1..**7ec7c63906**；源码 main f916861..**c544bba**。线上首查 404（Pages 传播延迟），随后 HTTP 200 + 标题 ✓，CNAME/ads.txt 200。
 - 备注：今日 2/4 额度已用，后续班次剩 2 篇。
+
+## 2026-12-31 14:55 运行
+- 频控：当天已有 2 篇（10:33 Copy-This + 13:19 案例集型），复刻型保底已满足 → 产案例集型 2-B（3/4 额度，剩 1 篇给晚间班次）。
+- 生成 1 篇：opc-report-2026-12-31-1455.md，标题 "How Solo Founders Borrow Distribution for $0: $4,994 in 30 Days"（63 字符，~2900 词含表格，带 hook）。主题="借用已有渠道/受众，卖可核验结果"，grep 全站排重通过（dustyPad/Archifruits/Rakazo/Private Enterprise 已覆盖主动排除；ApplyAll 仅作规模天花板警示）。
+- 案例（3 个全新主体，收入均 Stripe 经 TrustMRR 核验，启动资金未披露的已标注）：①RaisedHand/Ty Chen（中国香港，TrustMRR 团队 2-5 人已标注；$0 广告、YouTube 受众+口碑，$99/月+5 回复/7 天退款保证；首 14 天 $4K，12-11 近 30 天 $4,994，12-31 同步 $3,545 MRR/41 订/$15,276 累计；$60K 挂牌 0 offer）；②Mediaboost/Maxime Berger（新加坡，单人，$389 一次性保证发稿+PDF 证明，500+ 媒体 48h；12-30 同步 $69,458 累计，12-04 近 30 天 $7,114/12 月 $63,491；X 7,281 粉+独立开发者口碑；$75K 挂牌；9 月 $20,757 自报与第三方 ~$11.1K 冲突已标注）；③AiWings/Mejed Alkoutaini（叙利亚，单人，~$52 域名外部估算，$8/1 起步前 8 个月近 $0，12-01 官方 ChatGPT 插件+逐模型教程，12-17 近 30 天 $1,157/$410 MRR/33 订/60% 毛利，$10K 挂牌 6 offer；未达 $2,800 线已诚实标注）。
+- Signals（2 条，各带 What it means for you）：①ChatGPT Plugin Directory 7-9 全套餐开放、Custom GPTs 12-11 退役、无站内数字订阅结算 → 插件做流量入口、自有站收款；②2027-01-01 Gemini 3.8 Flash 介绍价翻倍（$0.75/$3.75→$1.50/$7.50）+Hy4 5 折结束，对照 12-29 Mistral 5 Nano $0.105/$0.30 → 重算毛利并保留模型切换层。
+- 构建：hexo generate 成功（Node 22.23.4-6，3124 files, 54s，无 ERROR），新页 index.html 93KB 标题+hook 验证 ✓。
+- 部署：deploy.sh 一次成功无重试（~9min）。gh-pages 7ec7c63906..**ce993c780a**；源码 main c544bba..**cd967a6**。线上首查 404（Pages 传播延迟），CNAME/ads.txt 200。
+- 备注：今日 3/4 额度已用，后续班次剩 1 篇。
