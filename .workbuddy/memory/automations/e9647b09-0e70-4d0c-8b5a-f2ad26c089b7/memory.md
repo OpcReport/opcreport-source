@@ -1100,3 +1100,12 @@
 - Signals（2 条，各带 What it means for you）：①Stringers 12-31 指数 13,209 核验产品（44.6% 有收入、中位 $156、10.7% 过 $1K、>$1K 中 40.6% 一次性/点数、Meta Ads 33.7% vs PH 8.5%/X 8.3%/HN 5.2%、5 月 >$1K 队列 11 月 70.7% 仍在）；②fal HappyWan 12-31 截止付费档赠 5-250 次生成+Higgsfield 至 1-3 折扣，对照 free-llm 12-27~28 六家关免费档+Groq 限额缩减 → 生产环境预留 $20-50/月推理成本。
 - 构建：hexo generate 成功（Node 22.23.4-6，无 ERROR），新页 index.html 95.5KB 标题+hook 验证 ✓。
 - 部署：deploy.sh 一次成功无重试（9m19s）。gh-pages 01eae75894..**531291e2c1**；源码 main **f916861**。线上首查 404（Pages 传播延迟），CNAME/ads.txt 均 200，gh-pages 提交树已含新页 blob。
+
+## 2026-12-31 13:19 运行
+- 频控：当天已有 1 篇（10:33 Copy-This，复刻型保底已满足）→ 产案例集型 2-B（2/4 额度，剩 2 篇给后续班次）。
+- 生成 1 篇：opc-report-2026-12-31-1319.md，标题 "How Solo Founders Sell Slots, Not Software: $13.7K in 30 Days"（61 字符，~2600 词含表格，带 hook）。主题="卖稀缺曝光位/受众触达，而非卖功能"，grep 全站排重通过（DevHunt 营收、Outbid.lol、Richard Patey 均首次作为主体）。
+- 案例（3 个具名主体，全来自 Indie Hackers 12-23~30 报道，未披露成本均如实标注）：①DevHunt/John Rush（$13,711 近 30 天、$227,145 累计、1,008,804 访客、4,705 次 $49 付费发布、17 广告+28 升级+>200 发布；$99 inline/$199 sidebar/$199 通讯 58,276 订；此前连亏 3 年曾雇 2 人，现团队规模未披露；10 月起 Claude agent 测价/upsell/邮件 + analyst agent 每周选优，+775% YoY 且流量 3×）；②Outbid.lol/Jonathan Wilke（$1.80 域名+3 小时搭建，出价即排名，$1 起；125 天 $270,000，其中 8 月 $245,665/前 12 天占 91%，10 月 $2,877、11 月 $2,009，无 MRR；首日 20 万访客/$21,499/$10 万收购报价，4 天 1,188 付费公司；Lewis Carhart $10,000 买榜首 89 小时 12,675 点击但无公开成交；对照 supastarter 8 月 $8,718→11 月 $3,184）；③beehiiv→Cited/Richard Patey（$99/月通讯，2026 29 封邮件/4,606 订=$4,896 即 $408/月，软件费 4.1× 回报，beehiiv top 25% 收入档；9-16 关停 Redundant，11-05 借同一通讯与 Maciej 推出 Cited，$495/$995 月档，12-09 有 4 客户，按牌价 $1,980-$3,980/月潜力但实收未披露）。
+- Signals（2 条，各带 What it means for you）：①IH 12-28 周度普查 363 个 Stripe 产品 30 天总收入 $7.80M→$7.64M（-2%，首次下滑；86 增/162 减，典型下滑者 -10%；5 个大产品合计 -$191,225 超全组净跌 $157,572；剔除 TAXX +$80,933 与这 5 家，其余 357 合计跌 <1%；窗口滞后最多 10 天，不宜归因圣诞）→ 按平坦/缓降基线规划，绑定日历截止日或周期席位；②TrustMRR 12-31 微 SaaS 基准 487 个 $1K-$50K MRR、中位 $2,826、披露团队者 58% 单人 + beehiiv Rewind 约 3,500 人 2026 首赚 1 美元且 top 25% 仅约 $408/月 → 先做到几百美元/月属正常，$2,800+/月多靠给小众受众加高客单服务。
+- 构建：hexo generate 成功（Node 22.23.4-6，3122 files, 2.2min，无 ERROR），新页 index.html 92.8KB 标题+hook 验证 ✓。
+- 部署：deploy.sh 耗时 13m23s，gh-pages 与源码首推均 Connection reset，脚本内置重试推成：gh-pages 531291e2c1..**7ec7c63906**；源码 main f916861..**c544bba**。线上首查 404（Pages 传播延迟），随后 HTTP 200 + 标题 ✓，CNAME/ads.txt 200。
+- 备注：今日 2/4 额度已用，后续班次剩 2 篇。
