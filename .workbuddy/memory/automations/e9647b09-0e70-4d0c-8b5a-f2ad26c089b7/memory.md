@@ -1127,3 +1127,12 @@
 - 构建：hexo generate 成功（Node 22.23.4-6，3125 files，1.22min，无 ERROR），新页 index.html 92.8KB 标题+hook 验证 ✓。
 - 部署：deploy.sh 一次成功无重试（7m50s）。gh-pages ce993c780a..**7f121d192f**；源码 main cd967a6..**1b282c5**。raw.githubusercontent 对照提交树已含新页 ✓；线上首查与复查 404（Pages 传播延迟），CNAME/ads.txt 均 200。
 - 备注：今日 4/4 额度已满，后续班次应直接跳过。
+
+## 2027-01-01 09:19 运行
+- 频控：当天 0 篇、无 Copy-This → 产 Copy-This 复刻型 2-A（1/4 额度，剩 3 篇给后续班次）。
+- 生成 1 篇：opc-report-2027-01-01-0919.md，标题 "How to Copy a $2,922 MRR Solo Alarm App Built for Under $300"（60 字符，~2890 词含表格，带 hook）。主题="免费样本+每日/每周触发器的 proof gate"，全站 grep 排重通过（Bazzly/Postiz/PocketDPE/Stencil AI/CaptureFlow/CallCloud/GETebook/Czat.ai 已覆盖主动排除）。
+- 案例（3 个全新具名单人主体，收入均 RevenueCat/Stripe 经 TrustMRR 校验，启动资金未披露者均标外部估算）：①Miqat AI/Hamza el asri（Blueprint，~$99 Apple Developer 外部估算，iOS 晨礼相机验证闹钟，TikTok 轻发帖无广告，6 X 粉，$6.99/wk+$22.99/mo+$12.99-$29.99/yr；12-31 06:23PM 同步 $35,496 累计/$2,922 MRR/649 订/$1,890 近30d，4.6/5 136 评分；6月上线月 $16,119 已衰减，TrustMRR 记 7 月成立、Stringers 记 6-05 上架，日期差异已标注）；②The Anti Job Board/Aditya Bansal（英国，~$100-200/月 API 外部估算，11月成立，免费 30 秒 LinkedIn 匹配+免费写信/简历工具→$33.99/月或$69.99/季，Apify+Hunter.io+Serper+Claude，12-31 06:53PM 同步 $34,069 MRR/1,022 订/$33,496 累计，12-30 近30d $20,536 +70%；12-29 挂牌 $600K 未成交，MRR>现金、churn 未披露已标注）；③PDF Vault/Brandon（美国，~$50-100 外部估算，3月成立，$29 授权或$67 包+$9/月托管、Pro $49-$69、每品限 15 份+每周开闸，React/Tailwind/Resend/Stripe/DR41；12-30 同步 $82,946 累计/$2,205 MRR/$6.9K 近30d -27%/238 订，创始人另称 424 付费会员口径冲突已标注，$123K 挂牌）。
+- Signals（2 条，各带 What it means for you）：①Stringers 12-23 iOS 新品快照 1.3% 过 $1K/月保守线，普通闹钟 0/126、通用提醒 1/404、任务闹钟 9/71（7 款仅 $1,040-$1,730）+ iOS 26 开放第三方系统级响铃 → 换人群/语言/动作而非换界面；②IH 12-31 周报 PocketTag/Edwin Klesman 圣诞 02:44 首单 $44.25（48h 优惠+分计划独立码）对照 Scable 5 档 0 客户/10 注册/0 回访撤定价页 → 先查 3/7 日回访再调价，分计划独立优惠码测转化。
+- 构建：hexo generate 成功（Node 22.23.4-6，3129 files，2.48min，无 ERROR），新页 index.html 94.1KB 标题+hook 验证 ✓。
+- 部署：deploy.sh 耗时 19m26s，gh-pages 首推 Connection reset 后脚本内置重试成功：7f121d192f..**ab5b39dce7**；源码仓两次网络失败，手动直连重试成功 main 1b282c5..**ae553a4**。线上首查 HTTP 200 + 标题 ✓，CNAME/ads.txt 均 200。
+- 备注：今日 1/4 额度已用，后续班次剩 3 篇。
