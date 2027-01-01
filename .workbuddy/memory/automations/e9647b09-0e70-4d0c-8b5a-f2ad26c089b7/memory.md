@@ -1118,3 +1118,12 @@
 - 构建：hexo generate 成功（Node 22.23.4-6，3124 files, 54s，无 ERROR），新页 index.html 93KB 标题+hook 验证 ✓。
 - 部署：deploy.sh 一次成功无重试（~9min）。gh-pages 7ec7c63906..**ce993c780a**；源码 main c544bba..**cd967a6**。线上首查 404（Pages 传播延迟），CNAME/ads.txt 200。
 - 备注：今日 3/4 额度已用，后续班次剩 1 篇。
+
+## 2026-12-31 18:53 运行
+- 频控：当天已有 3 篇（10:33 Copy-This + 13:19 案例集 + 14:55 案例集），复刻型保底已满足 → 产案例集型 2-B（4/4 额度，今日封顶）。
+- 生成 1 篇：opc-report-2026-12-31-1853.md，标题 "How Solo Builders Hit $2,736 MRR With One-Niche Apps"（52 字符，~2667 词含表格，带 hook）。主题=单一爱好/单一痛点小应用，全站 grep 排重通过（CozyMac/Beckon/Local SEO Bot/Taja/MailCheap 已覆盖主动排除）。
+- 案例（4 个全新具名单人主体，收入均支付通道核验，未披露启动资金均如实标注外部估算）：①Klips/Felix Holtkamp（柏林 whaamkabaam，~$30 外部估算，Valorant 对手 Twitch 直播回放找高光，免费 1 局/7天→$12.99/月，Stripe 12-31 00:53 核验 $2,736 MRR/240 订/$2,585 近30天/$3,563 累计，11-12 成立、3 周 5,000 用户→~6,000，DR 0/14 X 粉，3.7K YouTube 订+TikTok/SEO/Discord/联盟）；②BULKR/Malte（德国，德语增肌记餐，Claude 编写，€6.99/月或€39.99/年，RevenueCat 12-31 06:52 核验 $1,504 MRR/467 订/$16,917 累计，38% 试用转化、~5 小时/周、5.6M 短视频自然播放、31,900 安装、4.7/5，$34.9K 挂牌并如实写养不活全职创始人及 MRR vs 30 天现金差）；③ReplyAgent.ai/Sheldon Niu（2025-08 起步，Reddit 营销自动化，IH Stripe 月度核验 2025-09 $1.2K→2026-05 峰值 $16.9K→2026-11 $4,693，较峰值 -72%，Next.js/Vercel/Cloudflare，IH 首发+SEO 对比文+X，成本/定价未披露）；④地板警示 AppZoku/Ghuru（Dodo 核验 10月 $222→11月 $5,783→12-25 $2,459/30d、$694 MRR/27 订，要价 $150K→$30K 0 offer，5.1K X 粉、$59-104/月工具栈）。
+- Signals（2 条，各带 What it means for you）：①IH 12-30 Marc Lou 年终盘点：TrustMRR $455,034 居 43 个产品之首，2,601 挂牌/254 创始人成交、$29 挂牌+3% 成交费、$17,988 MRR 全来自广告 → 早接 Stripe/RevenueCat 留可核验账本，但一次性收入不复利；②IH 12-30 $150K Hackathon 结果：7,904 单人参赛，Joshua 卖定制 AI 圣诞短片 $560,454 销售/$190,517 利润/30天，Meta 广告点击到付款中位 14 分钟，~46% VAT（约 $88K）未扣 → 日历截止礼品转化快，但广告+税必须先建模。
+- 构建：hexo generate 成功（Node 22.23.4-6，3125 files，1.22min，无 ERROR），新页 index.html 92.8KB 标题+hook 验证 ✓。
+- 部署：deploy.sh 一次成功无重试（7m50s）。gh-pages ce993c780a..**7f121d192f**；源码 main cd967a6..**1b282c5**。raw.githubusercontent 对照提交树已含新页 ✓；线上首查与复查 404（Pages 传播延迟），CNAME/ads.txt 均 200。
+- 备注：今日 4/4 额度已满，后续班次应直接跳过。
