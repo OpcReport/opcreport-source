@@ -1145,3 +1145,12 @@
 - 构建：hexo generate 成功（Node 22.23.4-6，3130 files，1.98min，无 ERROR），新页 index.html 91KB 标题+hook 验证 ✓。
 - 部署：deploy.sh 一次成功无重试（11m42s）。gh-pages ab5b39dce7..**bc9791904f**；源码 main ae553a4..**485d595**。线上首查 404（Pages 传播延迟），CNAME/ads.txt 200。
 - 备注：今日 2/4 额度已用，后续班次剩 2 篇。
+
+## 2027-01-02 13:09 运行
+- 频控：当天 0 篇、无 Copy-This → 产 Copy-This 复刻型 2-A（1/4 额度，剩 3 篇给后续班次）。
+- 生成 1 篇：opc-report-2027-01-02-1309.md，标题 "How to Copy a $15K/Mo Solo AI Tool Built for Under $300"（55 字符，~2860 正文词，带 hook）。主题="把工具卖给靠产出收钱的人（代理商/代笔/站长）"，全站 grep 排重通过（1ClickWebsite/Alchie/Rybbit/LocalRank 均首次作主体；Postiz 仅作信号）。
+- 案例（3 个全新具名单人主体 + 1 个校准案例，收入均 Stripe 经 TrustMRR 核验，启动资金未披露者均标外部估算）：①1ClickWebsite.ai/Bennett Black（blueprint，~170 X 粉，前本地建站代理商 $10K/月关停后产品化，Cursor+Claude+n8n+Supabase，10 周 $1.6K/月，X 单渠道发客户转售实站，10-24 同步 $15,006 近30d/$14,575 MRR/412 订/$97,724 累计，11-06 $14,518 MRR/86% 毛利，11-21 $13,764 MRR；$49 入门档，高阶档 $97/$197 与 $97/$297 口径差异已标注）；②Alchie/Pierre Guilbaud（法国 LinkedIn 代笔 6 年+Substack 17,675 订，Claude HTML 原型 Netlify→Claude Code+Supabase+Vercel+Stripe 3 天，500 等候名单/2 周，2 次免费生成，01-01 同步 $5,672 近30d/$5,240 MRR/110 订/$80,184 累计，12-28 $6,439 近30d）；③Rybbit/Bill Yang（全职下班后 110 天为自家 1.5M 访问/月 Tomato.gg 自建，AGPLv3，4 帖 Reddit #1 hot ~15 万曝光+HN 362 分+5.8K star/3 周，两周试用≈0 转 freemium 后 35 天 $500 MRR/23 付/$1.6K 累计，01-01 同步 $10,259 MRR/353 订/$126,558 累计，501 SEO 页/DR72；TrustMRR 2024-01 与本人 2025-01 起步日期冲突已标注）；④校准 LocalRank/Jacky Chou（62K-68.7K X 粉+Indexsy 代理商，3 周 Cursor 上线 2 天 $2K MRR，11-2025 峰值 $55,941→01-01 $15,135 MRR/151 订，挂售 $1.8M，示范大受众不等于留住收入）。
+- Signals（2 条，各带 What it means for you）：①Shipped & Paid 12-2026 报告（01-01 发布）131 例/79 月收入中位 $9,500、49 支付核验中位 $4,109（截图 $33,000/自报 $14,000）、小受众 37 例中位 $2,000 vs 大受众 16 例 $18,246、单渠道仅 12/128、搜索类 45 例中位 $5,212 → 小粉先以 $2K/月为里程碑；②IH 01-2027 Postiz $601K MRR/17,700+ 付/7.5M 帖中 88% 代码或 AI Agent 生成、380 万走公开 API、核心永久免费自托管 → 开放 API/MCP 让 Agent 成为分发渠道，勿拿 $601K 当基线。
+- 构建：hexo generate 成功（Node 22.23.4-6，3132 files，1.95min，无 ERROR），新页 index.html 98KB 标题+hook 验证 ✓。
+- 部署：deploy.sh 一次成功无重试（9m32s）。gh-pages bc9791904f..**7ff9ea77f0**；源码 main 485d595..**0e0766a**。raw.githubusercontent 新页 blob 200 ✓，线上首查/复查 404（Pages 传播延迟），CNAME/ads.txt 均 200。
+- 备注：今日 1/4 额度已用，后续班次剩 3 篇。
