@@ -1136,3 +1136,12 @@
 - 构建：hexo generate 成功（Node 22.23.4-6，3129 files，2.48min，无 ERROR），新页 index.html 94.1KB 标题+hook 验证 ✓。
 - 部署：deploy.sh 耗时 19m26s，gh-pages 首推 Connection reset 后脚本内置重试成功：7f121d192f..**ab5b39dce7**；源码仓两次网络失败，手动直连重试成功 main 1b282c5..**ae553a4**。线上首查 HTTP 200 + 标题 ✓，CNAME/ads.txt 均 200。
 - 备注：今日 1/4 额度已用，后续班次剩 3 篇。
+
+## 2027-01-01 11:01 运行
+- 频控：当天已有 1 篇（09:19 Copy-This，复刻型保底已满足）→ 产案例集型 2-B（2/4 额度，剩 2 篇给后续班次）。
+- 生成 1 篇：opc-report-2027-01-01-1101.md，标题 "How Solo Founders Turn Free Tools Into $19,972 MRR"（50 字符，~2695 词含表格，带 hook）。主题="免费小工具/清单/测验做分发，卖成品交付"，全站 grep 排重通过（CutUGC/Feather.so/Visualizee/DirectRoles/Private Venture 已覆盖主动排除）。
+- 案例（3 个全新具名单人主体，收入均 Stripe/Whop 经 TrustMRR 校验，启动资金未披露者均标外部估算）：①kdpbook.io/Arsène Huot（法国巴黎 THE VIBECODING AGENCY，€1 注册资本，2026-09-26 上线、3 天首单、10 月 $2,783，12-29 同步 $19,972 MRR/$40,397 累计/700 订/~1,500 用户/DR30；免费 KDP 计算器+开源规格集+27 指南+Chrome 扩展，$25/$49/$99 月档，$100 万挂牌非成交）；②LaunchDirectories.com/Krzysztof Cichy（波兰，2025-06 起于 Reddit 表格，01-01 同步 $100,861 累计/$2.1K-2.2K 近30d、无订阅，131 目录目录库+人工代提交 $99/$149/$199 一次性，340+ 报告/3 万次提交/75+ 评论/DR45）；③SaasUnlock/Côme Rostagnat（法国，2026-10 起、10-13 首单，12-30 Whop 同步 $3,347 累计/$715 MRR/37 订/~4,251 用户，22 题测验→Claude 建站提示词+30 天计划，TikTok/IG UGC 按观看付费，诚实标注低于 $2,800 线）。
+- Signals（2 条，各带 What it means for you）：①2027-01-01 Gemini 3.8/3.6/3.7 Flash 介绍价翻倍 $0.75/$3.75→$1.50/$7.50 + free-llm 01-01 DropRouter/Runcrate/SiliconFlow 免费档收紧（30 天 +239 免费模型/-108 消失/16 免费优惠结束）→ 模型路由层+按产出重算毛利；②Rohin Dhar 单人房产经纪 X 独家获客 $58.1M 年成交额（2025 $33.9M，~16 单均 $3.63M，10 万+粉，1% 佣金推算 ~$581K 非披露收入）→ 单渠道+高客单服务亦可成 OPC，但需资质与多年积累。
+- 构建：hexo generate 成功（Node 22.23.4-6，3130 files，1.98min，无 ERROR），新页 index.html 91KB 标题+hook 验证 ✓。
+- 部署：deploy.sh 一次成功无重试（11m42s）。gh-pages ab5b39dce7..**bc9791904f**；源码 main ae553a4..**485d595**。线上首查 404（Pages 传播延迟），CNAME/ads.txt 200。
+- 备注：今日 2/4 额度已用，后续班次剩 2 篇。
