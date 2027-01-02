@@ -1163,3 +1163,12 @@
 - 构建：hexo generate 成功（Node 22.23.4-6，3135 files，57s，无 ERROR），新页 index.html 93KB 标题+hook UTF-8 验证 ✓。
 - 部署：deploy.sh 一次成功无重试。gh-pages 7ff9ea77f0..**95cf50cff3**；源码 main 0e0766a..**be20de1**。线上首查 404（Pages 传播延迟），CNAME/ads.txt 均 200。
 - 备注：今日 2/4 额度已用，后续班次剩 2 篇。
+
+## 2027-01-02 18:53 运行
+- 频控：当天已有 2 篇（13:09 Copy-This + 14:55 案例集），复刻型保底已满足 → 产案例集型 2-B（3/4 额度，剩 1 篇给晚间班次）。
+- 生成 1 篇：opc-report-2027-01-02-1853.md，标题 "How Solo Founders Reach $21,960 MRR Without an Audience"（55 字符，~2714 wc 含表格，带 hook）。主题="零粉丝/无大受众，靠长尾搜索或直连卖给有预算的 B2B 客户"，全站按产品名+创始人姓名 grep 排重通过（Luke Askew / Maxime Lamy / Joseph Lecomte 均首次作主体；Skillry、Confidential Startup、Marc Lou 等已覆盖主动排除）。
+- 案例（3 个全新具名主体，收入均 Stripe 经 TrustMRR 校验，启动资金未披露者均标外部估算）：①Social Fetch/Luke Askew（英国 265 X 粉，Social Freak Ltd，TrustMRR built and run solo 与官网 3 人团队页差异已标注；240 endpoints/25 平台→官网 88 平台/1100+ ops，100 免费积分+$14/$59/$379 积分包+$29/$79/$225 月档+MCP+USDC 按次；长尾 linkedin profile viewer SEO 65-84% + Product Hunt #3 2026-04-28；01-01 同步 $11,203 MRR/195 订/$69,536 累计，~98 万次 API 请求/30d；月度曲线 $201 Apr→$4,455 MRR Oct）；②Redak/Maxime Lamy（法国，2-5 人 Skaale，€490/€790 月费代运营 LinkedIn 10/20 帖+72h 交付，唯一渠道 LinkedIn，DR6；01-02 05:56 同步 $21,960 MRR/30 订/$70,370 累计，近30d $32,667；MRR Wars 60% 毛利快照未审计、143 访客/30d；30 客户集中度风险已标）；③MyFrank/Joseph Lecomte（法国，Vue+PHP+Stripe，员工二维码归因 Google 评论，DR28；01-02 08:45 同步 $16,779 MRR/200 订/$94,701 累计，渠道未披露，$600K 挂牌未成交）。
+- Signals（2 条，各带 What it means for you）：①Stringers Indie Revenue Index 2027-01-02（13,233 支付核验产品）B2B >$1K 占 13.6%/中位 $207 vs B2C 10.3%/$107，44.2% 近30d 有收入、有收入者中位 $155；渠道 Influencers 33.6%/Meta Ads 33.1%/TikTok Ads 32.1% vs SEO 12%/Reddit 8.6%/X 7.9%/HN 5.1%（自报非因果）；40.4% >$1K 靠一次性/积分 → 选有预算 B2B 买家，别拿 X/HN 当基线；②IH 01-01 Vercel vs Cloudflare 1 亿请求/月成本测算 $320 vs ~$17（30% 动态+10ms CPU 假设，supastarter/Jonathan Wilke 12-28 迁移验证）→ 高流量 API/积分产品须按 10× 量建模托管毛利。
+- 构建：hexo generate 成功（Node 22.23.4-6，3136 files，2.35min，无 ERROR），新页 index.html 91KB 标题验证 ✓。
+- 部署：deploy.sh 耗时 14m15s，一次成功无重试。gh-pages **a4595ab9d**；源码 main **a6d1057**。raw.githubusercontent 新页 200 ✓，线上首查/复查 404（Pages 传播延迟），CNAME/ads.txt 均 200。
+- 备注：今日 3/4 额度已用，后续班次剩 1 篇。
