@@ -1154,3 +1154,12 @@
 - 构建：hexo generate 成功（Node 22.23.4-6，3132 files，1.95min，无 ERROR），新页 index.html 98KB 标题+hook 验证 ✓。
 - 部署：deploy.sh 一次成功无重试（9m32s）。gh-pages bc9791904f..**7ff9ea77f0**；源码 main 485d595..**0e0766a**。raw.githubusercontent 新页 blob 200 ✓，线上首查/复查 404（Pages 传播延迟），CNAME/ads.txt 均 200。
 - 备注：今日 1/4 额度已用，后续班次剩 3 篇。
+
+## 2027-01-02 14:55 运行
+- 频控：当天已有 1 篇（13:09 Copy-This，复刻型保底已满足）→ 产案例集型 2-B（2/4 额度，剩 2 篇给后续班次）。
+- 生成 1 篇：opc-report-2027-01-02-1455.md，标题 "How Solo Founders Fixed One Bottleneck to Reach $7K+ MRR"（57 字符，~2889 词含表格，带 hook）。主题="只修一个瓶颈，不做重写/不加功能"，全站 grep 排重通过（8 个候选主体均首次作主体）。
+- 案例（4 个全新具名单人主体；前 3 个支付通道核验，HabitKit 自报已标注）：①Tether Mobile/Joey Kudish（加拿大，~$15-50/月外部估算+运营商号码成本未披露，Laravel+Cloudflare+Stripe，VoIP 被银行拒→10-16 换真实移动号+固定 $15/月，9 月 $218→10 月 $1,451→11-05 $1,948 MRR，11-11 三周 8 篇 SEO 文章，01-02 05:42 同步 $7,118 MRR/360 订/$7,984 近30d/$13,948 累计，62-65% 毛利快照，无广告）；②Apogee/Mathieu（法国，842 X 粉，€69/€99/€299/€999 每席位+€1 7 天试用，React/Vercel/Railway/Supabase/Anthropic/OpenAI/Stripe，47 秒批量上广告素材，法语护城河，01-01 同步 $6,889 MRR/61 订/$45,884 累计，10-20 80% 毛利快照，$150K 挂牌非成交）；③HabitKit/Sebastian Röhl（德国，Flutter 本地优先无后端无广告，12-30 自报 2026 四 App $644K/HabitKit $636K/$36K MRR/28,000 订，2026 砍 2 次原生重写、停掉付费墙日弹评分 4.6→4.9、每周 AI 辅助发货→11 月 +39% YoY，自报扣退款未扣商店抽成税）；④Dailyglowup/Adrian Axenie（对照案例，SwiftUI+Gemini+RevenueCat，TikTok/Meta 广告 2-3x ROAS 与 50% 毛利均自报未核，01-01 同步 $15,122 MRR/1,737 订/$150,528 累计、近30d -25.1%，$450K 挂牌 9 offer 未成交，颜值评分伦理风险已警示）。
+- Signals（2 条，各带 What it means for you）：①Lemon Squeezy 03-31-2027 彻底停止收款（11-16 停新店，迁移最长 8 周、建议最晚 1 月中启动，仅卡订阅可迁、PayPal 不可，不含店铺/授权码/联盟，1.5% 优惠至 12-01-2027）；②英国 DMCCA 订阅新规 01-01-2027 生效（购前同屏信息披露、持久化提醒、试用转化与年续各新增 14 天冷静期+单独通知、在线取消 24h 确认，CMA 罚金上限 £300K 或全球营收 10%，RevenueCat 估算理想情形两年 ARPU -3.6%）。
+- 构建：hexo generate 成功（Node 22.23.4-6，3135 files，57s，无 ERROR），新页 index.html 93KB 标题+hook UTF-8 验证 ✓。
+- 部署：deploy.sh 一次成功无重试。gh-pages 7ff9ea77f0..**95cf50cff3**；源码 main 0e0766a..**be20de1**。线上首查 404（Pages 传播延迟），CNAME/ads.txt 均 200。
+- 备注：今日 2/4 额度已用，后续班次剩 2 篇。
